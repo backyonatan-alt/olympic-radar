@@ -1,4 +1,4 @@
-"""Download senior individual IJF results 2012-2026 from data.ijf.org.
+"""Download senior individual IJF results from 2012 to today from data.ijf.org.
 
 python3 fetch.py            # event lists + contests, skips events already saved
 Raw files go to raw/ (gitignored): raw/lists/YYYY.json, raw/events/ID.json.gz (every contest),
@@ -47,9 +47,10 @@ def save(p, data):
 
 def events():
     out = []
-    for y in range(2012, 2027):
+    this = datetime.date.today().year
+    for y in range(2012, this + 1):
         p = os.path.join(RAW, 'lists', f'{y}.json')
-        if not os.path.exists(p) or y >= 2026:
+        if not os.path.exists(p) or y >= this - 1:      # this year's list and last year's are read again every run
             os.makedirs(os.path.dirname(p), exist_ok=True)
             open(p, 'wb').write(get({'action': 'competition.get_list', 'year': y}))
             time.sleep(PAUSE)

@@ -46,3 +46,10 @@ He allowed the site to update itself every night without asking. That covers dat
   or loses the seed when others move. The method page says so.
 - The footer says the site is independent and not tied to the Olympic Committee, the judo association or
   the IJF. Keep it: the name uses the word Olympic.
+
+## Flags
+
+A small flag sits in front of every foreign judoka's name (Yonatan asked for it, 21 Dec 2026). The files in `flags/` are 60x45 PNGs
+rendered once from the open `flag-icons` set (MIT, licence text in `flags/`), named by two-letter country code. `ISO` in `build.py` maps
+the IJF's three-letter codes to them. A code with no entry shows its letters only: neutral athletes (AIN), the IJF and refugee teams,
+and Chinese Taipei. On phones the weight cards drop the word "leader" so flag and name fit one line.

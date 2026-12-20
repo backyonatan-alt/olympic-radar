@@ -58,6 +58,26 @@ def pid(full):
     return (full if full.startswith('en/') or full == 'en' else 'he/' + full).strip('/').replace('/', '-')
 
 
+# IJF country codes (the Olympic ones) to the two-letter names of the flag files in flags/. A code that is not here
+# gets no flag, only its letters: neutral athletes (AIN), the IJF and refugee teams (IJF, IRT), and Chinese Taipei
+# (TPE), which competes under its own Olympic flag that the open flag set does not have.
+ISO = dict(pair.split(':') for pair in (
+    'AFG:af ALB:al ALG:dz AND:ad ANG:ao ANT:ag ARG:ar ARM:am ARU:aw ASA:as AUS:au AUT:at AZE:az BAH:bs BAN:bd BAR:bb '
+    'BDI:bi BEL:be BEN:bj BER:bm BHU:bt BIH:ba BIZ:bz BLR:by BOL:bo BOT:bw BRA:br BRN:bh BRU:bn BUL:bg BUR:bf CAF:cf '
+    'CAM:kh CAN:ca CAY:ky CGO:cg CHA:td CHI:cl CHN:cn CIV:ci CMR:cm COD:cd COK:ck COL:co COM:km CPV:cv CRC:cr CRO:hr '
+    'CUB:cu CYP:cy CZE:cz DEN:dk DJI:dj DMA:dm DOM:do ECU:ec EGY:eg ERI:er ESA:sv ESP:es EST:ee ETH:et FIJ:fj FIN:fi '
+    'FRA:fr FRO:fo FSM:fm GAB:ga GAM:gm GBR:gb GBS:gw GEO:ge GEQ:gq GER:de GHA:gh GRE:gr GRN:gd GUA:gt GUI:gn GUM:gu '
+    'GUY:gy HAI:ht HKG:hk HON:hn HUN:hu INA:id IND:in IRI:ir IRL:ie IRQ:iq ISL:is ISR:il ISV:vi ITA:it IVB:vg JAM:jm '
+    'JOR:jo JPN:jp KAZ:kz KEN:ke KGZ:kg KIR:ki KOR:kr KOS:xk KSA:sa KUW:kw LAO:la LAT:lv LBA:ly LBN:lb LBR:lr LCA:lc '
+    'LES:ls LIE:li LTU:lt LUX:lu MAC:mo MAD:mg MAR:ma MAS:my MAW:mw MDA:md MDV:mv MEX:mx MGL:mn MHL:mh MKD:mk MLI:ml '
+    'MLT:mt MNE:me MON:mc MOZ:mz MRI:mu MTN:mr MYA:mm NAM:na NCA:ni NCL:nc NED:nl NEP:np NGR:ng NIG:ne NOR:no NRU:nr '
+    'NZL:nz OMA:om PAK:pk PAN:pa PAR:py PER:pe PHI:ph PLE:ps PLW:pw PNG:pg POL:pl POR:pt PRK:kp PUR:pr PYF:pf QAT:qa '
+    'ROU:ro RSA:za RUS:ru RWA:rw SAM:ws SEN:sn SEY:sc SGP:sg SKN:kn SLE:sl SLO:si SMR:sm SOL:sb SOM:so SRB:rs SRI:lk '
+    'SSD:ss STP:st SUD:sd SUI:ch SUR:sr SVK:sk SWE:se SWZ:sz SYR:sy TAN:tz TGA:to THA:th TJK:tj TKM:tm TLS:tl TOG:tg '
+    'TTO:tt TUN:tn TUR:tr TUV:tv UAE:ae UGA:ug UKR:ua URU:uy USA:us UZB:uz VAN:vu VEN:ve VIE:vn VIN:vc YEM:ye ZAM:zm '
+    'ZIM:zw').split())
+
+
 class Page:
     """One page in one language: knows its own address, so every link it writes is relative."""
 
@@ -72,6 +92,11 @@ class Page:
         return self.up + full or './'
 
     def href(self, path=''): return self.to(PRE[self.L] + path)
+
+    def flag(self, nat):
+        """A small flag in front of a name. Nothing when there is no flag for the code."""
+        c = ISO.get(nat)
+        return f'<img class="fl" src="{self.to("flags/" + c + ".png")}" alt="" width="20" height="15" loading="lazy">' if c else ''
     def url(self): return BASE + '/' + self.full
 
     def date(self, s):
@@ -189,7 +214,7 @@ def yaxis(lo, hi, step, fmt):
 
 def fights_table(P, fights):
     T = P.T
-    rows = ''.join(f'<tr><td>{P.round(f["rd"])}</td><td>{bdi(f["opp"])} <small>{f["nat"]}</small></td>'
+    rows = ''.join(f'<tr><td>{P.round(f["rd"])}</td><td>{P.flag(f["nat"])}{bdi(f["opp"])} <small>{f["nat"]}</small></td>'
                    f'<td class="num"><span class="{"w" if f["won"] else "l"}">{T["win"] if f["won"] else T["loss"]}</span> '
                    f'<span class="pts">{f["pts"]:+d}</span></td></tr>' for f in fights)
     return f'<table class="tbl ft"><tr><th>{T["c_round"]}</th><th>{T["c_opp"]}</th><th class="num">{T["pts"]}</th></tr>{rows}</table>'
@@ -235,7 +260,7 @@ def home(L):
         f = D['weights'][w]
         il = [j for j in D['judoka'] if j['w'] == w and j['no1']]
         ilt = f'<small class="il">{esc(P.name(il[0]))} {pct(il[0]["medal"])}</small>' if il else ''
-        wg += (f'<a href="{P.href("w/" + wslug(w) + "/")}"><b>{P.weight(w)}</b><small>{T["lead"]}: {bdi(f[0]["name"])} {f[0]["nat"]}</small>{ilt}</a>')
+        wg += (f'<a href="{P.href("w/" + wslug(w) + "/")}"><b>{P.weight(w)}</b><small><span class="hide-s">{T["lead"]}: </span>{P.flag(f[0]["nat"])}{bdi(f[0]["name"])}{"" if f[0]["nat"] in ISO else " " + f[0]["nat"]}</small>{ilt}</a>')
     body = f'''<p class="kick">{T['updated'].format(ev=esc(P.ev(D['last_event'])), d=P.date(D['as_of']))}</p>
 <h1>{T['h1']}</h1>
 <div class="hero"><div class="big">{n1(now['exp'])}</div><div class="bigsub"><b>{T['exp_lab']}</b><span>{T['one_lab'].format(p=pct(now['one']))}</span></div></div>
@@ -269,7 +294,7 @@ def judoka(L, j):
     riv = ''
     for i, r in enumerate(j['rivals']):
         h = ltr(f'{r["h2h"][0]}-{r["h2h"][1]}') if r['h2h'] else ''
-        riv += (f'<tr class="{"me" if r["me"] else ""}"><td>{esc(nm) if r["me"] else bdi(r["name"])} <small>{r["nat"]}</small></td>'
+        riv += (f'<tr class="{"me" if r["me"] else ""}"><td>{P.flag(r["nat"])}{esc(nm) if r["me"] else bdi(r["name"])} <small>{r["nat"]}</small></td>'
                 f'<td class="num">{r["wrl"] or ""}</td><td class="num">{r["rating"]}</td><td class="num">{pct(r["medal"])}</td><td class="num">{h}</td></tr>')
     # the last four competitions, fight by fight
     by_e, order = {}, []
@@ -331,7 +356,7 @@ def weight(L, w):
         nm = esc(r['he']) if (il and L == 'he' and r['he']) else bdi(r['name'])
         if r['slug']:
             nm = f'<a href="{P.href("j/" + r["slug"] + "/")}">{nm}</a>'
-        rows += (f'<tr class="{"me" if il else ""}"><td class="num" style="text-align:start">{i + 1}</td><td>{nm} <small>{r["nat"]}</small></td>'
+        rows += (f'<tr class="{"me" if il else ""}"><td class="num" style="text-align:start">{i + 1}</td><td>{P.flag(r["nat"])}{nm} <small>{r["nat"]}</small></td>'
                  f'<td class="num">{r["wrl"] or ""}</td><td class="num hide-s">{r["rating"]}</td><td class="num"><span class="mini"><i style="width:{min(100, r["medal"] * 100):.0f}%"></i></span>{pct(r["medal"])}</td>'
                  f'<td class="num">{pct(r["gold"])}</td></tr>')
     il = [j for j in D['judoka'] if j['w'] == w]
@@ -459,6 +484,7 @@ def main():
     for rel, b in keep.items():
         os.makedirs(os.path.dirname(os.path.join(OUT, rel)), exist_ok=True)
         open(os.path.join(OUT, rel), 'wb').write(b)
+    shutil.copytree(os.path.join(HERE, 'flags'), os.path.join(OUT, 'flags'), dirs_exist_ok=True)
     if not PREVIEW:
         urls = sorted(os.path.relpath(r, OUT).replace('.', '').strip('/') for r, _, f in os.walk(OUT) if 'index.html' in f)
         open(os.path.join(OUT, 'sitemap.xml'), 'w').write(

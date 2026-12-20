@@ -118,3 +118,4 @@ footer a{color:var(--blue)}
  .tbl{font-size:14.5px}
  .hide-s{display:none}
 }
+.fl{width:20px;height:15px;border-radius:2px;box-shadow:0 0 0 1px var(--grid);vertical-align:-2px;margin-inline-end:6px}

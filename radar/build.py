@@ -266,17 +266,6 @@ def judoka(L, j):
     step = 0.1 if top <= 0.5 else 0.2
     c1 = P.chart(dict(label=T['j_odds_label'].format(name=nm), x1=D['as_of'], y=yaxis(0, max(0.2, -(-top // step) * step), step, 'pct'),
                       s=[dict(p=pts, smooth=True)]))
-    # rating after each event against the 8th best in the weight
-    ra = {}
-    for x in j['fights']:
-        ra[x['e']] = [ALL_EV[x['e']]['d'] if x['e'] in ALL_EV else x['d'], x['r1'], P.ev(ALL_EV[x['e']]) if x['e'] in ALL_EV else '']
-    ra = sorted(ra.values())
-    s8 = [[m + '-01', v] for m, v in j['seed8'] if m + '-01' >= ra[0][0][:8] + '01']
-    vals = [p[1] for p in ra] + [p[1] for p in s8]
-    lo, hi = min(vals) // 100 * 100, -(-max(vals) // 100) * 100
-    c2 = P.chart(dict(label=T['j_rate_label'].format(name=nm), x1=D['as_of'], y=yaxis(lo, hi, 100 if hi - lo <= 500 else 200, 'int'),
-                      s=[dict(p=ra, smooth=True), dict(p=s8, c='ref', smooth=True, name=T['seed8'])]))
-    above = j['rating'] >= s8[-1][1]
     riv = ''
     for i, r in enumerate(j['rivals']):
         h = ltr(f'{r["h2h"][0]}-{r["h2h"][1]}') if r['h2h'] else ''
@@ -318,8 +307,6 @@ def judoka(L, j):
 {'' if 'class="gap"' in note else '<p class="lede">' + (T['j_two'].format(o=j['wrl'], m=j['frank']) if j['wrl'] else T['j_two_un'].format(m=j['frank'])) + '</p>'}{note}
 <section><h2>{ot}</h2><p class="sub">{T['j_odds_sub'].format(d=P.month(oh[0]['d']))}</p>{c1}</section>
 {P.share(T['share_j'].format(name=nm, p=pct(j['medal'])), j['slug'], T['share_jq'].format(name=nm), T['share_s'])}
-<section><h2>{T['j_rate_above' if above else 'j_rate_below']}</h2><p class="sub">{T['j_rate_sub']}</p>
-<div class="key"><span><i></i>{esc(nm)}</span><span><i class="ref"></i>{T['seed8']}</span></div>{c2}</section>
 <section><h2>{T['riv_f' if f else 'riv_m']}</h2><p class="sub">{T['riv_sub_f' if f else 'riv_sub']}</p>
 <table class="tbl"><tr><th>{T['c_name']}</th><th class="num">{T['c_wrl']}</th><th class="num">{T['c_rating']}</th><th class="num">{T['c_medal']}</th><th class="num">{T['c_h2h']}</th></tr>{riv}</table>
 <a class="more" href="{P.href('w/' + wslug(j['w']) + '/')}">{T['full_board']}</a></section>

@@ -9,7 +9,7 @@ back here only if this repo should keep a snapshot.
 
 Yonatan's picks (20 Dec 2026), do not undo: the name Olympic Radar, design A (white, clean, editorial,
 one blue, a big expected-medals number, the line since Paris,
-a "what moved" card, judoka rows with bars). He rejected the black scoreboard and the radar graphic. He dropped the 0 to 3 meter bar under the big number
+a "what moved" card, judoka rows with bars). He rejected the black scoreboard and the radar graphic. He dropped the form rating chart from the judoka pages (blue line against the world's 8th best: he did not understand it, 20 Dec) and the 0 to 3 meter bar under the big number
 (it repeated the chart) and asked for smooth chart lines, not steps.
 He allowed the site to update itself every night without asking. That covers data updates only.
 

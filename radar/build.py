@@ -11,6 +11,9 @@ import html, json, os, shutil, sys
 from urllib.parse import quote
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+import hashlib
+# short hash of the look files, added to their links so browsers drop an old cached copy
+VER = hashlib.md5(b''.join(open(os.path.join(HERE, f), 'rb').read() for f in ('site.css', 'site.js'))).hexdigest()[:8]
 PREVIEW = len(sys.argv) > 1 and sys.argv[1] == 'preview'
 OUT = os.path.join(HERE, 'preview' if PREVIEW else 'out')
 BUNDLE = []
@@ -192,8 +195,8 @@ class Page:
 <link rel="icon" href="{self.to('favicon.svg')}" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;700;800&family=IBM+Plex+Sans+Hebrew:wght@700&family=IBM+Plex+Sans:wght@700&display=swap">
-<link rel="stylesheet" href="{self.to('site.css')}">
-{ga}<script src="{self.to('site.js')}" defer></script>
+<link rel="stylesheet" href="{self.to('site.css')}?v={VER}">
+{ga}<script src="{self.to('site.js')}?v={VER}" defer></script>
 </head>
 <body>
 {chrome}

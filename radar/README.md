@@ -1,8 +1,11 @@
 # Olympic Radar (רדאר אולימפי)
 
 A live forecast site for Israel's judo medals at Los Angeles 2028. Its own site on its own subdomain
-(proposed: radar.yonatanback.com), not a page of Data Stories. Hebrew at the root, English under `en/`.
-Not live yet: the first launch needs Yonatan's go, a public home for the files and the DNS record.
+(radar.yonatanback.com), not a page of Data Stories. Hebrew at the root, English under `en/`.
+
+**The live copy is the repo `backyonatan-alt/olympic-radar`** (`judo/` and `radar/` at its root, plus the nightly
+job in `.github/workflows/update.yml`). This folder is where it was built. Change the site there, and copy
+back here only if this repo should keep a snapshot.
 
 Yonatan's picks (20 Dec 2026), do not undo: the name Olympic Radar, design A (white, clean, editorial,
 one blue, a big expected-medals number, the line since Paris,

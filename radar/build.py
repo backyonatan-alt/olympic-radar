@@ -1,0 +1,487 @@
+"""Builds the Olympic Radar site from data.json and strings.json: Hebrew at the root, English under en/.
+
+  python3 src/la2028/radar/build.py            writes out/ (the real site: clean addresses, GA tag)
+  python3 src/la2028/radar/build.py preview    writes preview/: the same pages as ONE page that switches on
+                                               the #name in the address, no GA. For a private draft link.
+
+Pages: home, j/<judoka>/, w/<weight>/, e/ and e/<event id>/, how/. One template per page kind below,
+all text in strings.json, look in site.css, the line chart in site.js.
+"""
+import html, json, os, shutil, sys
+from urllib.parse import quote
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+PREVIEW = len(sys.argv) > 1 and sys.argv[1] == 'preview'
+OUT = os.path.join(HERE, 'preview' if PREVIEW else 'out')
+BUNDLE = []
+BASE = 'https://radar.yonatanback.com'      # proposed address, not registered yet
+GA = 'G-ZHETPL7EV5'
+D = json.load(open(os.path.join(HERE, 'data.json')))
+S = json.load(open(os.path.join(HERE, 'strings.json')))
+PRE = {'he': '', 'en': 'en/'}
+MEN = ['-60', '-66', '-73', '-81', '-90', '-100', '+100']
+WOMEN = ['-48', '-52', '-57', '-63', '-70', '-78', '+78']
+CITY_HE = {'Abu Dhabi': 'אבו דאבי', 'Astana': 'אסטנה', 'Baku': 'באקו', 'Benidorm': 'בנידורם', 'Budapest': 'בודפשט',
+           'Buenos Aires': 'בואנוס איירס', 'Conegliano': 'קונליאנו', 'Dushanbe': 'דושנבה', 'Guadalajara': 'גוודלחרה',
+           'Lausanne': 'לוזאן', 'Lima': 'לימה', 'Linz': 'לינץ', 'Ljubljana': 'לובליאנה', 'Paris': 'פריז', 'Podgorica': 'פודגוריצה',
+           'Prague': 'פראג', 'Qingdao': 'צ׳ינגדאו', 'Rome': 'רומא', 'Sarajevo': 'סרייבו', 'Sofia': 'סופיה', 'Tallinn': 'טאלין',
+           'Tashkent': 'טשקנט', 'Tbilisi': 'טביליסי', 'Tokyo': 'טוקיו', 'Ulaanbaatar': 'אולן בטור', 'Warsaw': 'ורשה',
+           'Zagreb': 'זאגרב', 'Montpellier': 'מונפלייה', 'Cluj-Napoca': 'קלוז׳-נאפוקה', 'Oberwart': 'אוברוורט',
+           'Riccione': 'ריצ׳ונה', 'Agadir': 'אגאדיר', 'Almada': 'אלמדה', 'Antalya': 'אנטליה', 'Hohhot': 'הוהוט',
+           'Marrakech': 'מרקש', 'Montreal': 'מונטריאול', 'Odivelas': 'אודיבלאש', 'Tel Aviv': 'תל אביב',
+           'Ekaterinburg': 'יקטרינבורג', 'Kazan': 'קאזאן', 'Jerusalem': 'ירושלים', 'Doha': 'דוחא'}
+EV_FMT = {'he': {'Olympic Games': 'אולימפיאדת {c}', 'World Championships': 'אליפות העולם {y}', 'European Championships': 'אליפות אירופה {y}',
+                 'Masters': 'מאסטרס {c} {y}', 'Grand Slam': 'גרנד סלאם {c} {y}', 'Grand Prix': 'גרנד פרי {c} {y}',
+                 'European Open': 'יורופיאן אופן {c} {y}', 'Panamerica Open': 'פאן אמריקן אופן {c} {y}'},
+          'en': {'Olympic Games': '{c} Olympics', 'World Championships': 'World Championships {y}', 'European Championships': 'European Championships {y}',
+                 'Masters': '{c} Masters {y}', 'Grand Slam': '{c} Grand Slam {y}', 'Grand Prix': '{c} Grand Prix {y}',
+                 'European Open': '{c} European Open {y}', 'Panamerica Open': '{c} Panamerican Open {y}'}}
+ROUND_HE = {'Round of 64': 'שלב ה-64', 'Round of 32': 'שלב ה-32', 'Round of 16': 'שמינית גמר', 'Quarter-Final': 'רבע גמר',
+            'Semi-Final': 'חצי גמר', 'Final': 'גמר', 'Bronze': 'קרב על הארד', 'Repechage': 'בית ניחומים',
+            'Round 1': 'סיבוב 1', 'Round 2': 'סיבוב 2', 'Round 3': 'סיבוב 3'}
+MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
+EVENTS = {e['id']: e for e in D['events']}
+ALL_EV = dict(D['all_events']); ALL_EV.update(D['event_names'])
+esc = html.escape
+
+
+def pct(x): return f'{round(x * 100)}%'
+def n1(x): return f'{x:.1f}'
+def n2(x): return f'{x:.2f}'
+def bdi(s): return f'<bdi>{esc(s)}</bdi>'
+def ltr(s): return f'<bdi dir="ltr">{s}</bdi>'
+def wslug(w): return ('m' if w in MEN else 'w') + w.strip('+-') + ('p' if w[0] == '+' else '')
+
+
+def pid(full):
+    """Name of a page inside the one-page preview: en/j/hershko/ is en-j-hershko."""
+    return (full if full.startswith('en/') or full == 'en' else 'he/' + full).strip('/').replace('/', '-')
+
+
+class Page:
+    """One page in one language: knows its own address, so every link it writes is relative."""
+
+    def __init__(self, L, path):
+        self.L, self.T, self.path = L, S[L], path
+        self.full = PRE[L] + path
+        self.up = '../' * self.full.count('/')
+
+    def to(self, full):
+        if PREVIEW:
+            return '#' + pid(full) if full == '' or full.endswith('/') else full
+        return self.up + full or './'
+
+    def href(self, path=''): return self.to(PRE[self.L] + path)
+    def url(self): return BASE + '/' + self.full
+
+    def date(self, s):
+        y, m, d = s.split('-')
+        return f'{int(d)}.{int(m)}.{y}' if self.L == 'he' else f'{int(d)} {MON[int(m) - 1]} {y}'
+
+    def span(self, e):
+        """The days an event ran: 18-20.12.2026. One day, or two months, falls back to the last day."""
+        a, z = e.get('start') or e['d'], e['d']
+        if a == z or a[:7] != z[:7]:
+            return self.date(z)
+        return f'{int(a[8:])}-{self.date(z)}'
+
+    def month(self, s):
+        y, m, d = s.split('-')
+        return f'{int(m)}.{y}' if self.L == 'he' else f'{MON[int(m) - 1]} {y}'
+
+    def ev(self, e):
+        city = {'Tallin': 'Tallinn'}.get(e['city'], e['city'])
+        f = EV_FMT[self.L].get(e['rank'])
+        if not f or not city or (self.L == 'he' and city not in CITY_HE and '{c}' in f):
+            return e['name']
+        return f.format(c=CITY_HE.get(city, city) if self.L == 'he' else city, y=e['d'][:4])
+
+    def weight(self, w, sex=True):
+        t = self.T[('over' if w[0] == '+' else 'upto')].format(n=w[1:])
+        if not sex:
+            return t
+        g = self.T['men' if w in MEN else 'women']
+        return f'{g}, {t}' if self.L == 'he' else f'{g} {t}'
+
+    def name(self, j): return j['he'] if self.L == 'he' else j['en']
+
+    def place(self, n):
+        if self.L == 'he':
+            return self.T['place'].format(n=n)
+        return self.T['place'].format(n=f"{n}{'st' if n == 1 else 'nd' if n == 2 else 'rd' if n == 3 else 'th'}")
+
+    def rank(self, j):
+        """The official IJF world ranking place. The model's own order is never called a world rank."""
+        return self.T['rank'].format(n=j['wrl']) if j['wrl'] else self.T['unranked']
+
+    def round(self, r): return ROUND_HE.get(r, r) if self.L == 'he' else r
+
+    def change(self, a, b, kind='pct'):
+        """38% → 30% with an up or down mark. The arrow reads left to right in both languages."""
+        f = pct if kind == 'pct' else n2 if kind == 'n2' else (lambda v: str(round(v)))
+        d = (round(b * 100) - round(a * 100)) if kind == 'pct' else round((b - a) * 100) if kind == 'n2' else round(b - a)
+        mark = f'<span class="ch up">▲</span>' if d > 0 else f'<span class="ch dn">▼</span>' if d < 0 else ''
+        return f'<span class="d">{f(a)} → {f(b)}{mark}</span>'
+
+    def share(self, text, item, q, s):
+        u = 'https://wa.me/?text=' + quote(text + ' ' + self.url() + '?utm_source=whatsapp&utm_medium=share')
+        return (f'<div class="share"><p>{esc(q)}<small>{esc(s)}</small></p>'
+                f'<a class="wa" data-item="{item}" href="{u}" target="_blank" rel="noopener">{self.T["share"]}</a></div>')
+
+    def chart(self, cfg): return f'<div class="chart" data-chart="{esc(json.dumps(cfg, ensure_ascii=False))}"></div>'
+
+    def write(self, title, desc, body, image=None):
+        L, T = self.L, self.T
+        o = 'en' if L == 'he' else 'he'
+        img = BASE + '/' + (image or PRE[L] + 'preview.png')
+        ga = '' if PREVIEW else (f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA}"></script>\n<script>window.dataLayer=window.dataLayer||[];'
+                                 f"function gtag(){{dataLayer.push(arguments)}}gtag('js',new Date());gtag('config','{GA}');</script>\n")
+        chrome = f'''<header class="top"><div class="wrap"><a class="brand" href="{self.href()}"><i></i>{T['brand']}</a><span class="ctx">{T['ctx']}</span><a class="lang" href="{self.to(PRE[o] + self.path)}" lang="{o}">{T['other']}</a></div></header>
+<main><div class="wrap">
+{body}
+</div></main>
+<footer><div class="wrap">{T['footer']}</div></footer>'''
+        if PREVIEW:
+            BUNDLE.append(dict(id=pid(self.full), lang=L, title=title, html=chrome))
+            return
+        page = f'''<!doctype html>
+<html lang="{L}" dir="{'rtl' if L == 'he' else 'ltr'}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{esc(title)}</title>
+<meta name="description" content="{esc(desc)}">
+<link rel="canonical" href="{self.url()}">
+<link rel="alternate" hreflang="{L}" href="{self.url()}">
+<link rel="alternate" hreflang="{o}" href="{BASE}/{PRE[o]}{self.path}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{T['brand']}">
+<meta property="og:title" content="{esc(title)}">
+<meta property="og:description" content="{esc(desc)}">
+<meta property="og:url" content="{self.url()}">
+<meta property="og:image" content="{img}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="{'he_IL' if L == 'he' else 'en_US'}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{self.to('favicon.svg')}" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;700;800&family=IBM+Plex+Sans+Hebrew:wght@700&family=IBM+Plex+Sans:wght@700&display=swap">
+<link rel="stylesheet" href="{self.to('site.css')}">
+{ga}<script src="{self.to('site.js')}" defer></script>
+</head>
+<body>
+{chrome}
+</body>
+</html>
+'''
+        p = os.path.join(OUT, self.full, 'index.html')
+        os.makedirs(os.path.dirname(p), exist_ok=True)
+        open(p, 'w').write(page)
+
+
+def yaxis(lo, hi, step, fmt): 
+    t, v = [], lo
+    while v <= hi + 1e-9:
+        t.append(round(v, 4)); v += step
+    return dict(min=lo, max=hi, ticks=t, fmt=fmt)
+
+
+def fights_table(P, fights):
+    T = P.T
+    rows = ''.join(f'<tr><td>{P.round(f["rd"])}</td><td>{bdi(f["opp"])} <small>{f["nat"]}</small></td>'
+                   f'<td class="num"><span class="{"w" if f["won"] else "l"}">{T["win"] if f["won"] else T["loss"]}</span> '
+                   f'<span class="pts">{f["pts"]:+d}</span></td></tr>' for f in fights)
+    return f'<table class="tbl ft"><tr><th>{T["c_round"]}</th><th>{T["c_opp"]}</th><th class="num">{T["pts"]}</th></tr>{rows}</table>'
+
+
+def judoka_row(P, j):
+    T = P.T
+    sub = f'{P.weight(j["w"], False)} · {P.rank(j)}'
+    extra = '' if j['no1'] else f'<small>{T["if_f" if j["sex"] == "W" else "if_m"]}</small>'
+    return (f'<a class="row{"" if j["no1"] else " alt"}" href="{P.href("j/" + j["slug"] + "/")}"><span><span class="nm">{esc(P.name(j))}</span>'
+            f'<small>{sub}</small>{extra}</span><span class="bar"><i style="width:{min(100, j["medal"] / 0.5 * 100):.1f}%"></i></span>'
+            f'<span class="p">{pct(j["medal"])}</span></a>')
+
+
+def event_row(P, e):
+    n = len(e['people'])
+    return (f'<a href="{P.href("e/" + e["id"] + "/")}"><span class="nm">{esc(P.ev(e))}<small>{P.span(e)} · '
+            f'{P.T["isr_1"] if n == 1 else P.T["isr_n"].format(n=n)}</small></span>{P.change(e["exp0"], e["exp1"], "n2")}</a>')
+
+
+def home(L):
+    P = Page(L, ''); T = P.T
+    now, paris, last = D['now'], D['paris'], D['events'][-1]
+    d = now['exp'] - paris['exp']
+    tr = [[t['d'], t['exp'], T['after_paris'] if i == 0 else P.ev(ALL_EV[t['e']])] for i, t in enumerate(D['trend'])]
+    top = max(t[1] for t in tr)
+    hi = max(2.0, -(-top // 0.5) * 0.5)
+    chart = P.chart(dict(label=T['trend_label'], x1=D['as_of'], y=yaxis(0, hi, 0.5, 'num1'),
+                         s=[dict(p=tr, smooth=True)], ann=[dict(i=0, text=T['after_paris'], anchor='start', dx=-2)]))
+    moved = [p for p in last['people'] if p['m0'] is not None and p['m1'] is not None]
+    moved.sort(key=lambda p: -abs(p['m1'] - p['m0']))
+    mv = ''
+    for p in moved[:5]:
+        nm = esc(P.name(p))
+        if p['slug']:
+            nm = f'<a href="{P.href("j/" + p["slug"] + "/")}">{nm}</a>'
+        w, l = sum(f['won'] for f in p['fights']), sum(1 - f['won'] for f in p['fights'])
+        pl = P.place(p['place']) + ' · ' if p['place'] else ''
+        mv += f'<div class="mv"><span class="n">{nm}<small>{P.weight(p["w"], False)} · {pl}{T["rec"].format(r=ltr(f"{w}-{l}"))}</small></span>{P.change(p["m0"], p["m1"])}</div>'
+    steps = ''.join(f'<li><b>{a}</b>{b.format(fights=D["n_fights"] // 1000)}</li>' for a, b in T['steps'])
+    wg = ''
+    for w in WOMEN + MEN:
+        f = D['weights'][w]
+        il = [j for j in D['judoka'] if j['w'] == w and j['no1']]
+        ilt = f'<small class="il">{esc(P.name(il[0]))} {pct(il[0]["medal"])}</small>' if il else ''
+        wg += (f'<a href="{P.href("w/" + wslug(w) + "/")}"><b>{P.weight(w)}</b><small>{T["lead"]}: {bdi(f[0]["name"])} {f[0]["nat"]}</small>{ilt}</a>')
+    body = f'''<p class="kick">{T['updated'].format(ev=esc(P.ev(D['last_event'])), d=P.date(D['as_of']))}</p>
+<h1>{T['h1']}</h1>
+<div class="hero"><div class="big">{n1(now['exp'])}</div><div class="bigsub"><b>{T['exp_lab']}</b><span>{T['one_lab'].format(p=pct(now['one']))}</span></div></div>
+<p class="lede">{T['lede']}</p>
+<section><h2>{T['trend_down'] if d < -0.1 else T['trend_up'] if d > 0.1 else T['trend_flat']}</h2><p class="sub">{T['trend_sub']}</p>{chart}</section>
+<section class="card"><h2>{T['moved_h'].format(ev=esc(P.ev(last)))}</h2>
+<div class="mv"><span class="n"><b>{T['moved_meter']}</b></span>{P.change(last['exp0'], last['exp1'], 'n2')}</div>
+{mv}<a class="more" href="{P.href('e/' + last['id'] + '/')}">{T['all_fights']}</a></section>
+<section><h2>{T['list_h']}</h2><p class="sub">{T['list_sub']}</p>
+<div class="rows">{''.join(judoka_row(P, j) for j in D['judoka'])}</div><p class="note">{T['list_note']}</p></section>
+{P.share(T['share_home'].format(v=n1(now['exp']), p=pct(now['one'])), 'home', T['share_q'], T['share_s'])}
+<section><h2>{T['events_h']}</h2><p class="sub">{T['events_sub']}</p>
+<div class="evs">{''.join(event_row(P, e) for e in D['events'][::-1][:5])}</div><a class="more" href="{P.href('e/')}">{T['all_events']}</a></section>
+<section><h2>{T['weights_h']}</h2><p class="sub">{T['weights_sub']}</p><div class="wg">{wg}</div></section>
+<section><h2>{T['how_h']}</h2><ol class="steps">{steps}</ol><a class="more" href="{P.href('how/')}">{T['how_more']}</a></section>'''
+    P.write(T['title_home'], T['desc_home'], body)
+
+
+def judoka(L, j):
+    P = Page(L, f'j/{j["slug"]}/'); T = P.T
+    nm = P.name(j); f = j['sex'] == 'W'
+    oh = j['odds_hist']
+    a, b = oh[0]['medal'], j['medal']
+    dd = round(b * 100) - round(a * 100)
+    ot = T['j_odds_down' if dd <= -2 else 'j_odds_up' if dd >= 2 else 'j_odds_flat'].format(a=pct(a), b=pct(b))
+    pts = [[o['d'], o['medal'], T['after_paris'] if o['e'] == '2653' else P.ev(ALL_EV[o['e']])] for o in oh]
+    top = max(p[1] for p in pts)
+    step = 0.1 if top <= 0.5 else 0.2
+    c1 = P.chart(dict(label=T['j_odds_label'].format(name=nm), x1=D['as_of'], y=yaxis(0, max(0.2, -(-top // step) * step), step, 'pct'),
+                      s=[dict(p=pts, smooth=True)]))
+    # rating after each event against the 8th best in the weight
+    ra = {}
+    for x in j['fights']:
+        ra[x['e']] = [ALL_EV[x['e']]['d'] if x['e'] in ALL_EV else x['d'], x['r1'], P.ev(ALL_EV[x['e']]) if x['e'] in ALL_EV else '']
+    ra = sorted(ra.values())
+    s8 = [[m + '-01', v] for m, v in j['seed8'] if m + '-01' >= ra[0][0][:8] + '01']
+    vals = [p[1] for p in ra] + [p[1] for p in s8]
+    lo, hi = min(vals) // 100 * 100, -(-max(vals) // 100) * 100
+    c2 = P.chart(dict(label=T['j_rate_label'].format(name=nm), x1=D['as_of'], y=yaxis(lo, hi, 100 if hi - lo <= 500 else 200, 'int'),
+                      s=[dict(p=ra, smooth=True), dict(p=s8, c='ref', smooth=True, name=T['seed8'])]))
+    above = j['rating'] >= s8[-1][1]
+    riv = ''
+    for i, r in enumerate(j['rivals']):
+        h = ltr(f'{r["h2h"][0]}-{r["h2h"][1]}') if r['h2h'] else ''
+        riv += (f'<tr class="{"me" if r["me"] else ""}"><td>{esc(nm) if r["me"] else bdi(r["name"])} <small>{r["nat"]}</small></td>'
+                f'<td class="num">{r["wrl"] or ""}</td><td class="num">{r["rating"]}</td><td class="num">{pct(r["medal"])}</td><td class="num">{h}</td></tr>')
+    # the last four competitions, fight by fight
+    by_e, order = {}, []
+    for x in j['fights']:
+        if x['e'] not in by_e:
+            by_e[x['e']] = []; order.append(x['e'])
+        by_e[x['e']].append(dict(rd=x['rd'], opp=en_opp(x['opp']), nat=x['nat'], won=x['won'], pts=x['r1'] - x['r0']))
+    place = {p[1]: p[3] for p in j['placings']}
+    blocks = ''
+    for eid in order[::-1][:4]:
+        e = ALL_EV.get(eid)
+        title = esc(P.ev(e)) if e else ''
+        if eid in EVENTS:
+            title = f'<a href="{P.href("e/" + eid + "/")}">{title}</a>'
+        meta = P.date(e['d']) + (' · ' + P.place(place[eid]) if eid in place else '')
+        me = next((p for p in EVENTS[eid]['people'] if p['pid'] == j['pid']), None) if eid in EVENTS else None
+        if me and me['m0'] is not None and me['m1'] is not None:
+            meta += f' · {T["e_odds"]} {P.change(me["m0"], me["m1"])}'
+        blocks += f'<div class="person"><h3>{title}</h3><p class="meta">{meta}</p>{fights_table(P, by_e[eid])}</div>'
+    res = ''.join(f'<tr><td class="num" style="text-align:start">{P.date(ALL_EV[p[1]]["d"] if p[1] in ALL_EV else p[0])}</td><td>'
+                  + (f'<a href="{P.href("e/" + p[1] + "/")}">{esc(P.ev(ALL_EV[p[1]]))}</a>' if p[1] in EVENTS else esc(P.ev(ALL_EV[p[1]])) if p[1] in ALL_EV else '')
+                  + f'</td><td class="num">{p[3]}</td></tr>' for p in j['placings'][:12])
+    note = '' if j['no1'] else f'<p class="note">{T["if_f" if f else "if_m"]}.</p>'
+    # written by the build from the numbers, so it appears and goes away by itself: a note when the official
+    # ranking and the model disagree a lot, with the last ten fights as the reason
+    last = j['fights'][-10:]
+    w10 = sum(x['won'] for x in last)
+    if j['wrl'] and j['wrl'] <= 20 and j['frank'] >= j['wrl'] + 5 and len(last) - w10 >= 3:
+        note += f'<p class="gap">{T["gap_low"].format(o=j["wrl"], m=j["frank"], l=len(last) - w10, n=len(last))}</p>'
+    elif j['wrl'] and j['frank'] <= 12 and j['wrl'] >= j['frank'] + 8 and w10 >= 6:
+        note += f'<p class="gap">{T["gap_high"].format(o=j["wrl"], m=j["frank"], w=w10, n=len(last))}</p>'
+    body = f'''<p class="kick"><a href="{P.href('w/' + wslug(j['w']) + '/')}">{P.weight(j['w'])}</a> · {P.rank(j)}</p>
+<h1>{esc(nm)}</h1>
+<div class="jh"><div class="big">{pct(j['medal'])}</div><div class="bigsub"><b>{T['j_medal']}</b><span>{T['j_gold'].format(p=pct(j['gold']))} · {T['j_record'].format(w=j['record'][0], n=j['record'][1])}</span></div></div>
+{'' if 'class="gap"' in note else '<p class="lede">' + (T['j_two'].format(o=j['wrl'], m=j['frank']) if j['wrl'] else T['j_two_un'].format(m=j['frank'])) + '</p>'}{note}
+<section><h2>{ot}</h2><p class="sub">{T['j_odds_sub'].format(d=P.month(oh[0]['d']))}</p>{c1}</section>
+{P.share(T['share_j'].format(name=nm, p=pct(j['medal'])), j['slug'], T['share_jq'].format(name=nm), T['share_s'])}
+<section><h2>{T['j_rate_above' if above else 'j_rate_below']}</h2><p class="sub">{T['j_rate_sub']}</p>
+<div class="key"><span><i></i>{esc(nm)}</span><span><i class="ref"></i>{T['seed8']}</span></div>{c2}</section>
+<section><h2>{T['riv_f' if f else 'riv_m']}</h2><p class="sub">{T['riv_sub_f' if f else 'riv_sub']}</p>
+<table class="tbl"><tr><th>{T['c_name']}</th><th class="num">{T['c_wrl']}</th><th class="num">{T['c_rating']}</th><th class="num">{T['c_medal']}</th><th class="num">{T['c_h2h']}</th></tr>{riv}</table>
+<a class="more" href="{P.href('w/' + wslug(j['w']) + '/')}">{T['full_board']}</a></section>
+<section><h2>{T['fights_h']}</h2>{blocks}</section>
+<section><h2>{T['res_h']}</h2><table class="tbl"><tr><th>{T['c_date']}</th><th>{T['c_event']}</th><th class="num">{T['c_place']}</th></tr>{res}</table></section>
+<a class="more" href="{P.href()}">{T['back_home']}</a>'''
+    P.write(T['j_title'].format(name=nm), T['j_desc'].format(name=nm, w=P.weight(j['w']), p=pct(j['medal'])), body,
+            image=f'{PRE[L]}j/{j["slug"]}/preview.png')
+
+
+def en_opp(n):
+    fam = [x for x in n.split() if x.isupper() and len(x) > 1]
+    giv = [x for x in n.split() if x not in fam]
+    return ' '.join(giv + ['-'.join(y.title() for y in x.split('-')) for x in fam]) or n
+
+
+def weight(L, w):
+    P = Page(L, f'w/{wslug(w)}/'); T = P.T
+    rows = ''
+    for i, r in enumerate(D['weights'][w]):
+        il = r['nat'] == 'ISR'
+        nm = esc(r['he']) if (il and L == 'he' and r['he']) else bdi(r['name'])
+        if r['slug']:
+            nm = f'<a href="{P.href("j/" + r["slug"] + "/")}">{nm}</a>'
+        rows += (f'<tr class="{"me" if il else ""}"><td class="num" style="text-align:start">{i + 1}</td><td>{nm} <small>{r["nat"]}</small></td>'
+                 f'<td class="num">{r["wrl"] or ""}</td><td class="num hide-s">{r["rating"]}</td><td class="num"><span class="mini"><i style="width:{min(100, r["medal"] * 100):.0f}%"></i></span>{pct(r["medal"])}</td>'
+                 f'<td class="num">{pct(r["gold"])}</td></tr>')
+    il = [j for j in D['judoka'] if j['w'] == w]
+    ilh = (f'<div class="rows">{"".join(judoka_row(P, j) for j in il)}</div>' if il else f'<p class="note">{T["w_isr_none"]}</p>')
+    nav = ''.join(f'<a href="{P.href("w/" + wslug(x) + "/")}"><b>{P.weight(x)}</b></a>' for x in (WOMEN if w in WOMEN else MEN) if x != w)
+    body = f'''<p class="kick">{T['ctx']}</p>
+<h1>{T['w_h1'].format(w=P.weight(w))}</h1>
+<p class="lede">{T['w_sub']}</p>
+{ilh}
+<section><table class="tbl"><tr><th></th><th>{T['c_name']}</th><th class="num">{T['c_wrl']}</th><th class="num hide-s">{T['c_rating']}</th><th class="num">{T['c_medal']}</th><th class="num">{T['c_gold']}</th></tr>{rows}</table></section>
+<section><h2>{T['weights_h']}</h2><div class="wg">{nav}</div></section>
+<a class="more" href="{P.href()}">{T['back_home']}</a>'''
+    P.write(T['w_title'].format(w=P.weight(w)), T['w_sub'], body)
+
+
+def event(L, e):
+    P = Page(L, f'e/{e["id"]}/'); T = P.T
+    top = [p for p in e['people'] if p['m0'] is not None or p['m1'] is not None]
+    rest = [p for p in e['people'] if p not in top]
+    blocks = ''
+    for p in top:
+        nm = esc(P.name(p))
+        if p['slug']:
+            nm = f'<a href="{P.href("j/" + p["slug"] + "/")}">{nm}</a>'
+        meta = P.weight(p['w']) + (' · ' + P.place(p['place']) if p['place'] else '')
+        odds = (f'{T["e_odds"]} {P.change(p["m0"], p["m1"])}' if p['m0'] is not None and p['m1'] is not None
+                else f'{T["e_odds"]} <b>{pct(p["m1"] if p["m1"] is not None else p["m0"])}</b>')
+        blocks += (f'<div class="person"><h3>{nm}</h3><p class="meta">{meta}</p><p class="meta">{odds} · {T["e_rating"]} {P.change(p["r0"], p["r1"], "int")}</p>'
+                   f'{fights_table(P, p["fights"])}</div>')
+    rt = ''
+    if rest:
+        rows = ''.join(f'<tr><td>{esc(p["he"]) if L == "he" and p["he"] != p["en"] else bdi(p["en"])}</td><td>{P.weight(p["w"], False)}</td><td class="num">{p["place"] or ""}</td>'
+                       f'<td class="num">{sum(f["won"] for f in p["fights"])}-{sum(1 - f["won"] for f in p["fights"])}</td>'
+                       f'<td class="num"><span class="pts">{p["r1"] - p["r0"]:+d}</span></td></tr>' for p in rest)
+        note = f'<p class="sub">{T["e_rest_note"]}</p>' if T['e_rest_note'] else ''
+        rt = (f'<section><h2>{T["e_rest"]}</h2>{note}<table class="tbl"><tr><th>{T["c_name"]}</th><th></th><th class="num">{T["c_place"]}</th>'
+              f'<th class="num">{T["c_rec"]}</th><th class="num">{T["c_pts"]}</th></tr>{rows}</table></section>')
+    ids = [x['id'] for x in D['events']]; i = ids.index(e['id'])
+    nav = ''.join(event_row(P, D['events'][k]) for k in (i + 1, i - 1) if 0 <= k < len(ids))
+    body = f'''<p class="kick">{P.span(e)}</p>
+<h1>{esc(P.ev(e))}</h1>
+<div class="card" style="margin-top:20px"><div class="mv"><span class="n"><b>{T['e_meter']}</b><small>{T['exp_lab']}</small></span>{P.change(e['exp0'], e['exp1'], 'n2')}</div>
+<div class="mv"><span class="n"><small>{T['one_lab'].format(p='').strip()}</small></span>{P.change(e['one0'], e['one1'])}</div></div>
+{'<section><h2>' + T['e_top'] + '</h2>' + blocks + '</section>' if top else ''}
+{rt}
+<section><div class="evs">{nav}</div><a class="more" href="{P.href('e/')}">{T['back_events']}</a></section>'''
+    P.write(T['e_title'].format(ev=P.ev(e)), T['desc_home'], body)
+
+
+def events(L):
+    P = Page(L, 'e/'); T = P.T
+    body = f'''<p class="kick">{T['ctx']}</p><h1>{T['events_h1']}</h1><p class="lede">{T['events_lede']}</p>
+<div class="evs" style="margin-top:18px">{''.join(event_row(P, e) for e in D['events'][::-1])}</div>
+<a class="more" href="{P.href()}">{T['back_home']}</a>'''
+    P.write(T['events_title'], T['events_lede'], body)
+
+
+def how(L):
+    P = Page(L, 'how/'); T = P.T
+    j = D['judoka'][0]
+    r = next(x for x in j['rivals'] if not x['me'])
+    gap = abs(r['rating'] - j['rating'])
+    p = 1 / (1 + 10 ** ((r['rating'] - j['rating']) / 400))
+    f = dict(fights=D['n_fights'] // 1000, events=D['n_events'], a=esc(P.name(j)), ra=j['rating'], b=bdi(r['name']), rb=r['rating'], gap=gap,
+             p=pct(p), g=round(D['k'] * (1 - p)), l=round(D['k'] * p), k=round(j['medal'] * D['sims'] / 1000), pm=pct(j['medal']))
+    steps = ''.join(f'<section><h2>{i + 1}. {a}</h2>' + ''.join(f'<p>{x.format(**f)}</p>' for x in ps) + '</section>' for i, (a, ps) in enumerate(T['how']))
+    lim = ''.join(f'<li>{x.format(d=P.date(D["as_of"]))}</li>' for x in T['limits'])
+    body = f'''<p class="kick">{T['ctx']}</p><h1>{T['how_h1']}</h1><p class="lede">{T['lede']}</p>
+<div class="prose">{steps}<section><h2>{T['limits_h']}</h2><ul>{lim}</ul></section></div>
+<a class="more" href="{P.href()}">{T['back_home']}</a>'''
+    P.write(T['how_title'], T['lede'], body)
+
+
+SHELL = '''<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Olympic Radar (draft)</title>
+<meta name="claude:search" content="Draft of Olympic Radar, a live forecast site for Israel's judo medals at the Los Angeles 2028 Olympics. Shows expected medals, a trend line since Paris 2024, odds per judoka, weight boards and event recaps, in Hebrew and English. White editorial design with one blue highlight.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;700;800&family=IBM+Plex+Sans+Hebrew:wght@700&family=IBM+Plex+Sans:wght@700&display=swap">
+<link rel="stylesheet" href="site.css">
+<script src="site.js"></script>
+</head>
+<body>
+<div id="app"></div>
+<script>
+/* Draft only: every page of the site lives in pages.json and the #name in the address picks one. */
+fetch('pages.json').then(function(r){return r.json()}).then(function(pages){
+  var by={};pages.forEach(function(p){by[p.id]=p});
+  function show(){var p=by[location.hash.slice(1)]||by.he,h=document.documentElement;
+    h.lang=p.lang;h.dir=p.lang==='he'?'rtl':'ltr';document.title=p.title;
+    document.getElementById('app').innerHTML=p.html;window.scrollTo(0,0);window.radarDraw()}
+  window.addEventListener('hashchange',show);show()});
+</script>
+</body>
+</html>
+'''
+
+
+def main():
+    keep = {}
+    if os.path.isdir(OUT):      # share images are rendered by og.js after the build; keep the old ones until then
+        for root, _, files in os.walk(OUT):
+            for fn in files:
+                if fn.endswith('.png'):
+                    keep[os.path.relpath(os.path.join(root, fn), OUT)] = open(os.path.join(root, fn), 'rb').read()
+        shutil.rmtree(OUT)
+    os.makedirs(OUT)
+    for fn in ('site.css', 'site.js', 'favicon.svg'):
+        shutil.copy(os.path.join(HERE, fn), OUT)
+    for L in ('he', 'en'):
+        home(L); events(L); how(L)
+        for j in D['judoka']:
+            judoka(L, j)
+        for w in MEN + WOMEN:
+            weight(L, w)
+        for e in D['events']:
+            event(L, e)
+    if PREVIEW:
+        with open(os.path.join(OUT, 'pages.json'), 'w') as f:
+            f.write('[\n' + ',\n'.join(json.dumps(p, ensure_ascii=False) for p in BUNDLE) + '\n]\n')
+        open(os.path.join(OUT, 'index.html'), 'w').write(SHELL)
+    for rel, b in keep.items():
+        os.makedirs(os.path.dirname(os.path.join(OUT, rel)), exist_ok=True)
+        open(os.path.join(OUT, rel), 'wb').write(b)
+    if not PREVIEW:
+        urls = sorted(os.path.relpath(r, OUT).replace('.', '').strip('/') for r, _, f in os.walk(OUT) if 'index.html' in f)
+        open(os.path.join(OUT, 'sitemap.xml'), 'w').write(
+            '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+            + ''.join(f'<url><loc>{BASE}/{u + "/" if u else ""}</loc><lastmod>{D["as_of"]}</lastmod></url>\n' for u in urls) + '</urlset>\n')
+        open(os.path.join(OUT, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n')
+        open(os.path.join(OUT, '.nojekyll'), 'w').write('')
+    n = sum(len(f) for _, _, f in os.walk(OUT))
+    print('wrote', n, 'files to', OUT, '(preview)' if PREVIEW else '')
+
+
+if __name__ == '__main__':
+    main()

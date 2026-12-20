@@ -1,0 +1,7 @@
+__pycache__/
+# rebuilt by tidy.py on every run
+judo/contests.csv
+judo/placings.csv
+# build output: the site is published straight from the nightly job
+radar/out/
+radar/preview/

@@ -1,0 +1,47 @@
+# Every night: new IJF results and the official world ranking, ratings, odds, a check against the IJF's own
+# fight lists, the pages and the share images. If any step fails, nothing is published and the site stays
+# as it was. Also runs on every push to main and by hand (Actions > Update and publish > Run workflow).
+name: Update and publish
+on:
+  schedule:
+    - cron: '30 1 * * *'      # 03:30 in Israel in winter, 04:30 in summer
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore: ['**.md']
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: site
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v6
+      - name: Browser for the share images and the page check
+        run: npm install -g playwright && npx playwright install --with-deps chromium
+      - name: Update, check, build
+        run: sh radar/update.sh
+      - name: Save the new data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A judo radar
+          git diff --cached --quiet || git commit -m "Data update $(date -u +%F)"
+          git push
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: radar/out
+  publish:
+    needs: update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v5

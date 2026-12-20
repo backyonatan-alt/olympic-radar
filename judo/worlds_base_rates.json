@@ -1,0 +1,50 @@
+{
+ "source": "src/medals/israel/world/world.json on branch claude/project-thread-k8rnsn (PR 21), rates.judo: judoka with a Worlds medal in an Olympic cycle (Games 2012-2024, Wikipedia): n athletes, m won an Olympic medal, g won gold. gold = a Worlds gold in the cycle, multi = 2+ medals no gold, silver1/bronze1 = one medal.",
+ "judo": {
+  "all": {
+   "n": 533,
+   "m": 159,
+   "g": 48
+  },
+  "gold": {
+   "n": 148,
+   "m": 81,
+   "g": 30
+  },
+  "multi": {
+   "n": 80,
+   "m": 24,
+   "g": 7
+  },
+  "single": {
+   "n": 305,
+   "m": 54,
+   "g": 11
+  },
+  "silver1": {
+   "n": 79,
+   "m": 11,
+   "g": 2
+  },
+  "bronze1": {
+   "n": 226,
+   "m": 43,
+   "g": 9
+  },
+  "prev_yes": {
+   "n": 88,
+   "m": 31,
+   "g": 11
+  },
+  "prev_no": {
+   "n": 322,
+   "m": 90,
+   "g": 26
+  },
+  "single_prev": {
+   "n": 37,
+   "m": 7,
+   "g": 2
+  }
+ }
+}

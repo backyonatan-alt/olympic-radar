@@ -4,7 +4,10 @@
 name: Update and publish
 on:
   schedule:
-    - cron: '30 1 * * *'      # 03:30 in Israel in winter, 04:30 in summer
+    # GitHub can drop a scheduled run when it is busy (it skipped the first night, 21 Dec 2026), so there are two
+    # tries a night, at odd minutes. A second run with nothing new changes nothing.
+    - cron: '47 1 * * *'      # 03:47 in Israel in winter
+    - cron: '13 5 * * *'      # 07:13 in Israel in winter, the backup
   workflow_dispatch:
   push:
     branches: [main]

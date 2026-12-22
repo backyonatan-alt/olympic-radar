@@ -1,0 +1,350 @@
+{
+ "as_of": "2026-12-22",
+ "last_event": {
+  "id": "UCI/Track World Championships/2026",
+  "d": "2026-10-15",
+  "kind": "wch",
+  "city": "Shanghai",
+  "title": "UCI Track World Championships 2026"
+ },
+ "events": {
+  "Olympics/Paris 2024": {
+   "id": "Olympics/Paris 2024",
+   "d": "2024-08-11",
+   "kind": "og",
+   "city": "Paris",
+   "title": "Olympics Paris 2024"
+  },
+  "UCI/Track World Championships/2024": {
+   "id": "UCI/Track World Championships/2024",
+   "d": "2024-10-17",
+   "kind": "wch",
+   "city": "Ballerup",
+   "title": "UCI Track World Championships 2024"
+  },
+  "UEC/Track Elite European Championships/2025": {
+   "id": "UEC/Track Elite European Championships/2025",
+   "d": "2025-02-16",
+   "kind": "ech",
+   "city": "Heusden-Zolder",
+   "title": "UEC Track Elite European Championships 2025"
+  },
+  "ACC/Asian Track Championships/2025": {
+   "id": "ACC/Asian Track Championships/2025",
+   "d": "2025-02-25",
+   "kind": "asc",
+   "city": "Nilai",
+   "title": "ACC Asian Track Championships 2025"
+  },
+  "UCI/Track Nations Cup/2025/Konya": {
+   "id": "UCI/Track Nations Cup/2025/Konya",
+   "d": "2025-03-15",
+   "kind": "nc",
+   "city": "Konya",
+   "title": "UCI Track Nations Cup 2025 Konya"
+  },
+  "COPACI/Campeonato Panamericano de Pista/2025": {
+   "id": "COPACI/Campeonato Panamericano de Pista/2025",
+   "d": "2025-04-03",
+   "kind": "pac",
+   "city": "Asunción",
+   "title": "COPACI Campeonato Panamericano de Pista 2025"
+  },
+  "UCI/Track World Championships/2025": {
+   "id": "UCI/Track World Championships/2025",
+   "d": "2025-10-23",
+   "kind": "wch",
+   "city": "Santiago",
+   "title": "UCI Track World Championships 2025"
+  },
+  "UEC/Track Elite European Championships/2026": {
+   "id": "UEC/Track Elite European Championships/2026",
+   "d": "2026-02-05",
+   "kind": "ech",
+   "city": "Konya",
+   "title": "UEC Track Elite European Championships 2026"
+  },
+  "COPACI/Campeonato Panamericano de Pista/2026": {
+   "id": "COPACI/Campeonato Panamericano de Pista/2026",
+   "d": "2026-02-19",
+   "kind": "pac",
+   "city": "Santiago",
+   "title": "COPACI Campeonato Panamericano de Pista 2026"
+  },
+  "UCI/Track World Cup/2026/Round 1": {
+   "id": "UCI/Track World Cup/2026/Round 1",
+   "d": "2026-03-07",
+   "kind": "awc",
+   "city": "Perth",
+   "title": "UCI Track World Cup 2026 Round 1"
+  },
+  "ACC/Asian Track Championships/2026": {
+   "id": "ACC/Asian Track Championships/2026",
+   "d": "2026-03-26",
+   "kind": "asc",
+   "city": "Tagaytay",
+   "title": "ACC Asian Track Championships 2026"
+  },
+  "UCI/Track World Cup/2026/Round 2": {
+   "id": "UCI/Track World Cup/2026/Round 2",
+   "d": "2026-04-18",
+   "kind": "awc",
+   "city": "Hong Kong",
+   "title": "UCI Track World Cup 2026 Round 2"
+  },
+  "UCI/Track World Cup/2026/Round 3": {
+   "id": "UCI/Track World Cup/2026/Round 3",
+   "d": "2026-04-25",
+   "kind": "awc",
+   "city": "Nilai",
+   "title": "UCI Track World Cup 2026 Round 3"
+  },
+  "UCI/Track World Championships/2026": {
+   "id": "UCI/Track World Championships/2026",
+   "d": "2026-10-15",
+   "kind": "wch",
+   "city": "Shanghai",
+   "title": "UCI Track World Championships 2026"
+  }
+ },
+ "worlds": "UCI/Track World Championships/2026",
+ "now": {
+  "exp": 0.0464,
+  "one": 0.0464
+ },
+ "me": {
+  "name": "Mikhail Yakovlev",
+  "nat": "ISR",
+  "medal": 0.0464,
+  "final": 0.1325,
+  "gold": 0.012,
+  "n": 14,
+  "w": null,
+  "place": 13
+ },
+ "board": [
+  {
+   "name": "Harrie Lavreysen",
+   "nat": "NED",
+   "medal": 0.6761,
+   "final": 0.8326,
+   "gold": 0.3083,
+   "n": 20,
+   "w": 1,
+   "place": 1
+  },
+  {
+   "name": "Matthew Richardson",
+   "nat": "GBR",
+   "medal": 0.3453,
+   "final": 0.5632,
+   "gold": 0.1163,
+   "n": 12,
+   "w": null,
+   "place": 2
+  },
+  {
+   "name": "Kaiya Ota",
+   "nat": "JPN",
+   "medal": 0.2789,
+   "final": 0.4943,
+   "gold": 0.0891,
+   "n": 12,
+   "w": 4,
+   "place": 3
+  },
+  {
+   "name": "Shinji Nakano",
+   "nat": "JPN",
+   "medal": 0.2231,
+   "final": 0.4217,
+   "gold": 0.0678,
+   "n": 15,
+   "w": 3,
+   "place": 4
+  },
+  {
+   "name": "Maximilian Dörnbach",
+   "nat": "GER",
+   "medal": 0.2196,
+   "final": 0.416,
+   "gold": 0.0668,
+   "n": 9,
+   "w": 2,
+   "place": 5
+  },
+  {
+   "name": "Azizulhasni Awang",
+   "nat": "MAS",
+   "medal": 0.1812,
+   "final": 0.3651,
+   "gold": 0.0571,
+   "n": 10,
+   "w": null,
+   "place": 6
+  },
+  {
+   "name": "Leigh Hoffman",
+   "nat": "AUS",
+   "medal": 0.1664,
+   "final": 0.3442,
+   "gold": 0.0505,
+   "n": 17,
+   "w": null,
+   "place": 7
+  },
+  {
+   "name": "Nicholas Paul",
+   "nat": "TTO",
+   "medal": 0.1421,
+   "final": 0.3098,
+   "gold": 0.0405,
+   "n": 17,
+   "w": null,
+   "place": 8
+  },
+  {
+   "name": "Jeffrey Hoogland",
+   "nat": "NED",
+   "medal": 0.1106,
+   "final": 0.2546,
+   "gold": 0.0309,
+   "n": 9,
+   "w": null,
+   "place": 9
+  },
+  {
+   "name": "Tom Derache",
+   "nat": "FRA",
+   "medal": 0.0974,
+   "final": 0.2303,
+   "gold": 0.027,
+   "n": 18,
+   "w": 9,
+   "place": 10
+  },
+  {
+   "name": "Daniel Barber",
+   "nat": "AUS",
+   "medal": 0.0701,
+   "final": 0.1803,
+   "gold": 0.0194,
+   "n": 11,
+   "w": 7,
+   "place": 11
+  },
+  {
+   "name": "Han Xie",
+   "nat": "CHN",
+   "medal": 0.0595,
+   "final": 0.1612,
+   "gold": 0.0159,
+   "n": 20,
+   "w": 8,
+   "place": 12
+  },
+  {
+   "name": "Mikhail Yakovlev",
+   "nat": "ISR",
+   "medal": 0.0464,
+   "final": 0.1325,
+   "gold": 0.012,
+   "n": 14,
+   "w": null,
+   "place": 13
+  }
+ ],
+ "trend": [
+  {
+   "d": "2025-10-24",
+   "e": "UCI/Track World Championships/2025",
+   "medal": 0.1125,
+   "exp": 0.1125
+  },
+  {
+   "d": "2026-02-06",
+   "e": "UEC/Track Elite European Championships/2026",
+   "medal": 0.1072,
+   "exp": 0.1072
+  },
+  {
+   "d": "2026-02-20",
+   "e": "COPACI/Campeonato Panamericano de Pista/2026",
+   "medal": 0.1013,
+   "exp": 0.1013
+  },
+  {
+   "d": "2026-03-08",
+   "e": "UCI/Track World Cup/2026/Round 1",
+   "medal": 0.1032,
+   "exp": 0.1032
+  },
+  {
+   "d": "2026-03-27",
+   "e": "ACC/Asian Track Championships/2026",
+   "medal": 0.1042,
+   "exp": 0.1042
+  },
+  {
+   "d": "2026-04-19",
+   "e": "UCI/Track World Cup/2026/Round 2",
+   "medal": 0.0751,
+   "exp": 0.0751
+  },
+  {
+   "d": "2026-04-26",
+   "e": "UCI/Track World Cup/2026/Round 3",
+   "medal": 0.0596,
+   "exp": 0.0596
+  },
+  {
+   "d": "2026-10-16",
+   "e": "UCI/Track World Championships/2026",
+   "medal": 0.0452,
+   "exp": 0.0452
+  }
+ ],
+ "results": [
+  {
+   "e": "Olympics/Paris 2024",
+   "d": "2024-08-11",
+   "stage": "qf"
+  },
+  {
+   "e": "UCI/Track World Championships/2024",
+   "d": "2024-10-17",
+   "stage": "final",
+   "place": 2
+  },
+  {
+   "e": "UEC/Track Elite European Championships/2025",
+   "d": "2025-02-16",
+   "stage": "minor",
+   "place": 7
+  },
+  {
+   "e": "UCI/Track World Championships/2025",
+   "d": "2025-10-23",
+   "stage": "final",
+   "place": 5
+  },
+  {
+   "e": "UCI/Track World Cup/2026/Round 1",
+   "d": "2026-03-07",
+   "stage": "final",
+   "place": 5
+  },
+  {
+   "e": "UCI/Track World Cup/2026/Round 2",
+   "d": "2026-04-18",
+   "stage": "minor",
+   "place": 12
+  },
+  {
+   "e": "UCI/Track World Championships/2026",
+   "d": "2026-10-15",
+   "stage": "r2"
+  }
+ ],
+ "n_races": 318
+}

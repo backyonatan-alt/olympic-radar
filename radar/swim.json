@@ -1,0 +1,556 @@
+{
+ "as_of": "2026-12-22",
+ "year": 2026,
+ "years": [
+  2024,
+  2025,
+  2026
+ ],
+ "now": {
+  "exp": 0.2254,
+  "one": 0.2057
+ },
+ "ps": [
+  0.0089,
+  0.0117,
+  0.019,
+  0.0117,
+  0.0124,
+  0.085,
+  0.0099,
+  0.0104,
+  0.019,
+  0.0089,
+  0.011,
+  0.0175
+ ],
+ "trend": [
+  {
+   "d": "2024-08-11",
+   "exp": 0.6275,
+   "one": 0.4764,
+   "kind": "rank",
+   "y": 2024,
+   "city": ""
+  },
+  {
+   "d": "2025-08-02",
+   "exp": 0.3197,
+   "one": 0.277,
+   "kind": "rank",
+   "y": 2025,
+   "city": ""
+  },
+  {
+   "d": "2026-12-03",
+   "exp": 0.2254,
+   "one": 0.2057,
+   "kind": "rank",
+   "y": 2026,
+   "city": ""
+  }
+ ],
+ "n_now": 12,
+ "people": [
+  {
+   "en": "Tomer Shuster",
+   "he": "תומר שוסטר",
+   "medal": 0.085,
+   "best": {
+    "stroke": "BACKSTROKE",
+    "dist": 50,
+    "ranks": {
+     "2024": 42,
+     "2025": 38,
+     "2026": 7
+    }
+   }
+  },
+  {
+   "en": "Anastasia Gorbenko",
+   "he": "אנסטסיה גורבנקו",
+   "medal": 0.019,
+   "best": {
+    "stroke": "MEDLEY",
+    "dist": 200,
+    "ranks": {
+     "2024": 7,
+     "2025": 11,
+     "2026": 19
+    }
+   }
+  },
+  {
+   "en": "Denis Loktev",
+   "he": "דניס לוקטב",
+   "medal": 0.019,
+   "best": {
+    "stroke": "FREESTYLE",
+    "dist": 200,
+    "ranks": {
+     "2025": 31,
+     "2026": 19
+    }
+   }
+  },
+  {
+   "en": "Lea Polonsky",
+   "he": "לאה פולונסקי",
+   "medal": 0.0117,
+   "best": {
+    "stroke": "MEDLEY",
+    "dist": 200,
+    "ranks": {
+     "2024": 18,
+     "2025": 22,
+     "2026": 26
+    }
+   }
+  },
+  {
+   "en": "Eitan Ben Shitrit",
+   "he": "Eitan Ben Shitrit",
+   "medal": 0.011,
+   "best": {
+    "stroke": "MEDLEY",
+    "dist": 200,
+    "ranks": {
+     "2025": 30,
+     "2026": 27
+    }
+   }
+  },
+  {
+   "en": "Martin Kartavi",
+   "he": "Martin Kartavi",
+   "medal": 0.0104,
+   "best": {
+    "stroke": "FREESTYLE",
+    "dist": 50,
+    "ranks": {
+     "2024": 34,
+     "2025": 28,
+     "2026": 28
+    }
+   }
+  },
+  {
+   "en": "Meiron Amir Cheruti",
+   "he": "מירון חרותי",
+   "medal": 0.0099,
+   "best": {
+    "stroke": "FREESTYLE",
+    "dist": 50,
+    "ranks": {
+     "2024": 27,
+     "2025": 10,
+     "2026": 29
+    }
+   }
+  },
+  {
+   "en": "Alexey Glivinskiy",
+   "he": "אלכסיי גליבינסקי",
+   "medal": 0.0089,
+   "best": {
+    "stroke": "MEDLEY",
+    "dist": 200,
+    "ranks": {
+     "2025": 23,
+     "2026": 31
+    }
+   }
+  }
+ ],
+ "swims": [
+  {
+   "en": "Tomer Shuster",
+   "pid": "cc53bf92-26eb-4092-9e70-be65dbc98abe",
+   "sex": "M",
+   "stroke": "BACKSTROKE",
+   "dist": 50,
+   "ranks": {
+    "2024": 42,
+    "2025": 38,
+    "2026": 7
+   },
+   "he": "תומר שוסטר"
+  },
+  {
+   "en": "Anastasia Gorbenko",
+   "pid": "b62251f7-73bf-40c8-8138-2e9e142f3a87",
+   "sex": "F",
+   "stroke": "MEDLEY",
+   "dist": 200,
+   "ranks": {
+    "2024": 7,
+    "2025": 11,
+    "2026": 19
+   },
+   "he": "אנסטסיה גורבנקו"
+  },
+  {
+   "en": "Denis Loktev",
+   "pid": "83a0b97f-2237-41c6-992b-b3c817f56279",
+   "sex": "M",
+   "stroke": "FREESTYLE",
+   "dist": 200,
+   "ranks": {
+    "2025": 31,
+    "2026": 19
+   },
+   "he": "דניס לוקטב"
+  },
+  {
+   "en": "Tomer Shuster",
+   "pid": "cc53bf92-26eb-4092-9e70-be65dbc98abe",
+   "sex": "M",
+   "stroke": "BACKSTROKE",
+   "dist": 100,
+   "ranks": {
+    "2026": 20
+   },
+   "he": "תומר שוסטר"
+  },
+  {
+   "en": "Anastasia Gorbenko",
+   "pid": "b62251f7-73bf-40c8-8138-2e9e142f3a87",
+   "sex": "F",
+   "stroke": "MEDLEY",
+   "dist": 400,
+   "ranks": {
+    "2024": 5,
+    "2026": 25
+   },
+   "he": "אנסטסיה גורבנקו"
+  },
+  {
+   "en": "Anastasia Gorbenko",
+   "pid": "b62251f7-73bf-40c8-8138-2e9e142f3a87",
+   "sex": "F",
+   "stroke": "BREASTSTROKE",
+   "dist": 100,
+   "ranks": {
+    "2024": 18,
+    "2025": 25,
+    "2026": 26
+   },
+   "he": "אנסטסיה גורבנקו"
+  },
+  {
+   "en": "Lea Polonsky",
+   "pid": "f1f2f349-4ce1-4487-8c68-aadb0b2b6c22",
+   "sex": "F",
+   "stroke": "MEDLEY",
+   "dist": 200,
+   "ranks": {
+    "2024": 18,
+    "2025": 22,
+    "2026": 26
+   },
+   "he": "לאה פולונסקי"
+  },
+  {
+   "en": "Eitan Ben Shitrit",
+   "pid": "37027c19-b8c0-4094-b2be-b517a9ec82d6",
+   "sex": "M",
+   "stroke": "MEDLEY",
+   "dist": 200,
+   "ranks": {
+    "2025": 30,
+    "2026": 27
+   },
+   "he": "Eitan Ben Shitrit"
+  },
+  {
+   "en": "Martin Kartavi",
+   "pid": "0bbfd97b-1e3e-4edc-9f52-48cc31f90fe4",
+   "sex": "M",
+   "stroke": "FREESTYLE",
+   "dist": 50,
+   "ranks": {
+    "2024": 34,
+    "2025": 28,
+    "2026": 28
+   },
+   "he": "Martin Kartavi"
+  },
+  {
+   "en": "Meiron Amir Cheruti",
+   "pid": "1c42c91c-da13-4c0f-be61-29562bda881f",
+   "sex": "M",
+   "stroke": "FREESTYLE",
+   "dist": 50,
+   "ranks": {
+    "2024": 27,
+    "2025": 10,
+    "2026": 29
+   },
+   "he": "מירון חרותי"
+  },
+  {
+   "en": "Anastasia Gorbenko",
+   "pid": "b62251f7-73bf-40c8-8138-2e9e142f3a87",
+   "sex": "F",
+   "stroke": "BREASTSTROKE",
+   "dist": 50,
+   "ranks": {
+    "2024": 39,
+    "2025": 12,
+    "2026": 31
+   },
+   "he": "אנסטסיה גורבנקו"
+  },
+  {
+   "en": "Alexey Glivinskiy",
+   "pid": "959f357c-0021-4056-bfda-5f931cf46575",
+   "sex": "M",
+   "stroke": "MEDLEY",
+   "dist": 200,
+   "ranks": {
+    "2025": 23,
+    "2026": 31
+   },
+   "he": "אלכסיי גליבינסקי"
+  },
+  {
+   "en": "Anastasia Gorbenko",
+   "pid": "b62251f7-73bf-40c8-8138-2e9e142f3a87",
+   "sex": "F",
+   "stroke": "BACKSTROKE",
+   "dist": 200,
+   "ranks": {
+    "2024": 11
+   },
+   "he": "אנסטסיה גורבנקו"
+  },
+  {
+   "en": "Meiron Amir Cheruti",
+   "pid": "1c42c91c-da13-4c0f-be61-29562bda881f",
+   "sex": "M",
+   "stroke": "BUTTERFLY",
+   "dist": 50,
+   "ranks": {
+    "2024": 11,
+    "2025": 25
+   },
+   "he": "מירון חרותי"
+  },
+  {
+   "en": "Anastasia Gorbenko",
+   "pid": "b62251f7-73bf-40c8-8138-2e9e142f3a87",
+   "sex": "F",
+   "stroke": "BACKSTROKE",
+   "dist": 100,
+   "ranks": {
+    "2024": 12,
+    "2025": 14
+   },
+   "he": "אנסטסיה גורבנקו"
+  },
+  {
+   "en": "Ron Polonsky",
+   "pid": "e8bbdeab-6a50-4e7c-a729-4198c5e47513",
+   "sex": "M",
+   "stroke": "MEDLEY",
+   "dist": 200,
+   "ranks": {
+    "2024": 12
+   },
+   "he": "רון פולונסקי"
+  },
+  {
+   "en": "Anastasia Gorbenko",
+   "pid": "b62251f7-73bf-40c8-8138-2e9e142f3a87",
+   "sex": "F",
+   "stroke": "BACKSTROKE",
+   "dist": 50,
+   "ranks": {
+    "2025": 14
+   },
+   "he": "אנסטסיה גורבנקו"
+  },
+  {
+   "en": "Michael Laitarovsky",
+   "pid": "621be163-7167-47f4-b1a0-38def0687634",
+   "sex": "M",
+   "stroke": "BACKSTROKE",
+   "dist": 50,
+   "ranks": {
+    "2024": 15
+   },
+   "he": "Michael Laitarovsky"
+  },
+  {
+   "en": "Kristian Pitshugin",
+   "pid": "df3257d1-9e3d-4433-a347-c86c937096d7",
+   "sex": "M",
+   "stroke": "BREASTSTROKE",
+   "dist": 50,
+   "ranks": {
+    "2024": 17,
+    "2025": 36
+   },
+   "he": "Kristian Pitshugin"
+  },
+  {
+   "en": "Anastasia Gorbenko",
+   "pid": "b62251f7-73bf-40c8-8138-2e9e142f3a87",
+   "sex": "F",
+   "stroke": "FREESTYLE",
+   "dist": 200,
+   "ranks": {
+    "2024": 18
+   },
+   "he": "אנסטסיה גורבנקו"
+  },
+  {
+   "en": "Gal Cohen Groumi",
+   "pid": "db3ca7c3-adec-4373-88a2-68f04ffa4398",
+   "sex": "M",
+   "stroke": "BUTTERFLY",
+   "dist": 100,
+   "ranks": {
+    "2024": 20,
+    "2025": 28
+   },
+   "he": "גל כהן גרומי"
+  },
+  {
+   "en": "Aviv Barzelay",
+   "pid": "6f9b1dc2-2c0f-4ca3-8905-76f5be5b4541",
+   "sex": "F",
+   "stroke": "BACKSTROKE",
+   "dist": 200,
+   "ranks": {
+    "2024": 21
+   },
+   "he": "Aviv Barzelay"
+  },
+  {
+   "en": "Adam Maraana",
+   "pid": "2f11b632-ce8b-47d6-a063-2acf6d6e6db4",
+   "sex": "M",
+   "stroke": "BACKSTROKE",
+   "dist": 100,
+   "ranks": {
+    "2024": 25
+   },
+   "he": "Adam Maraana"
+  },
+  {
+   "en": "Daria Golovaty",
+   "pid": "d0b1693b-d255-4aaa-9331-177ec079baaa",
+   "sex": "F",
+   "stroke": "FREESTYLE",
+   "dist": 200,
+   "ranks": {
+    "2024": 26
+   },
+   "he": "Daria Golovaty"
+  },
+  {
+   "en": "Bar Soloveychik",
+   "pid": "ff72ab88-851c-41c9-9a92-b90664fa2c17",
+   "sex": "M",
+   "stroke": "FREESTYLE",
+   "dist": 400,
+   "ranks": {
+    "2024": 27
+   },
+   "he": "Bar Soloveychik"
+  },
+  {
+   "en": "Arielle Hayon",
+   "pid": "dac6f504-c063-44ea-abf8-79d6d263d67c",
+   "sex": "F",
+   "stroke": "BUTTERFLY",
+   "dist": 100,
+   "ranks": {
+    "2025": 27
+   },
+   "he": "Arielle Hayon"
+  },
+  {
+   "en": "David Gerchik",
+   "pid": "320fcdb9-2e16-4c40-967d-f4db74c771f2",
+   "sex": "M",
+   "stroke": "BACKSTROKE",
+   "dist": 200,
+   "ranks": {
+    "2024": 28
+   },
+   "he": "David Gerchik"
+  },
+  {
+   "en": "Ron Polonsky",
+   "pid": "e8bbdeab-6a50-4e7c-a729-4198c5e47513",
+   "sex": "M",
+   "stroke": "BREASTSTROKE",
+   "dist": 100,
+   "ranks": {
+    "2024": 28
+   },
+   "he": "רון פולונסקי"
+  },
+  {
+   "en": "Matan Roditi",
+   "pid": "60ce517d-ec90-4d16-867d-67617a8ea8b5",
+   "sex": "M",
+   "stroke": "FREESTYLE",
+   "dist": 1500,
+   "ranks": {
+    "2024": 28
+   },
+   "he": "Matan Roditi"
+  },
+  {
+   "en": "Inbar Ono Danziger",
+   "pid": "3132d69d-00cd-4f07-9d3f-8b35b9774c3e",
+   "sex": "M",
+   "stroke": "BACKSTROKE",
+   "dist": 200,
+   "ranks": {
+    "2025": 31
+   },
+   "he": "Inbar Ono Danziger"
+  }
+ ],
+ "groups": [
+  {
+   "lo": 0,
+   "hi": 3,
+   "n": 324,
+   "medals": 134
+  },
+  {
+   "lo": 4,
+   "hi": 8,
+   "n": 540,
+   "medals": 79
+  },
+  {
+   "lo": 9,
+   "hi": 16,
+   "n": 864,
+   "medals": 39
+  },
+  {
+   "lo": 17,
+   "hi": 30,
+   "n": 1448,
+   "medals": 10
+  },
+  {
+   "lo": 30,
+   "hi": 999,
+   "n": 385,
+   "medals": 1
+  }
+ ],
+ "test": {
+  "n": 3561,
+  "brier": 0.0534,
+  "flat": 0.0684
+ }
+}

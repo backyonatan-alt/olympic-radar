@@ -20,3 +20,7 @@ Working files only. Nothing here is on the site.
 Rebuild: `python3 fetch.py && python3 tidy.py && python3 backtest.py > backtest.txt && python3 odds.py`.
 The cloud workspace needs the "data-stories hub data" environment to reach data.ijf.org.
 - `raw/` copy: project files `la2028-judo/ijf-raw-2012-2026.tar` (as downloaded 20 Dec 2026).
+
+## Mixed team
+
+`team.py` (model and backtest) and `team_data.py` (writes `radar/team.json`, page `/judo/team/`). Six places per country filled from the individual ratings, first to four wins, 16 teams. `team_matches.csv` and `team_medals.csv` hold all 11 mixed team events at the Worlds and Olympics since 2017, from Wikipedia: the IJF API has no team results. Brier 19 months ahead 0.117, equal chance 0.186. The odds count inside judo.

@@ -53,3 +53,17 @@ A small flag sits in front of every foreign judoka's name (Yonatan asked for it,
 rendered once from the open `flag-icons` set (MIT, licence text in `flags/`), named by two-letter country code. `ISO` in `build.py` maps
 the IJF's three-letter codes to them. A code with no entry shows its letters only: neutral athletes (AIN), the IJF and refugee teams,
 and Chinese Taipei. On phones the weight cards drop the word "leader" so flag and name fit one line.
+
+## The "Next up" box
+
+- `fixtures.py` writes `fixtures.json`: the coming competitions of every sport that the models count. Judo (with entry lists), floor,
+  the rhythmic group and windsurfing come from the federations' calendars. Cycling, swimming and the marathon are typed in
+  `fixtures.csv` with a source per row. When a sport runs out of rows there, its box disappears, so add the next ones.
+- The box gives facts only: which competition, when, who to follow (in judo the entered Israelis, once the entry list has them).
+  A first version showed each athlete's odds after a win. Yonatan dropped it on 22 Dec 2026 as too speculative. Do not bring it back.
+
+## How many medals
+
+`how_many()` in `build.py`: the chance of 0, 1, 2... medals from every medal chance on the radar, each on its own (no link between
+athletes). It is left out if the chances do not add up to the main number. The goal of 8 medals is from the Olympic Committee's strategic
+plan (one.co.il/Article/469941.html). The Paris figures (Lanir 5%, Paltchik 15%, 19 months before) are in `judo/REPORT.md`.

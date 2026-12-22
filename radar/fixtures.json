@@ -1,0 +1,692 @@
+{
+ "judo": [
+  {
+   "id": "3393",
+   "start": "2027-01-23",
+   "d": "2027-01-24",
+   "name": "Casablanca African Open 2027",
+   "rank": "African Open",
+   "tier": "CO",
+   "city": "Casablanca",
+   "entries": 112,
+   "isr": []
+  },
+  {
+   "id": "3394",
+   "start": "2027-01-30",
+   "d": "2027-01-31",
+   "name": "Sofia European Open 2027",
+   "rank": "European Open",
+   "tier": "CO",
+   "city": "Sofia",
+   "entries": 55,
+   "isr": []
+  },
+  {
+   "id": "3395",
+   "start": "2027-01-30",
+   "d": "2027-01-31",
+   "name": "Tunis African Open 2027",
+   "rank": "African Open",
+   "tier": "CO",
+   "city": "Tunis",
+   "entries": 47,
+   "isr": []
+  },
+  {
+   "id": "3376",
+   "start": "2027-02-05",
+   "d": "2027-02-07",
+   "name": "Paris Grand Slam 2027",
+   "rank": "Grand Slam",
+   "tier": "GS",
+   "city": "Paris",
+   "entries": 151,
+   "isr": []
+  },
+  {
+   "id": "3397",
+   "start": "2027-02-13",
+   "d": "2027-02-14",
+   "name": "Ljubljana European Open 2027",
+   "rank": "European Open",
+   "tier": "CO",
+   "city": "Ljubljana",
+   "entries": 13,
+   "isr": []
+  },
+  {
+   "id": "3378",
+   "start": "2027-02-19",
+   "d": "2027-02-21",
+   "name": "Baku  Grand Slam 2027",
+   "rank": "Grand Slam",
+   "tier": "GS",
+   "city": "Baku",
+   "entries": 10,
+   "isr": []
+  },
+  {
+   "id": "3398",
+   "start": "2027-02-27",
+   "d": "2027-02-28",
+   "name": "Warsaw European Open 2027",
+   "rank": "European Open",
+   "tier": "CO",
+   "city": "Warsaw"
+  },
+  {
+   "id": "3510",
+   "start": "2027-02-27",
+   "d": "2027-02-28",
+   "name": "Panama Panamerican Open 2027",
+   "rank": "Panamerica Open",
+   "tier": "CO",
+   "city": "Panama City"
+  },
+  {
+   "id": "3377",
+   "start": "2027-03-05",
+   "d": "2027-03-07",
+   "name": "Tashkent Grand Slam 2027",
+   "rank": "Grand Slam",
+   "tier": "GS",
+   "city": "Tashkent"
+  },
+  {
+   "id": "3379",
+   "start": "2027-03-12",
+   "d": "2027-03-14",
+   "name": "Grand Prix Upper Austria 2027",
+   "rank": "Grand Prix",
+   "tier": "GP",
+   "city": "Linz"
+  },
+  {
+   "id": "3511",
+   "start": "2027-03-20",
+   "d": "2027-03-21",
+   "name": "Asuncion Panamerican Open 2027",
+   "rank": "Panamerica Open",
+   "tier": "CO",
+   "city": "Asuncion"
+  },
+  {
+   "id": "3380",
+   "start": "2027-03-26",
+   "d": "2027-03-28",
+   "name": "Tbilisi Grand Slam 2027",
+   "rank": "Grand Slam",
+   "tier": "GS",
+   "city": "Tbilisi"
+  },
+  {
+   "id": "3399",
+   "start": "2027-03-27",
+   "d": "2027-03-28",
+   "name": "Cairo African Open 2027",
+   "rank": "African Open",
+   "tier": "CO",
+   "city": "Cairo"
+  },
+  {
+   "id": "3402",
+   "start": "2027-04-08",
+   "d": "2027-04-09",
+   "name": "Panamerican Senior Championships 2027 Individuals",
+   "rank": "Panamerica Championships",
+   "tier": "CC",
+   "city": "TBC"
+  },
+  {
+   "id": "3404",
+   "start": "2027-04-15",
+   "d": "2027-04-18",
+   "name": "European Senior Championships 2027 Individuals",
+   "rank": "European Championships",
+   "tier": "CC",
+   "city": "Apeldoorn"
+  },
+  {
+   "id": "3422",
+   "start": "2027-04-19",
+   "d": "2027-04-21",
+   "name": "Asian Senior Championships 2027 Individuals",
+   "rank": "Asian Championships",
+   "tier": "CC",
+   "city": "Kuwait city"
+  },
+  {
+   "id": "3400",
+   "start": "2027-04-23",
+   "d": "2027-04-23",
+   "name": "African Senior Championships 2027 Individuals",
+   "rank": "African Championships",
+   "tier": "CC",
+   "city": "Algiers"
+  },
+  {
+   "id": "3405",
+   "start": "2027-04-24",
+   "d": "2027-04-25",
+   "name": "Benidorm European Open 2027",
+   "rank": "European Open",
+   "tier": "CO",
+   "city": "Benidorm"
+  },
+  {
+   "id": "3381",
+   "start": "2027-04-30",
+   "d": "2027-05-02",
+   "name": "Dushanbe Grand Slam 2027",
+   "rank": "Grand Slam",
+   "tier": "GS",
+   "city": "Dushanbe"
+  },
+  {
+   "id": "3407",
+   "start": "2027-05-22",
+   "d": "2027-05-23",
+   "name": "Tartu European Open 2027",
+   "rank": "European Open",
+   "tier": "CO",
+   "city": "Tartu"
+  },
+  {
+   "id": "3504",
+   "start": "2027-05-30",
+   "d": "2027-05-30",
+   "name": "Ne-Waza European Judo Championships 2027",
+   "rank": "European Championships",
+   "tier": "CC",
+   "city": "Tartu"
+  },
+  {
+   "id": "3390",
+   "start": "2027-06-07",
+   "d": "2027-06-13",
+   "name": "Astana World Senior Championships 2027 Individuals",
+   "rank": "World Championships",
+   "tier": "WC",
+   "city": "Astana"
+  },
+  {
+   "id": "3382",
+   "start": "2027-06-25",
+   "d": "2027-06-27",
+   "name": "Ulaanbaatar Grand Slam 2027",
+   "rank": "Grand Slam",
+   "tier": "GS",
+   "city": "Ulaanbaatar"
+  },
+  {
+   "id": "3409",
+   "start": "2027-06-26",
+   "d": "2027-06-27",
+   "name": "Johannesburg African Open 2027",
+   "rank": "African Open",
+   "tier": "CO",
+   "city": "Johannesburg"
+  },
+  {
+   "id": "3512",
+   "start": "2027-06-26",
+   "d": "2027-06-27",
+   "name": "Guatemala Panamerican Open 2027",
+   "rank": "Panamerica Open",
+   "tier": "CO",
+   "city": "Guatemala"
+  },
+  {
+   "id": "3383",
+   "start": "2027-07-02",
+   "d": "2027-07-04",
+   "name": "Qingdao Grand Prix 2027",
+   "rank": "Grand Prix",
+   "tier": "GP",
+   "city": "Qingdao"
+  },
+  {
+   "id": "3410",
+   "start": "2027-07-10",
+   "d": "2027-07-11",
+   "name": "Taipei Asian Open 2027",
+   "rank": "Asian Open",
+   "tier": "CO",
+   "city": "TBD"
+  },
+  {
+   "id": "3411",
+   "start": "2027-07-17",
+   "d": "2027-07-18",
+   "name": "Sarajevo European Open 2027",
+   "rank": "European Open",
+   "tier": "CO",
+   "city": "Sarajevo"
+  },
+  {
+   "id": "3412",
+   "start": "2027-07-27",
+   "d": "2027-07-27",
+   "name": "Pacific Games Oceania Senior Championships 2027 Individuals",
+   "rank": "Oceanian Championships",
+   "tier": "CC",
+   "city": "Tahiti"
+  },
+  {
+   "id": "3414",
+   "start": "2027-07-31",
+   "d": "2027-08-01",
+   "name": "Podgorica European Open 2027",
+   "rank": "European Open",
+   "tier": "CO",
+   "city": "Podgorica"
+  },
+  {
+   "id": "3416",
+   "start": "2027-07-31",
+   "d": "2027-08-03",
+   "name": "XX Pan American Games Lima 2027",
+   "rank": "Panamerica Championships",
+   "tier": "CC",
+   "city": "Lima"
+  },
+  {
+   "id": "3513",
+   "start": "2027-08-03",
+   "d": "2027-08-04",
+   "name": "Santo Domingo Panamerican Open 2027",
+   "rank": "Panamerica Open",
+   "tier": "CO",
+   "city": "Santo Domingo"
+  },
+  {
+   "id": "3384",
+   "start": "2027-08-27",
+   "d": "2027-08-29",
+   "name": "Lausanne Grand Slam 2027",
+   "rank": "Grand Slam",
+   "tier": "GS",
+   "city": "Lausanne"
+  },
+  {
+   "id": "3386",
+   "start": "2027-09-17",
+   "d": "2027-09-19",
+   "name": "Lima Grand Prix 2027",
+   "rank": "Grand Prix",
+   "tier": "GP",
+   "city": "Lima"
+  },
+  {
+   "id": "3514",
+   "start": "2027-09-21",
+   "d": "2027-09-21",
+   "name": "Lima Panamerican Open 2027",
+   "rank": "Panamerica Open",
+   "tier": "CO",
+   "city": "Lima"
+  },
+  {
+   "id": "3515",
+   "start": "2027-09-25",
+   "d": "2027-09-26",
+   "name": "Rosario Panamerican Open 2027",
+   "rank": "Panamerica Open",
+   "tier": "CO",
+   "city": "Rosario"
+  },
+  {
+   "id": "3385",
+   "start": "2027-10-01",
+   "d": "2027-10-03",
+   "name": "Hungary Grand Slam 2027",
+   "rank": "Grand Slam",
+   "tier": "GS",
+   "city": "Budapest"
+  },
+  {
+   "id": "3417",
+   "start": "2027-10-16",
+   "d": "2027-10-17",
+   "name": "Prague European Open 2027",
+   "rank": "European Open",
+   "tier": "CO",
+   "city": "Prague"
+  },
+  {
+   "id": "3387",
+   "start": "2027-10-22",
+   "d": "2027-10-24",
+   "name": "Abu Dhabi Grand Slam 2027",
+   "rank": "Grand Slam",
+   "tier": "GS",
+   "city": "Abu Dhabi"
+  },
+  {
+   "id": "3396",
+   "start": "2027-10-30",
+   "d": "2027-10-31",
+   "name": "Algiers African Open 2027",
+   "rank": "African Open",
+   "tier": "CO",
+   "city": "Algiers"
+  },
+  {
+   "id": "3516",
+   "start": "2027-10-30",
+   "d": "2027-10-31",
+   "name": "Florida Panamerican Open 2027",
+   "rank": "Panamerica Open",
+   "tier": "CO",
+   "city": "Gainesville Florida"
+  },
+  {
+   "id": "3418",
+   "start": "2027-11-06",
+   "d": "2027-11-07",
+   "name": "Rome European Open 2027",
+   "rank": "European Open",
+   "tier": "CO",
+   "city": "Rome"
+  },
+  {
+   "id": "3517",
+   "start": "2027-11-06",
+   "d": "2027-11-07",
+   "name": "Montreal Panamerican Open 2027",
+   "rank": "Panamerica Open",
+   "tier": "CO",
+   "city": "Montreal"
+  },
+  {
+   "id": "3388",
+   "start": "2027-11-12",
+   "d": "2027-11-14",
+   "name": "Zagreb Grand Prix 2027",
+   "rank": "Grand Prix",
+   "tier": "GP",
+   "city": "Zagreb"
+  },
+  {
+   "id": "3419",
+   "start": "2027-11-20",
+   "d": "2027-11-21",
+   "name": "Yaounde African Open 2027",
+   "rank": "African Open",
+   "tier": "CO",
+   "city": "Yaounde"
+  },
+  {
+   "id": "3420",
+   "start": "2027-11-27",
+   "d": "2027-11-28",
+   "name": "Abidjan African Open 2027",
+   "rank": "African Open",
+   "tier": "CO",
+   "city": "Abidjan"
+  },
+  {
+   "id": "3389",
+   "start": "2027-12-04",
+   "d": "2027-12-05",
+   "name": "Tokyo Grand Slam 2027",
+   "rank": "Grand Slam",
+   "tier": "GS",
+   "city": "Tokyo"
+  },
+  {
+   "id": "3421",
+   "start": "2027-12-11",
+   "d": "2027-12-12",
+   "name": "Hong Kong Asian Open 2027",
+   "rank": "Asian Open",
+   "tier": "CO",
+   "city": "Kowloon"
+  }
+ ],
+ "floor": [
+  {
+   "id": "17940",
+   "start": "2027-02-25",
+   "d": "2027-02-28",
+   "kind": "awc",
+   "city": "Cottbus",
+   "title": "Apparatus World Cup 2027"
+  },
+  {
+   "id": "17941",
+   "start": "2027-03-11",
+   "d": "2027-03-14",
+   "kind": "awc",
+   "city": "Baku",
+   "title": "Apparatus World Cup 2027"
+  },
+  {
+   "id": "17942",
+   "start": "2027-03-25",
+   "d": "2027-03-28",
+   "kind": "awc",
+   "city": "Antalya",
+   "title": "Apparatus World Cup 2027"
+  },
+  {
+   "id": "17943",
+   "start": "2027-04-02",
+   "d": "2027-04-05",
+   "kind": "awc",
+   "city": "Cairo",
+   "title": "Apparatus World Cup 2027"
+  },
+  {
+   "id": "17944",
+   "start": "2027-04-08",
+   "d": "2027-04-11",
+   "kind": "awc",
+   "city": "Osijek",
+   "title": "Apparatus World Cup 2027"
+  },
+  {
+   "id": "17945",
+   "start": "2027-04-14",
+   "d": "2027-04-17",
+   "kind": "awc",
+   "city": "Doha",
+   "title": "Apparatus World Cup 2027"
+  },
+  {
+   "id": "18237",
+   "start": "2027-04-27",
+   "d": "2027-05-02",
+   "kind": "ech",
+   "city": "Yerevan",
+   "title": "12th Senior European Championships"
+  },
+  {
+   "id": "18674",
+   "start": "2027-05-13",
+   "d": "2027-05-16",
+   "kind": "wcc",
+   "city": "Koper",
+   "title": "World Challenge Cup 2027"
+  },
+  {
+   "id": "18653",
+   "start": "2027-05-20",
+   "d": "2027-05-23",
+   "kind": "wcc",
+   "city": "Tashkent",
+   "title": "World Challenge Cup 2027"
+  },
+  {
+   "id": "18673",
+   "start": "2027-08-27",
+   "d": "2027-08-28",
+   "kind": "wcc",
+   "city": "Paris",
+   "title": "World Challenge Cup 2027"
+  },
+  {
+   "id": "18644",
+   "start": "2027-09-02",
+   "d": "2027-09-05",
+   "kind": "wcc",
+   "city": "Burgas",
+   "title": "World Challenge Cup 2027"
+  },
+  {
+   "id": "18658",
+   "start": "2027-09-10",
+   "d": "2027-09-12",
+   "kind": "wcc",
+   "city": "Szombathely",
+   "title": "World Challenge Cup 2027"
+  },
+  {
+   "id": "17648",
+   "start": "2027-09-29",
+   "d": "2027-10-08",
+   "kind": "wch",
+   "city": "Chengdu",
+   "title": "55th Artistic Gymnastics World Championships"
+  }
+ ],
+ "rhythmic": [
+  {
+   "id": "18812",
+   "start": "2027-04-01",
+   "d": "2027-04-04",
+   "kind": "ecu",
+   "city": "Varna",
+   "title": "2027 European Cup"
+  },
+  {
+   "id": "17932",
+   "start": "2027-04-09",
+   "d": "2027-04-11",
+   "kind": "awc",
+   "city": "Tashkent",
+   "title": "World Cup 2027 (Qualifying OG LA28)"
+  },
+  {
+   "id": "18796",
+   "start": "2027-04-15",
+   "d": "2027-04-18",
+   "kind": "ecu",
+   "city": "Baku",
+   "title": "2027 European Cup"
+  },
+  {
+   "id": "17927",
+   "start": "2027-04-23",
+   "d": "2027-04-25",
+   "kind": "awc",
+   "city": "Baku",
+   "title": "World Cup 2027 (Qualifying OG LA28)"
+  },
+  {
+   "id": "18640",
+   "start": "2027-05-12",
+   "d": "2027-05-16",
+   "kind": "ech",
+   "city": "Pamplona",
+   "title": "43rd Senior European Championships"
+  },
+  {
+   "id": "18681",
+   "start": "2027-05-28",
+   "d": "2027-05-30",
+   "kind": "awc",
+   "city": "Milan",
+   "title": "World Cup 2027 (Qualifying OG LA28)"
+  },
+  {
+   "id": "17926",
+   "start": "2027-06-11",
+   "d": "2027-06-13",
+   "kind": "awc",
+   "city": "Sofia",
+   "title": "World Cup 2027 (Qualifying OG LA28)"
+  },
+  {
+   "id": "18675",
+   "start": "2027-08-27",
+   "d": "2027-08-29",
+   "kind": "wcc",
+   "city": "Cluj-Napoca",
+   "title": "World Challenge Cup 2027"
+  },
+  {
+   "id": "17462",
+   "start": "2027-09-15",
+   "d": "2027-09-19",
+   "kind": "wch",
+   "city": "Baku",
+   "title": "43rd FIG Rhythmic Gymnastics World Championships"
+  }
+ ],
+ "windsurfing": [
+  {
+   "id": "b84344a6-6741-413e-a4ef-0266db1ff2f8",
+   "start": "2027-01-15",
+   "d": "2027-01-23",
+   "kind": "wch",
+   "city": "Fortaleza",
+   "title": "World Sailing Championships - Fortaleza"
+  }
+ ],
+ "cycling": [
+  {
+   "id": "ech2027-02-10",
+   "start": "2027-02-10",
+   "d": "2027-02-14",
+   "kind": "ech",
+   "city": "Berlin",
+   "title": ""
+  },
+  {
+   "id": "awc2027-04-02",
+   "start": "2027-04-02",
+   "d": "2027-04-04",
+   "kind": "awc",
+   "city": "Milton",
+   "title": ""
+  },
+  {
+   "id": "awc2027-04-23",
+   "start": "2027-04-23",
+   "d": "2027-04-25",
+   "kind": "awc",
+   "city": "Hong Kong",
+   "title": ""
+  },
+  {
+   "id": "wch2027-08-26",
+   "start": "2027-08-26",
+   "d": "2027-08-30",
+   "kind": "wch",
+   "city": "Saint-Quentin-en-Yvelines",
+   "title": ""
+  }
+ ],
+ "swimming": [
+  {
+   "id": "wch2027-07-10",
+   "start": "2027-07-10",
+   "d": "2027-07-18",
+   "kind": "wch",
+   "city": "Budapest",
+   "title": ""
+  }
+ ],
+ "marathon": [
+  {
+   "id": "wch2027-09-10",
+   "start": "2027-09-10",
+   "d": "2027-09-19",
+   "kind": "wch",
+   "city": "Beijing",
+   "title": ""
+  }
+ ]
+}

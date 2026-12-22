@@ -1,6 +1,7 @@
 # Every night: new IJF results and the official world ranking, ratings, odds, a check against the IJF's own
-# fight lists, the pages and the share images. If any step fails, nothing is published and the site stays
-# as it was. Also runs on every push to main and by hand (Actions > Update and publish > Run workflow).
+# fight lists, the other sports, the pages and the share images. A sport whose source fails keeps its last good
+# numbers. If a page is broken nothing is published and the site stays as it was. Run on another branch, it only
+# tests: nothing is saved or published. The last job fails, and GitHub sends an email, when a source is down for 3 days. Also runs on every push to main and by hand (Actions > Update and publish > Run workflow).
 name: Update and publish
 on:
   schedule:
@@ -29,18 +30,23 @@ jobs:
         run: npm install -g playwright && npx playwright install --with-deps chromium
       - name: Update, check, build
         run: sh radar/update.sh
+        env:
+          ALL: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}      # by hand: swimming too
       - name: Save the new data
+        if: github.ref == 'refs/heads/main'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A judo radar
+          git add -A judo floor sailing rhythmic keirin swimming marathon radar
           git diff --cached --quiet || git commit -m "Data update $(date -u +%F)"
           git push
       - uses: actions/upload-pages-artifact@v5
+        if: github.ref == 'refs/heads/main'
         with:
           path: radar/out
   publish:
     needs: update
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
@@ -48,3 +54,12 @@ jobs:
     steps:
       - id: deploy
         uses: actions/deploy-pages@v5
+  sources:
+    needs: [update, publish]
+    if: ${{ !cancelled() && needs.update.result == 'success' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.ref }}
+      - run: python3 radar/health.py check

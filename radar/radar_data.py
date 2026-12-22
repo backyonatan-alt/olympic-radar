@@ -57,11 +57,11 @@ def field_at(R, w, on, N):
     return act, sorted(best.values(), key=lambda x: -x[1])[:N]
 
 
-def snapshot(R, on, NW, sims):
+def snapshot(R, on, NW, sims, weights=WEIGHTS):
     """Israel's judo outlook on a date. Each weight's best Israeli in the top 40 is the entry; any other
     Israeli in the top 40 gets odds as if they were the entry."""
     per, indiv = {}, {}
-    for w in WEIGHTS:
+    for w in weights:
         act, field = field_at(R, w, on, NW[w])
         il = [(p, r, i + 1) for i, (r, p) in enumerate(act) if R.nat[p] == 'ISR' and (i < TOP or p in ALSO[w])]
         if not il:

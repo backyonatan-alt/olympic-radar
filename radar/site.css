@@ -220,3 +220,17 @@ section h3{font-size:16px;margin:18px 0 4px}
  .s-main .ban .art{flex-wrap:wrap;justify-content:center;margin-top:4px}
  .s-main .ban .art img{width:24%}
 }
+/* next up: the coming competition and what a win would do */
+.next{margin-top:16px;background:var(--tint)}
+.next.card>.sub{margin:8px 0 0}
+.nxe{display:flex;align-items:center;gap:12px;margin-top:10px;text-decoration:none}
+.nxe .dot{background:#fff}
+.nxe .n{line-height:1.35;min-width:0}
+.nxe .n b{display:block;font-size:18px}
+.nxe .n small{display:block;color:var(--sub);font-size:14px}
+a.nxe:hover b{text-decoration:underline}
+.nxh{display:flex;justify-content:space-between;gap:10px;color:var(--sub);font-size:13px;margin-top:12px;border-bottom:1px solid var(--grid);padding-bottom:6px}
+.next .fact{margin:12px 0 0;font-size:15px}
+.next h3{margin:18px 0 8px;font-size:16px}
+.next .nw .dot{background:#fff}
+.next + .new{margin-top:16px}

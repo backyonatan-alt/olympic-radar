@@ -543,7 +543,23 @@
   "w_sub": "16 הראשונים בדירוג הכושר של המודל, אחד מכל מדינה. ״עולמי״ הוא המקום בדירוג הרשמי של ה-IJF. זו לא הרשימה הרשמית של לוס אנג׳לס. היא תיקבע רק ב-2028.",
   "col_og": "אולימפיאדה",
   "col_wch": "עולם",
-  "col_ech": "אירופה"
+  "col_ech": "אירופה",
+  "nx_h": "התחרות הבאה",
+  "nx_now": "עכשיו",
+  "nx_1": "מחר",
+  "nx_in": "בעוד {n} ימים",
+  "nx_odds": "הסיכוי למדליה בלוס אנג׳לס",
+  "nx_a": "היום",
+  "nx_b": "אחרי ניצחון",
+  "nx_ent": "{n} ישראלים רשומים לתחרות:",
+  "nx_ent_1": "ישראלי אחד רשום לתחרות:",
+  "nx_ent_0": "{c} משתתפים כבר רשומים, ועדיין אין ביניהם ישראלים. אלה הסיכויים הגדולים של ישראל:",
+  "nx_ent_none": "הסיכויים הגדולים של ישראל, אם יתחרו שם:",
+  "nx_times": "בשחייה הסיכוי זז לפי הזמנים של העונה, לא לפי המקום בתחרות.",
+  "nx_fact_sail": "מתוך שמונת אלופי ואלופות העולם של השנה שלפני האולימפיאדה, מלונדון ועד פריז, שישה לקחו בה מדליה.",
+  "nx_flat": "ניצחון כמעט לא יזיז את המספר: המודל כבר מצפה לציונים של מנצח.",
+  "nx_note": "זה חישוב של מה אם: המספר שהרדאר יראה אחרי ניצחון בתחרות הזאת.",
+  "nx_then": "ואחר כך"
  },
  "en": {
   "brand": "Olympic Radar",
@@ -1089,6 +1105,22 @@
   "w_sub": "The top 16 on the model's form rating, one per country. World is the place on the official IJF ranking. This is not the official Los Angeles entry list. That is set only in 2028.",
   "col_og": "Olympics",
   "col_wch": "Worlds",
-  "col_ech": "Europe"
+  "col_ech": "Europe",
+  "nx_h": "Next up",
+  "nx_now": "on now",
+  "nx_1": "tomorrow",
+  "nx_in": "in {n} days",
+  "nx_odds": "Medal odds in Los Angeles",
+  "nx_a": "today",
+  "nx_b": "with a win",
+  "nx_ent": "{n} Israelis are entered:",
+  "nx_ent_1": "One Israeli is entered:",
+  "nx_ent_0": "{c} judoka are entered so far, none from Israel yet. Israel's best chances:",
+  "nx_ent_none": "Israel's best chances, if they compete there:",
+  "nx_times": "In swimming the odds move with the season's times, not with places at a meet.",
+  "nx_fact_sail": "Of the eight world champions from the year before each Olympics, London to Paris, six won a medal at the Games.",
+  "nx_flat": "A win would hardly move the number: the model already expects a winner's scores.",
+  "nx_note": "This is a what-if: the number the radar would show after a win here.",
+  "nx_then": "After that"
  }
 }

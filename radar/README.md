@@ -53,3 +53,14 @@ A small flag sits in front of every foreign judoka's name (Yonatan asked for it,
 rendered once from the open `flag-icons` set (MIT, licence text in `flags/`), named by two-letter country code. `ISO` in `build.py` maps
 the IJF's three-letter codes to them. A code with no entry shows its letters only: neutral athletes (AIN), the IJF and refugee teams,
 and Chinese Taipei. On phones the weight cards drop the word "leader" so flag and name fit one line.
+
+## The "Next up" box
+
+- `fixtures.py` writes `fixtures.json`: the coming competitions of every sport that the models count. Judo (with entry lists), floor,
+  the rhythmic group and windsurfing come from the federations' calendars. Cycling, swimming and the marathon are typed in
+  `fixtures.csv` with a source per row. When a sport runs out of rows there, its box disappears, so add the next ones.
+- `next_up.py` writes `next.json`: per sport the next competition and each Israeli's odds today and after a win, through the sport's own
+  model (its docstring says what counts as a win). In judo a small Open is only used when an Israeli is entered.
+- Only judo publishes entry lists that a script can read. The other sports say "if they compete there".
+- Windsurfing check: of the eight world champions from the year before London, Rio, Tokyo and Paris, six won an Olympic medal
+  (`sailing/data`). The model gives 88 to 90% to a favourite who wins.

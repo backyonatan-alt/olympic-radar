@@ -229,3 +229,4 @@ section h3{font-size:16px;margin:18px 0 4px}
 .cols .on b{color:var(--ink,#14161c);font-size:18px}
 .cols .on i{background:var(--blue)}
 .axis{color:var(--sub);font-size:13.5px;text-align:center;margin:4px 0 0}
+@media(max-width:480px){.top .ctx{display:none}.top .lang{margin-inline-start:auto}}

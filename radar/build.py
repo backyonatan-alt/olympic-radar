@@ -18,7 +18,7 @@ VER = hashlib.md5(b''.join(open(os.path.join(HERE, f), 'rb').read() for f in ('s
 PREVIEW = len(sys.argv) > 1 and sys.argv[1] == 'preview'
 OUT = os.path.join(HERE, 'preview' if PREVIEW else 'out')
 BUNDLE = []
-BASE = 'https://radar.yonatanback.com'      # proposed address, not registered yet
+BASE = 'https://israelolympicsradar.yonatanback.com'      # radar.yonatanback.com, the first address, forwards here
 GA = 'G-ZHETPL7EV5'
 D = json.load(open(os.path.join(HERE, 'data.json')))
 S = json.load(open(os.path.join(HERE, 'strings.json')))

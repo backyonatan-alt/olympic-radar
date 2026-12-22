@@ -9,7 +9,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 API = 'https://datafeed.sailing.org/stats/api/'
-UA = {'User-Agent': 'olympic-radar-data/1.0 (+https://radar.yonatanback.com)'}
+UA = {'User-Agent': 'olympic-radar-data/1.0 (+https://israelolympicsradar.yonatanback.com)'}
 IQFOIL = '97f58788-3109-408a-a3c3-9addf8a145a1'
 OUT, SEEN = os.path.join(HERE, 'data', 'ws_results.csv'), os.path.join(HERE, 'data', 'ws_seen.json')
 COLS = ['date', 'kind', 'gender', 'rank', 'fleet', 'nation', 'name', 'regatta']

@@ -27,9 +27,8 @@ sport marathon marathon.json marathon/fetch.py marathon/marathon_data.py
 if [ "$(date +%u)" = 1 ] || grep -q swimming radar/health.json || [ -n "$ALL" ]; then
   sport swimming swim.json swimming/fetch.py swimming/swim_data.py
 fi
-# the "Next up" box: the federations' calendars, then what a win would do, with the odds of tonight
+# the "Next up" box: the federations' calendars
 sport calendars fixtures.json radar/fixtures.py
-sport next-up next.json radar/next_up.py
 python3 radar/build.py $1
 node radar/og.js
 node radar/check.js

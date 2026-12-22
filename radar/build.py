@@ -39,7 +39,7 @@ def opt(f): return json.load(open(os.path.join(HERE, f))) if os.path.exists(os.p
 
 M = opt('marathon.json')       # men's marathon, from marathon/marathon_data.py, page marathon/
 A = opt('swim.json')           # swimming, from swimming/swim_data.py, page swimming/
-NEXT = opt('next.json') or {}  # the next competition of each sport and what a win would do, from radar/next_up.py
+FIX = opt('fixtures.json') or {}  # the coming competitions of each sport, from radar/fixtures.py
 N = opt('team.json')           # judo mixed team, from judo/team_data.py, page judo/team/. Counts inside judo
 if N:
     D['now'] = dict(D['now'], exp=D['now']['exp'] + N['now']['exp'], one=1 - (1 - D['now']['one']) * (1 - N['now']['one']))
@@ -371,91 +371,60 @@ NEXT_OF = {'judo': ('judo', 'judo/', D), 'floor': ('floor', 'floor/', F), 'rhyth
            'cycling': ('keirin', 'cycling/', K), 'swimming': ('swim', 'swimming/', A), 'marathon': ('run', 'marathon/', M)}
 
 
-class Next:
-    """One coming competition for the "Next up" box: its name, its days, and what a win would do."""
-    def __init__(self, P, k):
-        self.P, self.k, self.e = P, k, NEXT[k]
-        self.sp, self.path, X = NEXT_OF[k]
-        # odds that were worked out before the last update are not shown
-        cur = {j['medal'] for j in D['judoka']} if k == 'judo' else {s['medal'] for s in X.get('sailors') or X.get('people') or [X['me']]}
-        self.people = [p for p in self.e['people'] if p['now'] in cur]
+def coming(k):
+    """The next competitions of a sport. In judo a small Open only counts when Israelis are entered in it."""
+    return [e for e in FIX.get(k, []) if e['d'] >= str(date.today()) and (k != 'judo' or e.get('isr') or e['tier'] != 'CO')] if NEXT_OF[k][2] else []
 
-    def title(self):
-        P, e = self.P, self.e
-        if self.k == 'judo': return P.ev(e)
-        t = fev(P, e)
-        if e['kind'] not in ('wch', 'ech', 'ecu'): return t
-        c = FCITY.get(e['city']) if P.L == 'he' else FCITY_EN.get(e['city'], e['city'])
-        return f'{t}, {c}' if c else t
 
-    def when(self):
-        P, T = self.P, self.P.T
-        a, z = self.e['start'], self.e['d']; n = (date.fromisoformat(a) - date.today()).days
-        days = P.date(z) if a == z else f'{int(a[8:])}-{P.date(z)}' if a[:7] == z[:7] else f'{P.date(a)[:-5]} - {P.date(z)}'
-        return f'{ltr(days)} · {T["nx_now"] if n <= 0 else T["nx_1"] if n == 1 else T["nx_in"].format(n=n)}'
+def next_title(P, k, e):
+    if k == 'judo': return P.ev(e)
+    t = fev(P, e)
+    if e['kind'] not in ('wch', 'ech', 'ecu'): return t
+    c = FCITY.get(e['city']) if P.L == 'he' else FCITY_EN.get(e['city'], e['city'])
+    return f'{t}, {c}' if c else t
 
-    def who(self, p):
-        """Name, and the weight or men / women."""
-        P, T = self.P, self.P.T
-        if 'en' not in p: return T[{'floor': 'f_name', 'rhythmic': 'rg_name', 'cycling': 'k_name'}[self.k]], ''
-        return P.name(p), P.weight(p['w']) if 'w' in p else T['women' if p['g'] == 'W' else 'men'] if 'g' in p else ''
 
-    def top(self, short):
-        """The Israelis to name. Short, for the main page: only windsurfers who are close to their country's one place."""
-        L = self.people
-        if self.k != 'windsurfing': return L[:3] if short else L
-        out = []
+def next_when(P, e):
+    T, a, z = P.T, e['start'], e['d']; n = (date.fromisoformat(a) - date.today()).days
+    days = P.date(z) if a == z else f'{int(a[8:])}-{P.date(z)}' if a[:7] == z[:7] else f'{P.date(a)[:-5]} - {P.date(z)}'
+    return f'{ltr(days)} · {T["nx_now"] if n <= 0 else T["nx_1"] if n == 1 else T["nx_in"].format(n=n)}'
+
+
+def next_who(P, k, e):
+    """Who to follow: in judo the Israelis on the entry list once they are on it, otherwise the best medal chances on the radar."""
+    T, X = P.T, NEXT_OF[k][2]
+    if k in ('floor', 'rhythmic', 'cycling'): return T['nx_who'].format(names=esc(T[{'floor': 'f_name', 'rhythmic': 'rg_name', 'cycling': 'k_name'}[k]]))
+    if k == 'judo':
+        L = [j for j in D['judoka'] if j['pid'] in e.get('isr', [])]
+        if L: return T['nx_ent'].format(names=esc(', '.join(P.name(j) for j in L)))
+        L = [j for j in D['judoka'] if j['no1']][:3]
+    elif k == 'windsurfing':
+        L = []
         for g in 'WM':
-            s = [p for p in L if p['g'] == g]
-            out += [p for p in s if p['now'] >= s[0]['now'] - NECK] if short else s[:3]
-        return out
+            s = [x for x in X['sailors'] if x['g'] == g]; L += [x for x in s if x['medal'] >= s[0]['medal'] - NECK]
+    else: L = X['people'][:3]
+    return T['nx_who'].format(names=esc(', '.join(P.name(x) for x in L)))
 
 
-def coming(P):
-    L = [Next(P, k) for k, e in NEXT.items() if NEXT_OF[k][2] and e['d'] >= str(date.today())]
-    return sorted(L, key=lambda n: (n.e['start'], n.e['d']))
-
-
-def next_card(P, n, short=False, more=''):
-    """The "Next up" box: the competition, the Israelis, their odds today and after a win."""
-    T, e = P.T, n.e
-    rows = ''
-    for p in n.top(short):
-        a, sub = n.who(p); a = f'<b>{esc(a)}</b>'
-        if p.get('slug'): a = f'<a href="{P.href("j/" + p["slug"] + "/")}">{a}</a>'
-        rows += f'<div class="mv"><span class="n">{a}{f"<small>{sub}</small>" if sub else ""}</span>{P.change(p["now"], p["win"])}</div>'
-    if rows: rows = f'<div class="nxh"><span>{T["nx_odds"]}</span>{ltr(bdi(T["nx_a"]) + " → " + bdi(T["nx_b"]))}</div>{rows}'
-    if n.k == 'swimming': ent = T['nx_times']
-    elif n.k != 'judo' or not e.get('entries'): ent = T['nx_ent_none']
-    else:
-        i = len(e['isr']); ent = T['nx_ent_1'] if i == 1 else T['nx_ent'].format(n=i) if i else T['nx_ent_0'].format(c=e['entries'])
-    fact = ''
-    if n.k == 'windsurfing' and not short and e['d'][:4] == '2027': fact = T['nx_fact_sail']
-    elif len(n.people) == 1 and n.people[0]['win'] - n.people[0]['now'] < 0.02: fact = T['nx_flat']
-    head = f'<span class="dot">{icon(n.sp)}</span><span class="n"><b>{esc(n.title())}</b><small>{T["sp_" + n.sp] + " · " if short else ""}{n.when()}</small></span>'
-    head = f'<a class="nxe" href="{P.href(n.path)}">{head}</a>' if short else f'<div class="nxe">{head}</div>'
-    fact = f'<p class="fact">{fact}</p>' if fact else ''
-    note = f'<p class="note">{T["nx_note"]}</p>' if rows else ''
-    return f'<section class="card next s-{n.sp}"><h2>{T["nx_h"]}</h2>{head}<p class="sub">{ent if rows else ent.rstrip(":")}</p>{rows}{fact}{note}{more}</section>'
+def next_card(P, rows):
+    """The "Next up" box: facts only, which competition, when, and who to follow. Yonatan dropped the "with a win" odds as too speculative."""
+    out = ''
+    for k, e, link in rows:
+        sp, path, _ = NEXT_OF[k]
+        who = '<br>' + next_who(P, k, e) if link or e.get('isr') else ''        # a sport's own page lists its people just below
+        body = (f'<span class="dot">{icon(sp)}</span><span class="n"><b>{esc(next_title(P, k, e))}</b>'
+                f'<small>{P.T["sp_" + sp] + " · " if link else ""}{next_when(P, e)}{who}</small></span>')
+        out += f'<a class="nw s-{sp}" href="{P.href(path)}">{body}</a>' if link else f'<div class="nw s-{sp}">{body}</div>'
+    return f'<section class="card new"><h2>{P.T["nx_h"]}</h2>{out}</section>' if out else ''
 
 
 def next_up(P):
-    """On the main page: the first competition of any sport in full, then a line for each of the next ones."""
-    L = coming(P)
-    if not L: return ''
-    rows = ''
-    for n in L[1:5]:
-        p = (n.top(True) or [None])[0]
-        a, z = n.e['start'], P.date(n.e['d'])[:-5]                        # the year is in the box above, or in the title when it is another one
-        days = z if a == n.e['d'] else f'{int(a[8:])}-{z}' if a[:7] == n.e['d'][:7] else f'{P.date(a)[:-5]} - {z}'
-        name = n.title().replace(' ' + L[0].e['d'][:4], '')
-        who = '<br>' + esc(n.who(p)[0]) if p else ''
-        rows += (f'<a class="nw s-{n.sp}" href="{P.href(n.path)}"><span class="dot">{icon(n.sp)}</span><span class="n"><b>{esc(name)}</b>'
-                 f'<small>{P.T["sp_" + n.sp]} · {ltr(days)}{who}</small></span>{P.change(p["now"], p["win"]) if p else ""}</a>')
-    return next_card(P, L[0], True, f'<h3>{P.T["nx_then"]}</h3>{rows}' if rows else '')
+    """On the main page: the next competition of each sport, the five nearest."""
+    L = sorted(((k, coming(k)[0], True) for k in NEXT_OF if coming(k)), key=lambda x: (x[1]['start'], x[1]['d']))
+    return next_card(P, L[:5])
 
 
-def next_sport(P, k): return ''.join(next_card(P, n) for n in coming(P) if n.k == k)
+def next_sport(P, k): return next_card(P, [(k, e, False) for e in coming(k)[:3]])
 
 
 GOAL = 8               # medals at Los Angeles, the Olympic Committee's strategic plan (one.co.il/Article/469941.html)

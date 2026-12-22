@@ -4,7 +4,7 @@
   python3 src/la2028/radar/build.py preview    writes preview/: the same pages as ONE page that switches on
                                                the #name in the address, no GA. For a private draft link.
 
-Pages: home (the main radar, all sports), judo/, floor/, and under judo j/<judoka>/, w/<weight>/, e/ and e/<event id>/, how/. One template per page kind below,
+Pages: home (the main radar, all sports), judo/, floor/, sailing/, and under judo j/<judoka>/, w/<weight>/, e/ and e/<event id>/, how/. One template per page kind below,
 all text in strings.json, look in site.css, the line chart in site.js.
 """
 import html, json, os, re, shutil, sys
@@ -25,6 +25,9 @@ S = json.load(open(os.path.join(HERE, 'strings.json')))
 # floor (gymnastics), from floor/floor_data.py. The main radar adds it to judo; it has its own page, floor/.
 FP = os.path.join(HERE, 'floor.json')
 F = json.load(open(FP)) if os.path.exists(FP) else None
+# windsurfing, from sailing/sail_data.py, page sailing/
+WP = os.path.join(HERE, 'sail.json')
+W = json.load(open(WP)) if os.path.exists(WP) else None
 PRE = {'he': '', 'en': 'en/'}
 MEN = ['-60', '-66', '-73', '-81', '-90', '-100', '+100']
 WOMEN = ['-48', '-52', '-57', '-63', '-70', '-78', '+78']
@@ -56,7 +59,7 @@ def icon(k): return open(os.path.join(HERE, 'art', f'i-{k}.svg')).read().strip()
 
 
 # things that changed on the site itself, shown in "What's new" for 30 days: day, sport, strings key, page
-SITE_NEWS = [('2026-12-22', 'floor', 'new_floor', 'floor/')]
+SITE_NEWS = [('2026-12-22', 'sail', 'new_sail', 'sailing/'), ('2026-12-22', 'floor', 'new_floor', 'floor/')]
 
 
 def pct(x): return f'{round(x * 100)}%'
@@ -100,7 +103,7 @@ class Page:
         self.full = PRE[L] + path
         self.up = '../' * self.full.count('/')
         # main, judo or floor: picks the tab, the color and the picture
-        self.sport = 'main' if path == '' else 'floor' if path == 'floor/' else 'judo'
+        self.sport = 'main' if path == '' else 'floor' if path == 'floor/' else 'sail' if path == 'sailing/' else 'judo'
 
     def to(self, full):
         if PREVIEW:
@@ -177,7 +180,7 @@ class Page:
     def nav(self):
         T = self.T
         tab = lambda k, p: f'<a class="t-{k}" href="{self.href(p)}"{" aria-current=page" if self.sport == k else ""}>{icon(k)}{T["nav_" + k]}</a>'
-        tabs = tab('main', '') + tab('judo', 'judo/') + (tab('floor', 'floor/') if F else '')
+        tabs = tab('main', '') + tab('judo', 'judo/') + (tab('floor', 'floor/') if F else '') + (tab('sail', 'sailing/') if W else '')
         sub = ''
         if self.sport == 'judo':
             here = 'e/' if self.path.startswith('e/') else 'how/' if self.path == 'how/' else 'judo/'
@@ -288,7 +291,7 @@ def news(P):
     noyear = lambda s: esc(re.sub(r' 20\d\d$', '', s))      # the date is on the next line
     items = []
     mv = [p for p in last['people'] if p['slug'] and p['m0'] is not None and p['m1'] is not None and round(p['m0'] * 100) != round(p['m1'] * 100)]
-    for p in sorted(mv, key=lambda p: -abs(p['m1'] - p['m0']))[:3]:
+    for p in sorted(mv, key=lambda p: -abs(p['m1'] - p['m0']))[:2]:
         pl = P.place(p['place']) + ', ' if p['place'] else ''
         items.append((last['d'], 'judo', esc(P.name(p)), f'{pl}{noyear(P.ev(last))}<br>{P.date(last["d"])}', P.change(p['m0'], p['m1']), 'j/' + p['slug'] + '/'))
     as_of = D['as_of']
@@ -300,13 +303,22 @@ def news(P):
             a, z = F['trend'][k - 1]['medal'], F['trend'][k]['medal']
             items.append((sc['d'], 'floor', esc(T['f_name']), f'{P.place(rank) + ", " if rank else ""}{noyear(fev(P, e))}<br>{P.date(sc["d"])}',
                           P.change(a, z) if pct(a) != pct(z) else f'<span class="same"><b class="d">{pct(z)}</b><small>{T["no_change"]}</small></span>', 'floor/'))
-        for d, sp, key, path in SITE_NEWS:
-            if (date.fromisoformat(as_of) - date.fromisoformat(d)).days <= 30:
-                items.append((d, sp, T[key], T[key + '_s'], '', path))
+    if W:
+        # the Israeli whose odds moved most at the last Worlds
+        t = W['last']
+        s = max(W['sailors'], key=lambda s: abs(s['hist'][-1] - s['hist'][-2]))
+        pl = s['res'].get(f'{t["kind"]}{t["y"]}')
+        items.append((t['d'], 'sail', esc(P.name(s)), f'{P.place(pl) + ", " if pl else ""}{noyear(fev(P, t))}<br>{P.date(t["d"])}', P.change(*s['hist'][-2:]), 'sailing/'))
+    for d, sp, k, path in SITE_NEWS:
+        if (date.fromisoformat(as_of) - date.fromisoformat(d)).days <= 30:
+            items.append((d, sp, T[k], T[k + '_s'], '', path))
     items.sort(key=lambda x: x[0], reverse=True)
     rows = ''.join(f'<a class="nw s-{sp}" href="{P.href(path)}"><span class="dot">{icon(sp)}</span><span class="n"><b>{a}</b><small>{s}</small></span>{c}</a>'
                    for _, sp, a, s, c, path in items)
     return f'<section class="card new"><h2>{T["new_h"]}</h2>{rows}</section>'
+
+
+NECK = 0.05            # two sailors closer than this for the same place are both named
 
 
 def candidates(P, n=5):
@@ -315,9 +327,14 @@ def candidates(P, n=5):
     c = [(j['medal'], 'judo', esc(P.name(j)), f'{T["nav_judo"]}, {P.weight(j["w"], False)}', 'j/' + j['slug'] + '/') for j in D['judoka'] if j['no1']]
     if F:
         c.append((F['me']['medal'], 'floor', esc(T['f_name']), T['sp_floor'], 'floor/'))
+    for g in 'WM' if W else '':
+        s = [x for x in W['sailors'] if x['g'] == g]
+        two = len(s) > 1 and s[0]['medal'] - s[1]['medal'] < NECK
+        nm = T['cand_or'].format(a=esc(P.name(s[0])), b=esc(P.name(s[1]))) if two else esc(P.name(s[0]))
+        c.append((s[0]['medal'], 'sail', nm, f'{T["sp_sail"]}, {T["women" if g == "W" else "men"].lower()}', 'sailing/'))
     c.sort(key=lambda x: -x[0])
     rows = ''.join(f'<a class="row cd s-{sp}" href="{P.href(path)}"><span class="who"><span class="dot">{icon(sp)}</span><span><span class="nm">{nm}</span><small>{sub}</small></span></span>'
-                   f'<span class="bar"><i style="width:{min(100, m / 0.5 * 100):.1f}%"></i></span><span class="p">{pct(m)}</span></a>' for m, sp, nm, sub, path in c[:n])
+                   f'<span class="bar"><i style="width:{m / max(0.5, c[0][0]) * 100:.1f}%"></i></span><span class="p">{pct(m)}</span></a>' for m, sp, nm, sub, path in c[:n])
     return (f'<section><h2>{T["cand_h"]}</h2><p class="sub">{T["cand_sub"]}</p><div class="rows">{rows}</div>'
             f'<p class="note">{T["cand_note"]}</p></section>')
 
@@ -336,13 +353,23 @@ def home(L):
         f = F['trend'][0]['exp']
         if F['last_event']['d'] > day:
             ev, day = fev(P, F['last_event']), F['last_event']['d']
+    s = 0.0
+    if W:
+        exp, one = exp + W['now']['exp'], 1 - (1 - one) * (1 - W['now']['one'])
+        pts += [(t['d'], 's', t['exp'], fev(P, t)) for t in W['trend'][1:]]
+        s = W['trend'][0]['exp']
     for d0, k, v, lab in sorted(pts, key=lambda x: x[0]):
         if k == 'j': j = v
-        else: f = v
-        tr.append([d0, round(j + f, 4), lab])
+        elif k == 'f': f = v
+        else: s = v
+        tr.append([d0, round(j + f + s, 4), lab])
     tr[0][2] = T['after_paris']
+    if tr[-1][1] != round(exp, 4):          # the odds of today, when they moved without a competition
+        tr.append([D['as_of'], round(exp, 4), T['f_now']])
     fl = f'<a class="more s-floor" href="{P.href("floor/")}">{T["m_how_f"]}</a>' if F else ''
-    body = f'''{banner(P, n1(exp), T['exp_lab'], T['one_lab'].format(p=pct(one)), T['h1'], T['updated'].format(ev=esc(ev), d=P.date(day)), 'judo', *(['floor'] if F else []))}
+    if W:
+        fl += f'<a class="more s-sail" href="{P.href("sailing/")}">{T["m_how_s"]}</a>'
+    body = f'''{banner(P, n1(exp), T['exp_lab'], T['one_lab'].format(p=pct(one)), T['h1'], T['updated'].format(ev=esc(ev), d=P.date(day)), 'judo', *(['floor'] if F else []), *(['sail'] if W else []))}
 {news(P)}
 {candidates(P)}
 {sports(P)}
@@ -419,7 +446,8 @@ def sports(P):
                 f'<small>{T["sp_exp"]} · {sub}</small><i>{T["sp_open"]}</i></a>')
     return (f'<section><h2>{T["sp_h"]}</h2><div class="sp">'
             + tile('judo', 'judo/', T['sp_judo'], D['now']['exp'], T['sp_judo_sub'].format(n=len(D['judoka'])))
-            + tile('floor', 'floor/', T['sp_floor'], F['now']['exp'], T['sp_floor_sub'].format(p=pct(F['me']['medal']))) + '</div></section>')
+            + tile('floor', 'floor/', T['sp_floor'], F['now']['exp'], T['sp_floor_sub'].format(p=pct(F['me']['medal'])))
+            + (tile('sail', 'sailing/', T['sp_sail'], W['now']['exp'], T['sp_sail_sub'].format(w=pct(W['w']), m=pct(W['m']))) if W else '') + '</div></section>')
 
 
 def floor(L):
@@ -455,6 +483,50 @@ def floor(L):
 <section><h2>{T['f_how_h']}</h2><ol class="steps">{steps}</ol><h3>{T['limits_h']}</h3><ul class="lim">{lim}</ul><p class="note">{T['f_src']}</p></section>
 <a class="more" href="{P.href()}">{T['f_back']}</a>'''
     P.write(T['f_h1'], T['f_lede'], body, image=PRE[L] + 'floor/preview.png')
+
+
+def sailing(L):
+    P = Page(L, 'sailing/'); T = P.T
+    now, last = W['now'], W['last']
+    def rows(g):
+        out = ''
+        for i, s in enumerate(x for x in W['sailors'] if x['g'] == g):
+            res = s['res'].get(f'{last["kind"]}{last["y"]}')
+            sub = f'<small>{P.place(res)}, {esc(fev(P, last))}</small>' if res else ''
+            out += (f'<div class="row"><span><span class="nm">{esc(P.name(s))}</span>{sub}</span><span class="bar"><i style="width:{s["medal"] * 100:.1f}%"></i></span>'
+                    f'<span class="p">{pct(s["medal"])}</span></div>')
+        return f'<div class="rows">{out}</div>'
+    a, b = [s for s in W['sailors'] if s['g'] == 'W'][:2]
+    tie = f'<p class="gap">{T["s_tie"].format(a=esc(P.name(a)), b=esc(P.name(b)), p=pct(a["medal"]))}</p>' if a['medal'] - b['medal'] < NECK else ''
+    lab = lambda i, t: T['after_paris'] if i == 0 else fev(P, t)
+    chart = P.chart(dict(label=T['s_trend_label'], x1=W['as_of'], y=yaxis(0, 0.8, 0.2, 'pct'),
+                         s=[dict(p=[[t['d'], t['w'], lab(i, t)] for i, t in enumerate(W['trend'])], smooth=True),
+                            dict(p=[[t['d'], t['m'], lab(i, t)] for i, t in enumerate(W['trend'])], smooth=True, c='ref', name=T['s_m'])],
+                         ann=[dict(i=0, text=T['after_paris'], anchor='start', dx=-2)] + [dict(i=i, text='') for i in range(1, len(W['trend']) - 1)]))
+    key = f'<div class="key"><span><i></i>{T["s_w"]}</span><span><i class="ref"></i>{T["s_m"]}</span></div>'
+    hist = ''
+    for g in W['groups']:
+        t = T['s_top'].format(b=g['hi']) if not g['lo'] else T['s_rest'].format(a=g['lo']) if g['hi'] > 99 else T['s_mid'].format(a=g['lo'], b=g['hi'])
+        hist += (f'<tr><td>{t}</td><td class="num">{g["n"]}</td><td class="num"><span class="mini"><i style="width:{g["medals"] / g["n"] * 100:.0f}%"></i></span>'
+                 f'{g["medals"]} <small>({pct(g["medals"] / g["n"])})</small></td></tr>')
+    cols = ['og2024', 'ech2025', 'wch2025', 'ech2026', 'wch2026']
+    head = ''.join(f'<th class="num">{c}<br>{k[-4:]}</th>' for c, k in zip(T['s_cols'], cols))
+    def cell(v): return f'<b class="md">{v}</b>' if v and v <= 3 else v or ''
+    res = ''.join(f'<tr><td>{esc(P.name(s))}</td>' + ''.join(f'<td class="num">{cell(s["res"].get(k))}</td>' for k in cols) + '</tr>'
+                  for g in 'WM' for s in W['sailors'] if s['g'] == g and any(k in s['res'] for k in cols))
+    steps = ''.join(f'<li><b>{x}</b>{y.format(n=W["test"]["hi_n"], k=W["test"]["hi_medals"])}</li>' for x, y in T['s_steps'])
+    lim = ''.join(f'<li>{x}</li>' for x in T['s_limits'])
+    body = f'''{banner(P, n1(now['exp']), T['s_lab'], T['one_lab'].format(p=pct(now['one'])), T['s_h1'], T['updated'].format(ev=esc(fev(P, last)), d=P.date(last['d'])), 'sail')}
+<p class="lede">{T['s_lede']}</p>
+<section><h2>{T['s_w_h']}</h2><p class="sub">{T['s_if_w']}</p>{rows('W')}{tie}</section>
+<section><h2>{T['s_m_h']}</h2><p class="sub">{T['s_if_m']}</p>{rows('M')}</section>
+<section><h2>{T['s_trend_h']}</h2><p class="sub">{T['s_trend_sub']}</p>{key}{chart}</section>
+{P.share(T['s_share'].format(v=n1(now['exp']), w=pct(W['w']), m=pct(W['m'])), 'sailing', T['s_share_q'], T['s_share_s'])}
+<section><h2>{T['s_hist_h']}</h2><p class="sub">{T['s_hist_sub']}</p><table class="tbl"><tr><th>{T['s_c_form']}</th><th class="num">{T['s_c_n']}</th><th class="num">{T['s_c_medals']}</th></tr>{hist}</table></section>
+<section><h2>{T['s_res_h']}</h2><p class="sub">{T['s_res_sub']}</p><table class="tbl rs"><tr><th>{T['s_c_s']}</th>{head}</tr>{res}</table></section>
+<section><h2>{T['f_how_h']}</h2><ol class="steps">{steps}</ol><h3>{T['limits_h']}</h3><ul class="lim">{lim}</ul><p class="note">{T['s_src']}</p></section>
+<a class="more" href="{P.href()}">{T['f_back']}</a>'''
+    P.write(T['s_h1'], T['s_lede'], body, image=PRE[L] + 'sailing/preview.png')
 
 
 def judoka(L, j):
@@ -602,10 +674,10 @@ def how(L):
              p=pct(p), g=round(D['k'] * (1 - p)), l=round(D['k'] * p), k=round(j['medal'] * D['sims'] / 1000), pm=pct(j['medal']))
     steps = ''.join(f'<section><h2>{i + 1}. {a}</h2>' + ''.join(f'<p>{x.format(**f)}</p>' for x in ps) + '</section>' for i, (a, ps) in enumerate(T['how']))
     lim = ''.join(f'<li>{x.format(d=P.date(D["as_of"]))}</li>' for x in T['limits'])
-    body = f'''<h1>{T['how_h1']}</h1><p class="lede">{T['lede']}</p>
+    body = f'''<h1>{T['how_h1']}</h1><p class="lede">{T['jd_lede']}</p>
 <div class="prose">{steps}<section><h2>{T['limits_h']}</h2><ul>{lim}</ul></section></div>
 <a class="more" href="{P.href('judo/')}">{T['back_home']}</a>'''
-    P.write(T['how_title'], T['lede'], body)
+    P.write(T['how_title'], T['jd_lede'], body)
 
 
 SHELL = '''<!DOCTYPE html>
@@ -651,6 +723,8 @@ def main():
         home(L); judo(L); events(L); how(L)
         if F:
             floor(L)
+        if W:
+            sailing(L)
         for j in D['judoka']:
             judoka(L, j)
         for w in MEN + WOMEN:

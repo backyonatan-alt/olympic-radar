@@ -45,13 +45,10 @@ ${names?`<div class="c">${names.map(([n,m,k])=>`<span>${n}<b style="color:${COL[
 (async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1200,height:630}});let n=0;
 async function shot(html,file){await p.setContent(html,{waitUntil:'networkidle'});await p.evaluate(()=>document.fonts.ready);
   fs.mkdirSync(path.dirname(file),{recursive:true});await p.screenshot({path:file});n++}
-for(const L of ['he','en']){const T=S[L],pre=L==='he'?'':'en/',best=(x,n)=>T.best.replace('{name}',n||(L==='he'?x.he:x.en)).replace('{p}',pct(x.medal));
+for(const L of ['he','en']){const T=S[L],pre=L==='he'?'':'en/';
   const names=D.judoka.filter(j=>j.no1).map(j=>[L==='he'?j.he:j.en,j.medal,'judo']).concat(F?[[T.f_name,F.me.medal,'floor']]:[],G?[[T.rg_name,G.me.medal,'rg']]:[],K?[[T.k_name,K.me.medal,'keirin']]:[],W?['W','M'].map(g=>{const [a,b]=W.sailors.filter(s=>s.g===g),n=s=>L==='he'?s.he:s.en;return [b&&a.medal-b.medal<.05?T.cand_or.replace('{a}',n(a)).replace('{b}',n(b)):n(a),a.medal,'sail']}):[]).sort((a,b)=>b[1]-a[1]).slice(0,3);
   await shot(radar(L,'main',T.h1,TOT.exp.toFixed(1),T.exp_lab,T.one_lab.replace('{p}',pct(TOT.one)),['judo',F&&'floor',G&&'rg',W&&'sail',K&&'keirin',A&&'swim',M&&'run'].filter(Boolean),names),path.join(OUT,pre,'preview.png'));
-  await shot(radar(L,'judo',T.jd_h1,pct(D.now.one),T.one_big,best(D.judoka[0]),['judo']),path.join(OUT,pre,'judo','preview.png'));
-  if(F)await shot(radar(L,'floor',T.f_h1,pct(F.now.one),T.one_big,best(F.me,T.f_name),['floor']),path.join(OUT,pre,'floor','preview.png'));
-  if(W)await shot(radar(L,'sail',T.s_h1,pct(W.now.one),T.one_big,T.sp_sail_sub.replace('{w}',pct(W.w)).replace('{m}',pct(W.m)),['sail']),path.join(OUT,pre,'sailing','preview.png'));
-  for(const [X,k,t,dir] of [[G,'rg','rg','rhythmic'],[K,'keirin','k','cycling']])if(X)await shot(radar(L,k,T[t+'_h1'],pct(X.me.medal),T.one_big,t==='k'?best(X.me,T.k_name):T[t+'_sub'].replace('{g}',pct(X.me.gold)).replace('{f}',pct(X.me.final)),[k]),path.join(OUT,pre,dir,'preview.png'));
-  for(const [X,k,t,dir] of [[A,'swim','sw','swimming'],[M,'run','r','marathon']])if(X)await shot(radar(L,k,T[t+'_h1'],pct(X.now.one),T.one_big,best(X.people[0]),[k]),path.join(OUT,pre,dir,'preview.png'));
+  for(const [X,k,t,dir] of [[D,'judo','jd','judo'],[F,'floor','f','floor'],[W,'sail','s','sailing'],[G,'rg','rg','rhythmic'],[K,'keirin','k','cycling'],[A,'swim','sw','swimming'],[M,'run','r','marathon']])
+    if(X)await shot(radar(L,k,T[t+'_h1'],X.now.exp.toFixed(X.now.exp<.095?2:1),T.exp_lab,T.one_lab.replace('{p}',pct(X.now.one)),[k]),path.join(OUT,pre,dir,'preview.png'));
   for(const j of D.judoka)await shot(page(L,wname(T,L,j.w)+' · '+(j.wrl?T.rank.replace('{n}',j.wrl):T.unranked),L==='he'?j.he:j.en,pct(j.medal),T.j_medal,T.j_gold.replace('{p}',pct(j.gold)),Math.min(100,j.medal*100)),path.join(OUT,pre,'j',j.slug,'preview.png'))}
 console.log('share images:',n);await b.close()})()

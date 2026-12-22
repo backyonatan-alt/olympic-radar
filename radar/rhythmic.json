@@ -1,0 +1,450 @@
+{
+ "as_of": "2026-12-22",
+ "last_event": {
+  "id": "18608",
+  "d": "2026-10-04",
+  "title": "20th Asian Games Aichi-Nagoya 2026",
+  "city": "Nagoya",
+  "kind": "asg"
+ },
+ "events": {
+  "17041": {
+   "id": "17041",
+   "d": "2024-08-11",
+   "title": "Games of the XXXIII Olympiad",
+   "city": "Paris",
+   "kind": "og"
+  },
+  "17880": {
+   "id": "17880",
+   "d": "2025-04-06",
+   "title": "FIG World Cup 2025",
+   "city": "Sofia",
+   "kind": "awc"
+  },
+  "17874": {
+   "id": "17874",
+   "d": "2025-04-27",
+   "title": "FIG World Cup 2025",
+   "city": "Tashkent",
+   "kind": "awc"
+  },
+  "18171": {
+   "id": "18171",
+   "d": "2025-05-18",
+   "title": "European Cup 2025",
+   "city": "Burgas",
+   "kind": "ecu"
+  },
+  "18139": {
+   "id": "18139",
+   "d": "2025-05-18",
+   "title": "16th Senior Asian Championships",
+   "city": "Singapore",
+   "kind": "asc"
+  },
+  "18071": {
+   "id": "18071",
+   "d": "2025-06-01",
+   "title": "2025 Senior Pan American championships",
+   "city": "Asuncion",
+   "kind": "pac"
+  },
+  "17746": {
+   "id": "17746",
+   "d": "2025-07-27",
+   "title": "32nd Summer FISU World University Games",
+   "city": "Rhine-Ruhr",
+   "kind": "uni"
+  },
+  "17647": {
+   "id": "17647",
+   "d": "2025-08-24",
+   "title": "41st FIG Rhythmic Gymnastics World Championships",
+   "city": "Rio De Janeiro",
+   "kind": "wch"
+  },
+  "17924": {
+   "id": "17924",
+   "d": "2026-03-30",
+   "title": "World Cup 2026 (Qualifying OG LA28)",
+   "city": "Sofia",
+   "kind": "awc"
+  },
+  "17922": {
+   "id": "17922",
+   "d": "2026-04-12",
+   "title": "World Cup 2026 (Qualifying OG LA28)",
+   "city": "Tashkent",
+   "kind": "awc"
+  },
+  "17923": {
+   "id": "17923",
+   "d": "2026-04-19",
+   "title": "World Cup 2026 (Qualifying OG LA28)",
+   "city": "Baku",
+   "kind": "awc"
+  },
+  "18492": {
+   "id": "18492",
+   "d": "2026-05-03",
+   "title": "European Cup 2026 Baku",
+   "city": "Baku",
+   "kind": "ecu"
+  },
+  "18510": {
+   "id": "18510",
+   "d": "2026-05-26",
+   "title": "17th Senior Asian Championships",
+   "city": "Bishkek",
+   "kind": "asc"
+  },
+  "18526": {
+   "id": "18526",
+   "d": "2026-06-07",
+   "title": "2026 Senior Pan American Championships",
+   "city": "Rio De Janeiro",
+   "kind": "pac"
+  },
+  "18507": {
+   "id": "18507",
+   "d": "2026-06-21",
+   "title": "FIG World Challenge Cup 2026",
+   "city": "Beijing",
+   "kind": "wcc"
+  },
+  "18512": {
+   "id": "18512",
+   "d": "2026-07-04",
+   "title": "South American Senior Championships 2026",
+   "city": "Asuncion",
+   "kind": "sac"
+  },
+  "17925": {
+   "id": "17925",
+   "d": "2026-07-12",
+   "title": "World Cup 2026 (Qualifying OG LA28)",
+   "city": "Milan",
+   "kind": "awc"
+  },
+  "17544": {
+   "id": "17544",
+   "d": "2026-08-16",
+   "title": "42nd Rhythmic Gymnastics World Championships",
+   "city": "Frankfurt Am Main",
+   "kind": "wch"
+  },
+  "18608": {
+   "id": "18608",
+   "d": "2026-10-04",
+   "title": "20th Asian Games Aichi-Nagoya 2026",
+   "city": "Nagoya",
+   "kind": "asg"
+  }
+ },
+ "worlds": "17544",
+ "now": {
+  "exp": 0.2872,
+  "one": 0.2872
+ },
+ "me": {
+  "nat": "ISR",
+  "medal": 0.2872,
+  "final": 0.682,
+  "gold": 0.0987,
+  "n": 6,
+  "w": 14,
+  "place": 5
+ },
+ "board": [
+  {
+   "nat": "CHN",
+   "medal": 0.5675,
+   "final": 0.888,
+   "gold": 0.1956,
+   "n": 9,
+   "w": 7
+  },
+  {
+   "nat": "BRA",
+   "medal": 0.4275,
+   "final": 0.8016,
+   "gold": 0.1486,
+   "n": 7,
+   "w": 3
+  },
+  {
+   "nat": "ESP",
+   "medal": 0.3797,
+   "final": 0.7413,
+   "gold": 0.1634,
+   "n": 5,
+   "w": 1
+  },
+  {
+   "nat": "BUL",
+   "medal": 0.3749,
+   "final": 0.7543,
+   "gold": 0.136,
+   "n": 6,
+   "w": 6
+  },
+  {
+   "nat": "ISR",
+   "medal": 0.2872,
+   "final": 0.682,
+   "gold": 0.0987,
+   "n": 6,
+   "w": 14
+  },
+  {
+   "nat": "UKR",
+   "medal": 0.1494,
+   "final": 0.5357,
+   "gold": 0.0391,
+   "n": 7,
+   "w": 5
+  },
+  {
+   "nat": "GER",
+   "medal": 0.1409,
+   "final": 0.4998,
+   "gold": 0.0445,
+   "n": 6,
+   "w": 4
+  },
+  {
+   "nat": "JPN",
+   "medal": 0.1341,
+   "final": 0.4955,
+   "gold": 0.0411,
+   "n": 11,
+   "w": 2
+  },
+  {
+   "nat": "ITA",
+   "medal": 0.121,
+   "final": 0.4549,
+   "gold": 0.0448,
+   "n": 7,
+   "w": 11
+  },
+  {
+   "nat": "POL",
+   "medal": 0.0964,
+   "final": 0.4446,
+   "gold": 0.0239,
+   "n": 3,
+   "w": 9
+  },
+  {
+   "nat": "BLR",
+   "medal": 0.0887,
+   "final": 0.4704,
+   "gold": 0.0141,
+   "n": 6,
+   "w": 10
+  },
+  {
+   "nat": "RUS",
+   "medal": 0.0873,
+   "final": 0.4317,
+   "gold": 0.0192,
+   "n": 2,
+   "w": 12
+  },
+  {
+   "nat": "KAZ",
+   "medal": 0.08,
+   "final": 0.4163,
+   "gold": 0.0176,
+   "n": 7,
+   "w": 13
+  },
+  {
+   "nat": "UZB",
+   "medal": 0.0653,
+   "final": 0.3838,
+   "gold": 0.0134,
+   "n": 10,
+   "w": 22
+  }
+ ],
+ "trend": [
+  {
+   "d": "2024-08-12",
+   "e": "17041",
+   "medal": 0.5693,
+   "exp": 0.5693
+  },
+  {
+   "d": "2025-04-07",
+   "e": "17880",
+   "medal": 0.5264,
+   "exp": 0.5264
+  },
+  {
+   "d": "2025-04-28",
+   "e": "17874",
+   "medal": 0.5375,
+   "exp": 0.5375
+  },
+  {
+   "d": "2025-05-19",
+   "e": "18139",
+   "medal": 0.5407,
+   "exp": 0.5407
+  },
+  {
+   "d": "2025-06-02",
+   "e": "18071",
+   "medal": 0.5385,
+   "exp": 0.5385
+  },
+  {
+   "d": "2025-07-28",
+   "e": "17746",
+   "medal": 0.525,
+   "exp": 0.525
+  },
+  {
+   "d": "2025-08-25",
+   "e": "17647",
+   "medal": 0.526,
+   "exp": 0.526
+  },
+  {
+   "d": "2026-03-31",
+   "e": "17924",
+   "medal": 0.2679,
+   "exp": 0.2679
+  },
+  {
+   "d": "2026-04-13",
+   "e": "17922",
+   "medal": 0.2699,
+   "exp": 0.2699
+  },
+  {
+   "d": "2026-04-20",
+   "e": "17923",
+   "medal": 0.3488,
+   "exp": 0.3488
+  },
+  {
+   "d": "2026-05-04",
+   "e": "18492",
+   "medal": 0.3265,
+   "exp": 0.3265
+  },
+  {
+   "d": "2026-05-27",
+   "e": "18510",
+   "medal": 0.3247,
+   "exp": 0.3247
+  },
+  {
+   "d": "2026-06-08",
+   "e": "18526",
+   "medal": 0.3219,
+   "exp": 0.3219
+  },
+  {
+   "d": "2026-06-22",
+   "e": "18507",
+   "medal": 0.3145,
+   "exp": 0.3145
+  },
+  {
+   "d": "2026-07-05",
+   "e": "18512",
+   "medal": 0.311,
+   "exp": 0.311
+  },
+  {
+   "d": "2026-07-13",
+   "e": "17925",
+   "medal": 0.3324,
+   "exp": 0.3324
+  },
+  {
+   "d": "2026-08-17",
+   "e": "17544",
+   "medal": 0.294,
+   "exp": 0.294
+  },
+  {
+   "d": "2026-10-05",
+   "e": "18608",
+   "medal": 0.2918,
+   "exp": 0.2918
+  }
+ ],
+ "scores": [
+  {
+   "e": "17041",
+   "d": "2024-08-11",
+   "q": 67.15,
+   "qr": 6,
+   "f": 68.85,
+   "fr": 2
+  },
+  {
+   "e": "18171",
+   "d": "2025-05-18",
+   "q": null,
+   "qr": null,
+   "f": 49.25,
+   "fr": 2
+  },
+  {
+   "e": "17647",
+   "d": "2025-08-24",
+   "q": null,
+   "qr": null,
+   "f": 53.15,
+   "fr": 5
+  },
+  {
+   "e": "17924",
+   "d": "2026-03-30",
+   "q": 41.55,
+   "qr": 12,
+   "f": null,
+   "fr": null
+  },
+  {
+   "e": "17923",
+   "d": "2026-04-19",
+   "q": null,
+   "qr": null,
+   "f": 54.3,
+   "fr": 1
+  },
+  {
+   "e": "18492",
+   "d": "2026-05-03",
+   "q": null,
+   "qr": null,
+   "f": 48.25,
+   "fr": 4
+  },
+  {
+   "e": "17925",
+   "d": "2026-07-12",
+   "q": null,
+   "qr": null,
+   "f": 54.0,
+   "fr": 4
+  },
+  {
+   "e": "17544",
+   "d": "2026-08-16",
+   "q": null,
+   "qr": null,
+   "f": 50.85,
+   "fr": 14
+  }
+ ],
+ "n_scores": 1678
+}

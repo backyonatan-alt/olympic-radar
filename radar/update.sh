@@ -16,10 +16,10 @@ python3 sailing/sail_data.py   # windsurfing: no feed, results are added by hand
 python3 judo/team_data.py    # mixed team, from the same ratings
 python3 rhythmic/fetch.py    # new rhythmic group scores from the FIG
 python3 rhythmic/rhythmic_data.py
-# once a week for swimming: the source needs about 5 minutes
 # these two sources are slow and sometimes down. When they fail the last good copy stays and the rest goes on
 python3 keirin/fetch.py || echo 'keirin: source failed, kept the last copy'
 python3 keirin/keirin_data.py
+# swimming only on Mondays: it takes about 5 minutes
 [ "$(date +%u)" != 1 ] || python3 swimming/fetch.py || echo 'swimming: source failed, kept the last copy'
 python3 swimming/swim_data.py
 python3 marathon/marathon_data.py   # no feed, results are added by hand

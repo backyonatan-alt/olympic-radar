@@ -458,6 +458,38 @@ def next_up(P):
 def next_sport(P, k): return ''.join(next_card(P, n) for n in coming(P) if n.k == k)
 
 
+GOAL = 8               # medals at Los Angeles, the Olympic Committee's strategic plan (one.co.il/Article/469941.html)
+
+
+def counts():
+    """The chance of exactly 0, 1, 2... medals: every medal chance on the radar is its own coin, thrown together."""
+    ps = [j['medal'] for j in D['judoka'] if j['no1']] + ([N['me']['medal']] if N else [])
+    if F: ps += [F['me']['medal'], max(0, F['now']['exp'] - F['me']['medal'])]          # Dolgopyat, and the other Israelis on floor together
+    if W: ps += [W['w'], W['m']]
+    for X in (G, K):
+        if X: ps.append(X['me']['medal'])
+    if A: ps += A['ps']
+    if M: ps += [x['medal'] for x in M['people']]
+    c = [1.0]
+    for q in ps:
+        c = [a * (1 - q) + b * q for a, b in zip(c + [0], [0] + c)]
+    return c, sum(ps)
+
+
+def how_many(P, exp):
+    """Columns: how likely each number of medals is. The likeliest one in the main color."""
+    T = P.T; c, total = counts()
+    if abs(total - exp) > 0.01:
+        print(f'!! how many medals: adds up to {total:.3f}, the radar says {exp:.3f}, chart left out'); return ''
+    v = c[:5] + [sum(c[5:])]
+    top = max(range(6), key=lambda i: v[i])
+    cols = ''.join(f'<div class="c{" on" if i == top else ""}"><b>{pct(x)}</b><i style="height:{x / max(v) * 120:.0f}px"></i><span>{i if i < 5 else "5+"}</span></div>' for i, x in enumerate(v))
+    g = sum(c[GOAL:]); g = T['hm_under'] if g < 0.01 else pct(g)
+    h = T['hm_h'].format(n=top) if top not in (1, 5) else T['hm_h1' if top == 1 else 'hm_h5']
+    return (f'<section><h2>{h}</h2><p class="sub">{T["hm_sub"]}</p><div class="cols" role="img" aria-label="{esc(T["hm_sub"])}">{cols}</div>'
+            f'<p class="axis">{T["hm_axis"]}</p><p class="gap">{T["hm_goal"].format(p=ltr(g), n=GOAL)}</p></section>')
+
+
 OTHERS = [(X, k) for X, k in ((F, 'floor'), (G, 'rg'), (W, 'sail'), (K, 'keirin'), (A, 'swim'), (M, 'run')) if X]
 
 
@@ -486,6 +518,7 @@ def home(L):
         (A, 'swim', 'swimming/', 'm_how_swim'), (M, 'run', 'marathon/', 'm_how_run')) if X)
     body = f'''{banner(P, n1(exp), T['exp_lab'], T['one_lab'].format(p=pct(one)), T['h1'], T['updated'].format(ev=esc(ev), d=P.date(day)), 'judo', *(k for _, k in OTHERS))}
 <section><h2>{trend_title(T, tr)}</h2><p class="sub">{T['trend_sub']}</p>{trend_chart(P, tr, T['trend_label'])}</section>
+{how_many(P, exp)}
 {next_up(P)}
 {news(P)}
 {candidates(P)}

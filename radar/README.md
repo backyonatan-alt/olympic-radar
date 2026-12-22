@@ -64,3 +64,9 @@ and Chinese Taipei. On phones the weight cards drop the word "leader" so flag an
 - Only judo publishes entry lists that a script can read. The other sports say "if they compete there".
 - Windsurfing check: of the eight world champions from the year before London, Rio, Tokyo and Paris, six won an Olympic medal
   (`sailing/data`). The model gives 88 to 90% to a favourite who wins.
+
+## How many medals
+
+`how_many()` in `build.py`: the chance of 0, 1, 2... medals from every medal chance on the radar, each on its own (no link between
+athletes). It is left out if the chances do not add up to the main number. The goal of 8 medals is from the Olympic Committee's strategic
+plan (one.co.il/Article/469941.html). The Paris figures (Lanir 5%, Paltchik 15%, 19 months before) are in `judo/REPORT.md`.

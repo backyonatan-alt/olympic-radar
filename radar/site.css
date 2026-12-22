@@ -234,3 +234,12 @@ a.nxe:hover b{text-decoration:underline}
 .next h3{margin:18px 0 8px;font-size:16px}
 .next .nw .dot{background:#fff}
 .next + .new{margin-top:16px}
+/* how many medals: one column per number */
+.cols{direction:ltr;display:grid;grid-template-columns:repeat(6,1fr);gap:8px;align-items:end;max-width:520px;margin:18px 0 0}
+.cols .c{text-align:center;font-variant-numeric:tabular-nums}
+.cols b{display:block;font-size:15px;color:var(--sub);margin-bottom:4px}
+.cols i{display:block;background:#c9d6ea;border-radius:4px 4px 0 0}
+.cols span{display:block;border-top:1px solid #aeb4bf;padding-top:6px;font-weight:700}
+.cols .on b{color:var(--ink,#14161c);font-size:18px}
+.cols .on i{background:var(--blue)}
+.axis{color:var(--sub);font-size:13.5px;text-align:center;max-width:520px;margin:4px 0 0}

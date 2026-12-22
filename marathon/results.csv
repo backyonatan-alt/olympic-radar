@@ -1,0 +1,964 @@
+year,kind,place,name,isr
+2008,og,1,Samuel Wanjiru,0
+2008,og,2,Jaouad Gharib,0
+2008,og,3,Tsegaye Kebede,0
+2008,og,4,Deriba Merga,0
+2008,og,5,Martin Lel,0
+2008,og,6,Viktor Röthlin,0
+2008,og,7,Gashaw Asfaw,0
+2008,og,8,Yared Asmerom,0
+2008,og,9,Dathan Ritzenhein,0
+2008,og,10,Ryan Hall,0
+2008,og,11,Mike Fokoroni,0
+2008,og,12,Stefano Baldini,0
+2008,og,13,Tsuyoshi Ogata,0
+2008,og,14,Grigoriy Andreyev,0
+2008,og,15,Ruggero Pertile,0
+2008,og,16,José Manuel Martínez,0
+2008,og,17,Francis Kirwa,0
+2008,og,18,Lee Myong-Seung,0
+2008,og,19,Janne Holmén,0
+2008,og,20,Abderrahim Goumri,0
+2008,og,21,Aleksey Sokolov,0
+2008,og,22,Brian Sell,0
+2008,og,23,Ottaviano Andriani,0
+2008,og,24,Dan Robinson,0
+2008,og,25,Deng Haiyang,0
+2008,og,26,Abderrahime Bouramdane,0
+2008,og,27,Vasyl Matviychuk,0
+2008,og,28,Lee Bong-Ju,0
+2008,og,29,Oleg Kulkov,0
+2008,og,30,Paulo Gomes,0
+2008,og,31,Alex Malinga,0
+2008,og,32,Carlos Cordero,0
+2008,og,33,Ri Kum-Song,0
+2008,og,34,Henryk Szost,0
+2008,og,35,José Amado García,0
+2008,og,36,Yonas Kifle,0
+2008,og,37,Nasar Sakar Saeed,0
+2008,og,38,José de Souza,0
+2008,og,39,Kamiel Maase,0
+2008,og,40,Pak Song-Chol,0
+2008,og,41,Iaroslav Musinschi,0
+2008,og,42,Kim Il-Nam,0
+2008,og,43,Juan Carlos Cardona,0
+2008,og,44,Hendrick Ramaala,0
+2008,og,45,Arjun Kumar Basnet,0
+2008,og,46,Hélder Ornelas,0
+2008,og,47,Procopio Franco,0
+2008,og,48,Nelson Cruz,0
+2008,og,49,Roberto Echeverría,0
+2008,og,50,Kim Yi-Yong,0
+2008,og,51,Li Zhuhong,0
+2008,og,52,Bat-Ochiryn Ser-Od,0
+2008,og,53,Norman Dlomo,0
+2008,og,54,Arkadiusz Sowa,0
+2008,og,55,Samson Ramadhani,0
+2008,og,56,Ndabili Bashingili,0
+2008,og,57,Simon Munyutu,0
+2008,og,58,Antoni Bernadó,0
+2008,og,59,Wu Wen-Chien,0
+2008,og,60,Lee Troop,0
+2008,og,61,Constantino León,0
+2008,og,62,Goran Stojiljković,0
+2008,og,63,Alfredo Arévalo,0
+2008,og,64,Yousf Othman Qader,0
+2008,og,65,Franklin Tenorio,0
+2008,og,66,Francisco Bautista,0
+2008,og,67,Roman Kejžar,0
+2008,og,68,Joachim Nshimirimana,0
+2008,og,69,Seteng Ayele,1
+2008,og,70,Takhir Mamashayev,0
+2008,og,71,Abdil Ceylan,0
+2008,og,72,José Ríos,0
+2008,og,73,Hem Bunting,0
+2008,og,74,Marcel Tschopp,0
+2008,og,75,Pavel Loskutov,0
+2008,og,76,Atsushi Sato,0
+2012,og,1,Stephen Kiprotich,0
+2012,og,2,Abel Kirui,0
+2012,og,3,Wilson Kipsang Kiprotich,0
+2012,og,4,Meb Keflezighi,0
+2012,og,5,Marílson Gomes dos Santos,0
+2012,og,6,Kentaro Nakamoto,0
+2012,og,7,Cuthbert Nyasango,0
+2012,og,8,Paulo Roberto Paula,0
+2012,og,9,Henryk Szost,0
+2012,og,10,Ruggero Pertile,0
+2012,og,11,Viktor Röthlin,0
+2012,og,12,Oleksandr Sitkovskyy,0
+2012,og,13,Franck De Almeida,0
+2012,og,14,Aleksey Reunkov,0
+2012,og,15,Wirimai Juwawo,0
+2012,og,16,Michael Shelley,0
+2012,og,17,Emmanuel Kipchirchir Mutai,0
+2012,og,18,Rachid Kisri,0
+2012,og,19,Yared Asmerom,0
+2012,og,20,Dylan Wykes,0
+2012,og,21,Raúl Pacheco,0
+2012,og,22,Eric Gillis,0
+2012,og,23,Dmitriy Safronov,0
+2012,og,24,Carles Castillejo,0
+2012,og,25,Iaroslav Musinschi,0
+2012,og,26,Marius Ionescu,0
+2012,og,27,Reid Coolsaet,0
+2012,og,28,Martin Dent,0
+2012,og,29,Vitaliy Shafar,0
+2012,og,30,Lee Merrien,0
+2012,og,31,Ignacio Cáceres,0
+2012,og,32,Lee Duhaeng,0
+2012,og,33,Faustine Mussa,0
+2012,og,34,José Carlos Hernández,0
+2012,og,35,Miguel Barzola,0
+2012,og,36,Urige Buta,0
+2012,og,37,Grigoriy Andreev,0
+2012,og,38,José Amado García,0
+2012,og,39,Daniel Vargas,0
+2012,og,40,Ryo Yamamoto,0
+2012,og,41,Jesper Faurschou,0
+2012,og,42,Kári Steinn Karlsson,0
+2012,og,43,Lusapho April,0
+2012,og,44,Mike Tebulo,0
+2012,og,45,Arata Fujiwara,0
+2012,og,46,Primoz Kobe,0
+2012,og,47,Guor Marial,0
+2012,og,48,Luis Feiteira,0
+2012,og,49,Stephen Mokoka,0
+2012,og,50,Miguel Ángel Almachi,0
+2012,og,51,Ser-Od Bat-Ochir,0
+2012,og,52,Pak Song-Chol,0
+2012,og,53,Kim Kwang-Hyok,0
+2012,og,54,Dong Guojian,0
+2012,og,55,Anuradha Cooray,0
+2012,og,56,Methkal Abu Drais,0
+2012,og,57,Mark Kenneally,0
+2012,og,58,Yonas Kifle,0
+2012,og,59,Ivan Babaryka,0
+2012,og,60,Carlos Cordero,0
+2012,og,61,Scott Overall,0
+2012,og,62,Pedro Mora,0
+2012,og,63,Jeff Hunt,0
+2012,og,64,Stsiapan Rahautsou,0
+2012,og,65,César Lizano,0
+2012,og,66,Samson Ramadhani,0
+2012,og,67,Jan Kreisinger,0
+2012,og,68,Mohammed Abduh Bakhet,0
+2012,og,69,Jussi Utriainen,0
+2012,og,70,Arturo Malaquias,0
+2012,og,71,Wissem Hosni,0
+2012,og,72,Tamás Kovács,0
+2012,og,73,Jang Sinkweon,0
+2012,og,74,Toni Bernadó,0
+2012,og,75,Marcel Tschopp,0
+2012,og,76,Bekir Karayel,0
+2012,og,77,Chang Chia-Che,0
+2012,og,78,Ram Singh Yadav,0
+2012,og,79,Jean Pierre Mvuyekure,0
+2012,og,80,Konstantinos Poulios,0
+2012,og,81,Zohar Zimro,1
+2012,og,82,Jeong Jinhyeok,0
+2012,og,83,Juan Carlos Cardona,0
+2012,og,84,Augusto Soares,0
+2012,og,85,Tsepo Ramonene,0
+2016,og,1,Eliud Kipchoge,0
+2016,og,2,Feyisa Lilesa,0
+2016,og,3,Galen Rupp,0
+2016,og,4,Ghirmay Ghebreslassie,0
+2016,og,5,Alphonce Simbu,0
+2016,og,6,Jared Ward,0
+2016,og,7,Tadesse Abraham,0
+2016,og,8,Munyo Mutai,0
+2016,og,9,Callum Hawkins,0
+2016,og,10,Eric Gillis,0
+2016,og,11,Abdi Nageeye,0
+2016,og,12,Mumin Gala,0
+2016,og,13,Lemi Berhanu,0
+2016,og,14,Stephen Kiprotich,0
+2016,og,15,Paulo Roberto Paula,0
+2016,og,16,Satoru Sasaki,0
+2016,og,17,Kaan Kigen Özbilen,0
+2016,og,18,Bayron Piedra,0
+2016,og,19,Sondre Nordstad Moen,0
+2016,og,20,Oleksandr Sitkovskyy,0
+2016,og,21,Amanuel Mesel,0
+2016,og,22,Koen Naert,0
+2016,og,23,Reid Coolsaet,0
+2016,og,24,Lusapho April,0
+2016,og,25,Thanackal Gopi,0
+2016,og,26,Kheta Ram,0
+2016,og,27,Pak Chol,0
+2016,og,28,Evans Kiplagat Barkowet,0
+2016,og,29,Dong Guojian,0
+2016,og,30,Ihor Olefirenko,0
+2016,og,31,Liam Adams,0
+2016,og,32,Paul Pollock,0
+2016,og,33,Meb Keflezighi,0
+2016,og,34,Anuradha Indrajith Cooray,0
+2016,og,35,Abdi Hakin Ulad,0
+2016,og,36,Suehiro Ishikawa,0
+2016,og,37,Marius Ionescu,0
+2016,og,38,Ruggero Pertile,0
+2016,og,39,Artur Kozłowski,0
+2016,og,40,Nicolas Cuestas,0
+2016,og,41,Pardon Ndhlovu,0
+2016,og,42,Víctor Aravena,0
+2016,og,43,Saidi Juma Makula,0
+2016,og,44,Florent Caelen,0
+2016,og,45,Raul Machacuay,0
+2016,og,46,Richer Pérez,0
+2016,og,47,Michael Shelley,0
+2016,og,48,Ihor Russ,0
+2016,og,49,Carles Castillejo,0
+2016,og,50,Ernesto Andres Zamora,0
+2016,og,51,Ercan Muslu,0
+2016,og,52,Cristhian Pacheco,0
+2016,og,53,Mariano Mastromarino,0
+2016,og,54,Daniel Vargas,0
+2016,og,55,Philipp Pflieger,0
+2016,og,56,Willem Van Schuerbeeck,0
+2016,og,57,Stefano La Rosa,0
+2016,og,58,Cuthbert Nyasango,0
+2016,og,59,Marilson Dos Santos,0
+2016,og,60,Tewelde Estifanos,0
+2016,og,61,Roman Fosti,0
+2016,og,62,Atef Saad,0
+2016,og,63,Tiidrek Nurme,0
+2016,og,64,Kevin Seaward,0
+2016,og,65,Jesús España,0
+2016,og,66,Raúl Pacheco,0
+2016,og,67,Juan Carlos Trujillo,0
+2016,og,68,Stsiapan Rahautsou,0
+2016,og,69,Mynhardt Mbeumuna Kawanivi,0
+2016,og,70,Julian Flügel,0
+2016,og,71,Daviti Kharazishvili,0
+2016,og,72,Rachid Kisri,0
+2016,og,73,Marhu Teferi,1
+2016,og,74,Remigijus Kančys,0
+2016,og,75,Christian Kreienbuhl,0
+2016,og,76,Mohamed Hrezi,0
+2016,og,77,Solonei da Silva,0
+2016,og,78,Andrés Ruiz,0
+2016,og,79,Jackson Kiprop,0
+2016,og,80,Scott Westcott,0
+2016,og,81,Guor Marial,0
+2016,og,82,Uladzislau Pramau,0
+2016,og,83,Nitendra Singh Rawat,0
+2016,og,84,Miguel Ángel Almachi,0
+2016,og,85,Ilya Tyapkin,0
+2016,og,86,Gabor Jozsa,0
+2016,og,87,Gerard Giraldo,0
+2016,og,88,Luis Ariel Molina,0
+2016,og,89,Yonas Kinde,0
+2016,og,90,Duo Bujie,0
+2016,og,91,Bat-Ochiryn Ser-Od,0
+2016,og,92,Jordan Chipangama,0
+2016,og,93,Hisanori Kitajima,0
+2016,og,94,Lebenya Nkoka,0
+2016,og,95,Zhu Renxue,0
+2016,og,96,Sibusiso Nzima,0
+2016,og,97,Daniel Estrada,0
+2016,og,98,Ambroise Uwiragiye,0
+2016,og,99,Ho Chin-ping,0
+2016,og,100,Mihail Krassilov,0
+2016,og,101,David Carver,0
+2016,og,102,Mick Clohisey,0
+2016,og,103,Hakim Sadi,0
+2016,og,104,Roman Prodius,0
+2016,og,105,Luis Alberto Orta,0
+2016,og,106,Gantulga Dambadarjaa,0
+2016,og,107,Enzo Yanez,0
+2016,og,108,Gáspár Csere,0
+2016,og,109,Martin Esteban Cuestas,0
+2016,og,110,Valdas Dopolskas,0
+2016,og,111,Fabiano Joseph Naasi,0
+2016,og,112,Makorobondo Salukombo,0
+2016,og,113,Derek Hawkins,0
+2016,og,114,Pierre-Célestin Nihorimbere,0
+2016,og,115,Hristoforos Merousis,0
+2016,og,116,Anton Kosmac,0
+2016,og,117,José Amado García,0
+2016,og,118,Andjelko Risticevic,0
+2016,og,119,Ricardo Ramos,0
+2016,og,120,Tesama Moogas,1
+2016,og,121,Ageze Guadie,1
+2016,og,122,Rui Pedro Silva,0
+2016,og,123,Segundo Jami,0
+2016,og,124,Diego Colorado,0
+2016,og,125,Bekir Karayel,0
+2016,og,126,Nicolae-Alexandru Soare,0
+2016,og,127,Yared Shegumo,0
+2016,og,128,Mohammad Jafar Moradi,0
+2016,og,129,Byambajav Tseveenravdan,0
+2016,og,130,Son Myeong-jun,0
+2016,og,131,Michael Kalomiris,0
+2016,og,132,Boonthung Srisung,0
+2016,og,133,Ricardo Ribas,0
+2016,og,134,Jorge Castelblanco,0
+2016,og,135,Derlis Ayala,0
+2016,og,136,Federico Bruno,0
+2016,og,137,Shim Jung-sub,0
+2016,og,138,Neko Hiroshi,0
+2016,og,139,Methkal Abu Drais,0
+2021,og,1,Eliud Kipchoge,0
+2021,og,2,Abdi Nageeye,0
+2021,og,3,Bashir Abdi,0
+2021,og,4,Lawrence Cherono,0
+2021,og,5,Ayad Lamdassem,0
+2021,og,6,Suguru Osako,0
+2021,og,7,Alphonce Simbu,0
+2021,og,8,Galen Rupp,0
+2021,og,9,Othmane El Goumri,0
+2021,og,10,Koen Naert,0
+2021,og,11,Mohamed Reda El Aaraby,0
+2021,og,12,Nicolas Navarro,0
+2021,og,13,Marhu Teferi,1
+2021,og,14,Goitom Kifle,0
+2021,og,15,Jeison Suárez,0
+2021,og,16,Tachlowini Gabriyesos,0
+2021,og,17,Morhad Amdouni,0
+2021,og,18,Hamza Sahli,0
+2021,og,19,Yang Shaohui,0
+2021,og,20,Eyob Faniel,0
+2021,og,21,Daniel Mateo,0
+2021,og,22,Yohanes Ghebregergis,0
+2021,og,23,Abdi Hakin Ulad,0
+2021,og,24,Liam Adams,0
+2021,og,25,Richard Ringer,0
+2021,og,26,Tiidrek Nurme,0
+2021,og,27,Girmaw Amare,1
+2021,og,28,Jacob Riley,0
+2021,og,29,Amanal Petros,0
+2021,og,30,Eulalio Muñoz,0
+2021,og,31,Peng Jianhua,0
+2021,og,32,Javier Guerra,0
+2021,og,33,Elroy Gelant,0
+2021,og,34,Oqbe Kibrom Ruesom,0
+2021,og,35,Zane Robertson,0
+2021,og,36,Haimro Alame,1
+2021,og,37,Adam Nowicki,0
+2021,og,38,Olivier Irabaruta,0
+2021,og,39,Sondre Nordstad Moen,0
+2021,og,40,Abdihakem Abdirahman,0
+2021,og,41,Tomas Hilifa Rainhold,0
+2021,og,42,Derlis Ayala,0
+2021,og,43,Fred Musobo,0
+2021,og,44,Hassan Chahdi,0
+2021,og,45,Ben Preisner,0
+2021,og,46,Yassine El Fathaoui,0
+2021,og,47,Trevor Hofbauer,0
+2021,og,48,Shim Jung-sub,0
+2021,og,49,Hendrik Pfeiffer,0
+2021,og,50,Felix Chemonges,0
+2021,og,51,Yavuz Ağralı,0
+2021,og,52,Joaquín Arbe,0
+2021,og,53,Chris Thompson,0
+2021,og,54,Tseveenravdangiin Byambajav,0
+2021,og,55,José Luis Santana,0
+2021,og,56,Dong Guojian,0
+2021,og,57,Kevin Seaward,0
+2021,og,58,Dieter Kersten,0
+2021,og,59,Cristhian Pacheco,0
+2021,og,60,Peter Herzog,0
+2021,og,61,Shogo Nakamura,0
+2021,og,62,Arkadiusz Gardzielewski,0
+2021,og,63,Malcolm Hicks,0
+2021,og,64,Juan Pacheco,0
+2021,og,65,Brett Robinson,0
+2021,og,66,Khoarahlane Seutloali,0
+2021,og,67,Roman Fosti,0
+2021,og,68,Paulo Roberto Paula,0
+2021,og,69,Thijs Nijhuis,0
+2021,og,70,Paul Pollock,0
+2021,og,71,Cameron Levins,0
+2021,og,72,Yuma Hattori,0
+2021,og,73,Jesús Arturo Esparza,0
+2021,og,74,Jorge Castelblanco,0
+2021,og,75,Iván Zarco,0
+2024,og,1,Tamirat Tola,0
+2024,og,2,Bashir Abdi,0
+2024,og,3,Benson Kipruto,0
+2024,og,4,Emile Cairess,0
+2024,og,5,Deresa Geleta,0
+2024,og,6,Akira Akasaki,0
+2024,og,7,Tebello Ramakongoana,0
+2024,og,8,Conner Mantz,0
+2024,og,9,Clayton Young,0
+2024,og,10,Samsom Amare,0
+2024,og,11,Elroy Gelant,0
+2024,og,12,Richard Ringer,0
+2024,og,13,Suguru Osako,0
+2024,og,14,Bouh Ibrahim,0
+2024,og,15,Samuel Fitwi Sibhatu,0
+2024,og,16,Nicolas Navarro,0
+2024,og,17,Alphonce Simbu,0
+2024,og,18,Othmane El Goumri,0
+2024,og,19,Isaac Mpofu,0
+2024,og,20,Hassan Chahdi,0
+2024,og,21,Alexander Mutiso Munyao,0
+2024,og,22,Michael Somers,0
+2024,og,23,Naoki Koyama,0
+2024,og,24,Patrick Tiernan,0
+2024,og,25,Yemaneberhan Crippa,0
+2024,og,26,Maru Teferi,1
+2024,og,27,Stephen Mokoka,0
+2024,og,28,Suldan Hassan,0
+2024,og,29,Han Il-ryong,0
+2024,og,30,Matthias Kyburz,0
+2024,og,31,Gashau Ayale,1
+2024,og,32,Sondre Nordstad Moen,0
+2024,og,33,Yaseen Abdalla,0
+2024,og,34,Ibrahim Chakir,0
+2024,og,35,Zouhair Talbi,0
+2024,og,36,Cameron Levins,0
+2024,og,37,Victor Kiplangat,0
+2024,og,38,Tadesse Abraham,0
+2024,og,39,Kenenisa Bekele,0
+2024,og,40,Wu Xiangdong,0
+2024,og,41,Yago Rojo,0
+2024,og,42,Tachlowini Gabriyesos,0
+2024,og,43,Eyob Faniel,0
+2024,og,44,Girmaw Amare,1
+2024,og,45,Andrew Buchanan,0
+2024,og,46,Philip Sesemann,0
+2024,og,47,Rory Linkletter,0
+2024,og,48,Samuel Barata,0
+2024,og,49,Liam Adams,0
+2024,og,50,Felix Bour,0
+2024,og,51,Daniele Meucci,0
+2024,og,52,Zerei Kbrom Mezngi,0
+2024,og,53,Carlos Díaz,0
+2024,og,54,Henok Tesfay,0
+2024,og,55,Yang Shaohui,0
+2024,og,56,Samuel Freire,0
+2024,og,57,Mahamed Mahamed,0
+2024,og,58,Khalid Choukoud,0
+2024,og,59,Hugo Catrileo,0
+2024,og,60,Héctor Garibay,0
+2024,og,61,Koen Naert,0
+2024,og,62,Andrew Rotich Kwemoi,0
+2024,og,63,Leonard Korir,0
+2024,og,64,Berhane Tesfay,0
+2024,og,65,Mo'ath Alkhawaldeh,0
+2024,og,66,Alberto González Mindez,0
+2024,og,67,He Jie,0
+2024,og,68,Tariku Novales,0
+2024,og,69,Dario Ivanovski,0
+2024,og,70,Valentin Betoudji,0
+2024,og,71,Bat-Ochiryn Ser-Od,0
+2009,wc,1,Abel Kirui,0
+2009,wc,2,Emmanuel Kipchirchir Mutai,0
+2009,wc,3,Tsegaye Kebede,0
+2009,wc,4,Yemane Tsegay,0
+2009,wc,5,Robert Kipkoech Cheruiyot,0
+2009,wc,6,Atsushi Sato,0
+2009,wc,7,Adil Ennani,0
+2009,wc,8,José Manuel Martínez,0
+2009,wc,9,José Moreira,0
+2009,wc,10,Luís Feiteira,0
+2009,wc,11,Masaya Shimizu,0
+2009,wc,12,Norman Dlomo,0
+2009,wc,13,Fernando Silva,0
+2009,wc,14,Satoshi Irifune,0
+2009,wc,15,Dejene Yirdaw,0
+2009,wc,16,Marilson dos Santos,0
+2009,wc,17,Johannes Kekana,0
+2009,wc,18,André Pollmächer,0
+2009,wc,19,Adriano Bastos,0
+2009,wc,20,Oleg Kulkov,0
+2009,wc,21,Martin Dent,0
+2009,wc,22,Coolboy Ngamole,0
+2009,wc,23,José de Souza,0
+2009,wc,24,Daniel Browne,0
+2009,wc,25,Reid Coolsaet,0
+2009,wc,26,Rachid Kisri,0
+2009,wc,27,Yuriy Abramov,0
+2009,wc,28,Phaustin Baha Sulle,0
+2009,wc,29,Ser-Od Bat-Ochir,0
+2009,wc,30,Andrew Letherby,0
+2009,wc,31,Daniel Kipkorir Chepyegon,0
+2009,wc,32,Simon Munyutu,0
+2009,wc,33,Dylan Wykes,0
+2009,wc,34,Martin Beckmann,0
+2009,wc,35,George Majaji,0
+2009,wc,36,Matt Gabrielson,0
+2009,wc,37,Alejandro Suárez,0
+2009,wc,38,Chang Chia-Che,0
+2009,wc,39,Kazuhiro Maeda,0
+2009,wc,40,Khalid Kamal Yaseen,0
+2009,wc,41,James Kibocha Theuri,0
+2009,wc,42,Roman Kejžar,0
+2009,wc,43,Pak Song-Chol,0
+2009,wc,44,Driss El Himer,0
+2009,wc,45,Lee Myong-Seung,0
+2009,wc,46,Mark Tucker,0
+2009,wc,47,José Amado García,0
+2009,wc,48,Carlos Cordero,0
+2009,wc,49,Falk Cierpinski,0
+2009,wc,50,Hyon U Ri,0
+2009,wc,51,Costantino León,0
+2009,wc,52,Andrew Smith,0
+2009,wc,53,Samir Baala,0
+2009,wc,54,Juan Gualberto Vargas,0
+2009,wc,55,Giitah Macharia,0
+2009,wc,56,Getuli Bayo,0
+2009,wc,57,Scott Westcott,0
+2009,wc,58,Nelson Cruz,0
+2009,wc,59,Andrea Silvini,0
+2009,wc,60,Arata Fujiwara,0
+2009,wc,61,Valery Pisarev,0
+2009,wc,62,Nate Jenkins,0
+2009,wc,63,Wodage Zvadya,1
+2009,wc,64,Lee Myong-Ki,0
+2009,wc,65,Tobias Sauter,0
+2009,wc,66,Pedro Nimo,0
+2009,wc,67,Tesfayohannes Mesfin,0
+2009,wc,68,Yook Geuntae,0
+2009,wc,69,Sangay Wangchuk,0
+2011,wc,1,Abel Kirui,0
+2011,wc,2,Vincent Kipruto,0
+2011,wc,3,Feyisa Lilesa,0
+2011,wc,4,Abderrahime Bouramdane,0
+2011,wc,5,David Barmasai Tumo,0
+2011,wc,6,Eliud Kiptanui,0
+2011,wc,7,Hiroyuki Horibata,0
+2011,wc,8,Ruggero Pertile,0
+2011,wc,9,Stephen Kiprotich,0
+2011,wc,10,Kentaro Nakamoto,0
+2011,wc,11,Rachid Kisri,0
+2011,wc,12,Eshetu Wendimu,0
+2011,wc,13,Marius Ionescu,0
+2011,wc,14,Dong Guojian,0
+2011,wc,15,David Webb,0
+2011,wc,16,Cuthbert Nyasango,0
+2011,wc,17,Beraki Beyene,0
+2011,wc,18,Yuki Kawauchi,0
+2011,wc,19,Aleksey Sokolov,0
+2011,wc,20,Ser-Od Bat-Ochir,0
+2011,wc,21,Aleksey Sokolov,0
+2011,wc,22,Lee Merrien,0
+2011,wc,23,Jeong Jin-hyeok,0
+2011,wc,24,Li Zicheng,0
+2011,wc,25,José Manuel Martínez,0
+2011,wc,26,Rafael Iglesias,0
+2011,wc,27,Ahmed Baday,0
+2011,wc,28,Lee Myong-seung,0
+2011,wc,29,Yoshinori Oda,0
+2011,wc,30,Pablo Villalobos,0
+2011,wc,31,Mike Morgan,0
+2011,wc,32,Urige Buta,0
+2011,wc,33,Wu Shiwei,0
+2011,wc,34,Jesper Faurschou,0
+2011,wc,35,Hwang Jun-Hyeon,0
+2011,wc,36,Mike Tebulo,0
+2011,wc,37,Mike Sayenko,0
+2011,wc,38,Yukihiro Kitaoka,0
+2011,wc,39,Jeff Eggleston,0
+2011,wc,40,Hwang Jun-Suk,0
+2011,wc,41,Nicholas Arciniaga,0
+2011,wc,42,Anton Kosmac,0
+2011,wc,43,Samuel Goitom,0
+2011,wc,44,Kim Min,0
+2011,wc,45,Sergio Reyes,0
+2011,wc,46,Coolboy Ngamole,0
+2011,wc,47,Bekir Karayel,0
+2011,wc,48,Ruben Sança,0
+2011,wc,49,Jhon Lennon Casallo,0
+2011,wc,50,Modike Lucky Mohale,0
+2011,wc,51,Sangay Wangchuk,0
+2013,wc,1,Stephen Kiprotich,0
+2013,wc,2,Lelisa Desisa,0
+2013,wc,3,Tadese Tola,0
+2013,wc,4,Tsegaye Kebede,0
+2013,wc,5,Kentaro Nakamoto,0
+2013,wc,6,Solonei da Silva,0
+2013,wc,7,Paulo Roberto Paula,0
+2013,wc,8,Yemane Tsegay,0
+2013,wc,9,Peter Kimeli Some,0
+2013,wc,10,Jackson Kiprop,0
+2013,wc,11,Beraki Beyene,0
+2013,wc,12,Bernard Kipyego,0
+2013,wc,13,Jeff Eggleston,0
+2013,wc,14,Masakazu Fujiwara,0
+2013,wc,15,Javier Guerra,0
+2013,wc,16,Samuel Tsegay,0
+2013,wc,17,Kazuhiro Maeda,0
+2013,wc,18,Yuki Kawauchi,0
+2013,wc,19,Abraham Kiplimo,0
+2013,wc,20,Rob Watson,0
+2013,wc,21,Paul Pollock,0
+2013,wc,22,Mustafa Mohamed,0
+2013,wc,23,Martin Dent,0
+2013,wc,24,Aleksey A. Sokolov,0
+2013,wc,25,Michael Kipyego,0
+2013,wc,26,Marius Ionescu,0
+2013,wc,27,Daniel Tapia,0
+2013,wc,28,Benjamin Malaty,0
+2013,wc,29,Jordan Chipangama,0
+2013,wc,30,Miguel Ángel Almachi,0
+2013,wc,31,Kiflom Sium,0
+2013,wc,32,Chang Chia-che,0
+2013,wc,33,Faustine Mussa,0
+2013,wc,34,Christian Kreienbühl,0
+2013,wc,35,Bat-Ochiryn Ser-Od,0
+2013,wc,36,Carlos Trujillo,0
+2013,wc,37,Tilahun Aliyev,0
+2013,wc,38,Mohamed Ikoki Msandeki,0
+2013,wc,39,Zohar Zemiro,1
+2013,wc,40,Michael Ott,0
+2013,wc,41,Vasyl Matviychuk,0
+2013,wc,42,Sibusiso Nzima,0
+2013,wc,43,Sung Ji-Hun,0
+2013,wc,44,Yin Shujin,0
+2013,wc,45,Roman Prodius,0
+2013,wc,46,Hendrick Ramaala,0
+2013,wc,47,Sergiu Ciobanu,0
+2013,wc,48,Kim Young-Jin,0
+2013,wc,49,Shawn Forrest,0
+2013,wc,50,Mihail Krassilov,0
+2015,wc,1,Ghirmay Ghebreslassie,0
+2015,wc,2,Yemane Tsegay,0
+2015,wc,3,Solomon Mutai,0
+2015,wc,4,Ruggero Pertile,0
+2015,wc,5,Shumi Dechasa,0
+2015,wc,6,Stephen Kiprotich,0
+2015,wc,7,Lelisa Desisa,0
+2015,wc,8,Daniele Meucci,0
+2015,wc,9,Amanuel Mesel,0
+2015,wc,10,Jackson Kiprop,0
+2015,wc,11,Pak Chol,0
+2015,wc,12,Alphonce Felix Simbu,0
+2015,wc,13,Javier Guerra,0
+2015,wc,14,Tsepo Mathibelle,0
+2015,wc,15,Berhanu Lemi,0
+2015,wc,16,Abdelhadi El Hachimi,0
+2015,wc,17,Aleksey Reunkov,0
+2015,wc,18,Solonei da Silva,0
+2015,wc,19,Tadesse Abraham,0
+2015,wc,20,Roman Fosti,0
+2015,wc,21,Masakazu Fujiwara,0
+2015,wc,22,Mark Korir,0
+2015,wc,23,Cuthbert Nyasango,0
+2015,wc,24,Xu Wang,0
+2015,wc,25,Ian Burrell,0
+2015,wc,26,Pierre-Célestin Nihorimbere,0
+2015,wc,27,Ezekiel Jafary,0
+2015,wc,28,Scott Smith,0
+2015,wc,29,Anuradha Cooray,0
+2015,wc,30,Cephas Pasipamiri,0
+2015,wc,31,Roman Prodius,0
+2015,wc,32,Edwin Kipchirchir Kemboi,0
+2015,wc,33,Ho Chin-ping,0
+2015,wc,34,Guan Siyang,0
+2015,wc,35,Henri Manninen,0
+2015,wc,36,David Nilsson,0
+2015,wc,37,Gilbert Mutandiro,0
+2015,wc,38,Bat-Ochiryn Ser-Od,0
+2015,wc,39,Noh Si-hwan,0
+2015,wc,40,Kazuhiro Maeda,0
+2015,wc,41,Desmond Mokgobu,0
+2015,wc,42,Fabiano Joseph Naasi,0
+2017,wc,1,Geoffrey Kirui,0
+2017,wc,2,Tamirat Tola,0
+2017,wc,3,Alphonce Simbu,0
+2017,wc,4,Callum Hawkins,0
+2017,wc,5,Daniele Meucci,0
+2017,wc,6,Gideon Kipketer,0
+2017,wc,7,Yohanes Ghebregergis,0
+2017,wc,8,Daniel Wanjiru,0
+2017,wc,9,Yuki Kawauchi,0
+2017,wc,10,Kentaro Nakamoto,0
+2017,wc,11,Solomon Mutai,0
+2017,wc,12,Ezekiel Jafary,0
+2017,wc,13,Abdi Hakin Ulad,0
+2017,wc,14,Kaan Kigen Özbilen,0
+2017,wc,15,Shumi Dechasa,0
+2017,wc,16,Elkanah Kibet,0
+2017,wc,17,Javier Guerra,0
+2017,wc,18,Ihor Olefirenko,0
+2017,wc,19,Tsegaye Mekonnen,0
+2017,wc,20,Andrés Zamora,0
+2017,wc,21,Desmond Mokgobu,0
+2017,wc,22,Mick Clohisey,0
+2017,wc,23,Valentin Pfeil,0
+2017,wc,24,Remigijus Kančys,0
+2017,wc,25,Derlys Ayala,0
+2017,wc,26,Hiroto Inoue,0
+2017,wc,27,Ihor Russ,0
+2017,wc,28,Thonakal Gopi,0
+2017,wc,29,Mert Girmalegesse,0
+2017,wc,30,Mohamed Reda El Aaraby,0
+2017,wc,31,Andrew Davies,0
+2017,wc,32,Mikael Ekvall,0
+2017,wc,33,Pardon Ndhlovu,0
+2017,wc,34,Munkhbayar Narandulam,0
+2017,wc,35,Namupala Reonard,0
+2017,wc,36,Yuriy Rusyuk,0
+2017,wc,37,Paulus Iiyambo,0
+2017,wc,38,Stephno Gwandu Huche,0
+2017,wc,39,Josh Griffiths,0
+2017,wc,40,Tiidrek Nurme,0
+2017,wc,41,Ghebrezgiabhier Kibrom,0
+2017,wc,42,Bobby Curtis,0
+2017,wc,43,Robert Chemonges,0
+2017,wc,44,Happy Ndacha Mchelenje,0
+2017,wc,45,Jack Colreavy,0
+2017,wc,46,Tseveenravdan Byambajav,0
+2017,wc,47,Millen Matende,0
+2017,wc,48,Bat-Ochiryn Ser-Od,0
+2017,wc,49,Leslie Encina,0
+2017,wc,50,Hassan Chani,0
+2017,wc,51,Ignas Brasevičius,0
+2017,wc,52,David Nilsson,0
+2017,wc,53,Roman Fosti,0
+2017,wc,54,Thomas Toth,0
+2017,wc,55,Manuel Cabrera,0
+2017,wc,56,Daviti Kharazishvili,0
+2017,wc,57,Segundo Jami,0
+2017,wc,58,José Amado García,0
+2017,wc,59,Kim Hyo-su,0
+2017,wc,60,Brad Milosevic,0
+2017,wc,61,David Carver,0
+2017,wc,62,Girmaw Amare,1
+2017,wc,63,Sean Hehir,0
+2017,wc,64,Yu Seung-yeop,0
+2017,wc,65,Shin Kwang-sik,0
+2017,wc,66,Rok Puhar,0
+2017,wc,67,Juan Carlos Trujillo,0
+2017,wc,68,Luis Orta,0
+2017,wc,69,Luis Carlos Rivero,0
+2017,wc,70,Ricardo Ramos,0
+2017,wc,71,Abraham Niyonkuru,0
+2019,wc,1,Lelisa Desisa,0
+2019,wc,2,Mosinet Geremew,0
+2019,wc,3,Amos Kipruto,0
+2019,wc,4,Callum Hawkins,0
+2019,wc,5,Stephen Mokoka,0
+2019,wc,6,Zersenay Tadese,0
+2019,wc,7,El-Hassan El-Abbassi,0
+2019,wc,8,Hamza Sahli,0
+2019,wc,9,Tadesse Abraham,0
+2019,wc,10,Daniel Mateo,0
+2019,wc,11,Laban Korir,0
+2019,wc,12,Yassine Rachik,0
+2019,wc,13,Fred Musobo,0
+2019,wc,14,Geoffrey Kirui,0
+2019,wc,15,Eyob Faniel,0
+2019,wc,16,Alphonce Simbu,0
+2019,wc,17,Tomas Hilifa Rainhold,0
+2019,wc,18,Stephen Kiprotich,0
+2019,wc,19,Paulo Roberto Paula,0
+2019,wc,20,Yang Shaohui,0
+2019,wc,21,Thonakal Gopi,0
+2019,wc,22,Félicien Muhitira,0
+2019,wc,23,Ahmed Osman,0
+2019,wc,24,Weldu Negash Gebretsadik,0
+2019,wc,25,Hiroki Yamagishi,0
+2019,wc,26,Tiidrek Nurme,0
+2019,wc,27,Malcolm Hicks,0
+2019,wc,28,Adhanom Abraha,0
+2019,wc,29,Yuki Kawauchi,0
+2019,wc,30,Caden Shields,0
+2019,wc,31,Thijs Nijhuis,0
+2019,wc,32,Desmond Mokgobu,0
+2019,wc,33,Roman Fosti,0
+2019,wc,34,Ngonidzashe Ncube,0
+2019,wc,35,Fyodor Shutov,0
+2019,wc,36,John Mason,0
+2019,wc,37,Kohei Futaoka,0
+2019,wc,38,Elkanah Kibet,0
+2019,wc,39,Julian Spence,0
+2019,wc,40,Tseveenravdangiin Byambajav,0
+2019,wc,41,Lemawork Ketema,0
+2019,wc,42,Thomas De Bock,0
+2019,wc,43,Stephen Scullion,0
+2019,wc,44,Wellington Bezerra da Silva,0
+2019,wc,45,Berhanu Girma,0
+2019,wc,46,Andrew Epperson,0
+2019,wc,47,Munyaradzi Jari,0
+2019,wc,48,Dmitrijs Serjogins,0
+2019,wc,49,Andrey Petrov,0
+2019,wc,50,Ihor Porozov,0
+2019,wc,51,Vagner da Silva Noronha,0
+2019,wc,52,Isaac Mpofu,0
+2019,wc,53,Uladzislau Pramau,0
+2019,wc,54,Bat-Ochiryn Ser-Od,0
+2019,wc,55,Nicolás Cuestas,0
+2022,wc,1,Tamirat Tola,0
+2022,wc,2,Mosinet Geremew,0
+2022,wc,3,Bashir Abdi,0
+2022,wc,4,Cameron Levins,0
+2022,wc,5,Geoffrey Kamworor,0
+2022,wc,6,Seifu Tura,0
+2022,wc,7,Gabriel Geay,0
+2022,wc,8,Daniel Ferreira do Nascimento,0
+2022,wc,9,Shumi Dechasa,0
+2022,wc,10,Isaac Mpofu,0
+2022,wc,11,Maru Teferi,1
+2022,wc,12,Othmane El Goumri,0
+2022,wc,13,Yusuke Nishiyama,0
+2022,wc,14,Hamza Sahli,0
+2022,wc,15,Barnabas Kiptum,0
+2022,wc,16,Oqbe Kibrom Ruesom,0
+2022,wc,17,Hassan Chahdi,0
+2022,wc,18,Melikhaya Frans,0
+2022,wc,19,Galen Rupp,0
+2022,wc,20,Rory Linkletter,0
+2022,wc,21,Mohamed Reda El Aaraby,0
+2022,wc,22,Goitom Kifle,0
+2022,wc,23,Dong Guojian,0
+2022,wc,24,Elkanah Kibet,0
+2022,wc,25,Tesama Moogas,1
+2022,wc,26,Ser-Od Bat-Ochir,0
+2022,wc,27,José Márcio Leão da Silva,0
+2022,wc,28,Ben Preisner,0
+2022,wc,29,Patricio Castillo,0
+2022,wc,30,Thomas De Bock,0
+2022,wc,31,Yang Shaohui,0
+2022,wc,32,Olivier Irabaruta,0
+2022,wc,33,Jackson Kiprop,0
+2022,wc,34,Filex Malewa Chemongesi,0
+2022,wc,35,Tebello Ramakongoana,0
+2022,wc,36,Hector Garibay Flores,0
+2022,wc,37,Paulo Roberto Paula,0
+2022,wc,38,Gaku Hoshi,0
+2022,wc,39,Nicolás Cuestas,0
+2022,wc,40,Fred Musobo,0
+2022,wc,41,Eulalio Muñoz,0
+2022,wc,42,Byambajav Tseveenravdan,0
+2022,wc,43,Tom Gröschel,0
+2022,wc,44,Hiskel Tewelde,0
+2022,wc,45,Peng Jianhua,0
+2022,wc,46,Colin Mickow,0
+2022,wc,47,Thijs Nijhuis,0
+2022,wc,48,Haimro Alame,1
+2022,wc,49,Josh Griffiths,0
+2022,wc,50,Ernesto Andrés Zamora,0
+2022,wc,51,Dario Castro,0
+2022,wc,52,Tumelo Motlagale,0
+2022,wc,53,Eduardo Terrance Garcia,0
+2022,wc,54,Krishna Bahadur Basnet,0
+2023,wc,1,Victor Kiplangat,0
+2023,wc,2,Maru Teferi,1
+2023,wc,3,Leul Gebresilase,0
+2023,wc,4,Tebello Ramakongoana,0
+2023,wc,5,Stephen Kissa,0
+2023,wc,6,Milkesa Mengesha,0
+2023,wc,7,Hassan Chahdi,0
+2023,wc,8,Titus Kipruto,0
+2023,wc,9,Daniele Meucci,0
+2023,wc,10,Yohanes Chiappinelli,0
+2023,wc,11,Ichitaka Yamashita,0
+2023,wc,12,Zach Panning,0
+2023,wc,13,Timothy Kiplagat,0
+2023,wc,14,Haftom Welday,0
+2023,wc,15,Isaac Mpofu,0
+2023,wc,16,Tsegaye Getachew,0
+2023,wc,17,Mehdi Frère,0
+2023,wc,18,Rory Linkletter,0
+2023,wc,19,Haimro Alame,1
+2023,wc,20,Tariku Novales,0
+2023,wc,21,Ayad Lamdassem,0
+2023,wc,22,Sondre Nordstad Moen,0
+2023,wc,23,Ibrahim Chakir,0
+2023,wc,24,Mohamed Reda El Aaraby,0
+2023,wc,25,Johannes Motschmann,0
+2023,wc,26,Mustapha Houdadi,0
+2023,wc,27,Ben Preisner,0
+2023,wc,28,Johnatas de Oliveira,0
+2023,wc,29,Justin Kent,0
+2023,wc,30,Tiidrek Nurme,0
+2023,wc,31,José Luis Santana,0
+2023,wc,32,Berhane Tsegay Tekle,0
+2023,wc,33,Adam Nowicki,0
+2023,wc,34,Kenya Sonota,0
+2023,wc,35,Segundo Jami,0
+2023,wc,36,Ngonidzashe Ncube,0
+2023,wc,37,Yang Shaohui,0
+2023,wc,38,Paulo Roberto Paula,0
+2023,wc,39,Levente Szemerei,0
+2023,wc,40,Omar Hassan,0
+2023,wc,41,Kazuya Nishiyama,0
+2023,wc,42,Onesphore Nzikwinkunda,0
+2023,wc,43,Nicolás Cuestas,0
+2023,wc,44,He Jie,0
+2023,wc,45,Nelson Ito Ccuro,0
+2023,wc,46,Andrés Zamora,0
+2023,wc,47,Goitom Kifle,0
+2023,wc,48,Feng Peiyou,0
+2023,wc,49,Hüseyin Can,0
+2023,wc,50,Tumelo Motlagale,0
+2023,wc,51,Moath Alkhawaldeh,0
+2023,wc,52,Maxim Răileanu,0
+2023,wc,53,Tomas Hilifa Rainhold,0
+2023,wc,54,Nico Montañez,0
+2023,wc,55,Nicolae Soare,0
+2023,wc,56,Luis Ostos,0
+2023,wc,57,Justino Pedro da Silva,0
+2023,wc,58,Tseveenravdangiin Byambajav,0
+2023,wc,59,Simon Sibeko,0
+2025,wc,1,Alphonce Simbu,0
+2025,wc,2,Amanal Petros,0
+2025,wc,3,Iliass Aouani,0
+2025,wc,4,Haimro Alame,1
+2025,wc,5,Abel Chelangat,0
+2025,wc,6,Yohanes Chiappinelli,0
+2025,wc,7,Gashau Ayale,1
+2025,wc,8,Samsom Amare,0
+2025,wc,9,Clayton Young,0
+2025,wc,10,Isaac Mpofu,0
+2025,wc,11,Ryota Kondo,0
+2025,wc,12,Cameron Levins,0
+2025,wc,13,Richard Ringer,0
+2025,wc,14,Suldan Hassan,0
+2025,wc,15,Victor Kiplangat,0
+2025,wc,16,Kennedy Kimutai,0
+2025,wc,17,Koen Naert,0
+2025,wc,18,Abderrazak Charik,0
+2025,wc,19,Kaan Kigen Özbilen,0
+2025,wc,20,Mohamed Reda El Aaraby,0
+2025,wc,21,Yaseen Abdalla,0
+2025,wc,22,Vincent Kipkemoi,0
+2025,wc,23,Naoki Koyama,0
+2025,wc,24,Peter Lynch,0
+2025,wc,25,Ebba Tulu Chala,0
+2025,wc,26,He Jie,0
+2025,wc,27,Oqbe Kibrom Ruesom,0
+2025,wc,28,Reed Fischer,0
+2025,wc,29,Jacob Simonsen,0
+2025,wc,30,Yang Shaohui,0
+2025,wc,31,Wu Xiangdong,0
+2025,wc,32,Cristhian Zamora,0
+2025,wc,33,Elroy Gelant,0
+2025,wc,34,Yuya Yoshida,0
+2025,wc,35,Justin Kent,0
+2025,wc,36,Ben Preisner,0
+2025,wc,37,Shokhrukh Davlatov,0
+2025,wc,38,Johnatas de Oliveira,0
+2025,wc,39,Kiruhura Emmanuel Ntagunga,0
+2025,wc,40,CJ Albertson,0
+2025,wc,41,Omar Hassan,0
+2025,wc,42,Rui Pinto,0
+2025,wc,43,Tom Hendrikse,0
+2025,wc,44,Tim Vincent,0
+2025,wc,45,Paulo Roberto Paula,0
+2025,wc,46,Ablelom Maryo,0
+2025,wc,47,Mohammed Benyettou,0
+2025,wc,48,Marcelo Laguera,0
+2025,wc,49,Sondre Nordstad Moen,0
+2025,wc,50,Mateusz Kaczor,0
+2025,wc,51,Tiidrek Nurme,0
+2025,wc,52,Aaron Gruen,0
+2025,wc,53,Josephat Joshua Gisemo,0
+2025,wc,54,Hugo Catrileo,0
+2025,wc,55,İlham Tanui Özbilen,0
+2025,wc,56,Ferdinand Cereceda,0
+2025,wc,57,Liam Boudin,0
+2025,wc,58,Dario Ivanovski,0
+2025,wc,59,Samuel Freire,0
+2025,wc,60,Segundo Jami,0
+2025,wc,61,Tendai Zimuto,0
+2025,wc,62,Nicolás Cuestas,0
+2025,wc,63,Ederson Pereira,0
+2025,wc,64,Leonid Latsepov,0
+2025,wc,65,Bat-Ochiryn Ser-Od,0
+2025,wc,66,Maxim Răileanu,0

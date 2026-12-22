@@ -4,7 +4,7 @@
   "ctx": "ג׳ודו · לוס אנג׳לס 2028",
   "other": "English",
   "title_home": "רדאר אולימפי: כמה מדליות ישראל תביא מלוס אנג׳לס?",
-  "desc_home": "תחזית חיה למדליות של ישראל בלוס אנג׳לס 2028 בחמישה ענפים: ג׳ודו, התעמלות קרקע, התעמלות אמנותית, גלישת רוח ואופני מסלול. מתעדכנת אחרי כל תחרות, עם הסיכוי של כל ספורטאי.",
+  "desc_home": "תחזית חיה למדליות של ישראל בלוס אנג׳לס 2028 בשבעה ענפים, מג׳ודו והתעמלות ועד גלישת רוח ומרתון. מתעדכנת אחרי כל תחרות, עם הסיכוי של כל ספורטאי.",
   "updated": "עודכן אחרי {ev} · {d}",
   "h1": "כמה מדליות ישראל תביא מלוס אנג׳לס?",
   "exp_lab": "מדליות צפויות",
@@ -12,7 +12,7 @@
   "trend_down": "התחזית ירדה מאז פריז",
   "trend_up": "התחזית עלתה מאז פריז",
   "trend_flat": "התחזית כמעט לא זזה מאז פריז",
-  "trend_sub": "מדליות צפויות לישראל בלוס אנג׳לס, כל חמשת הענפים יחד, אחרי כל תחרות. באופני מסלול יש מספיק תוצאות רק מאוקטובר 2025, ולפני כן הענף נספר לפי הערך הראשון שלו.",
+  "trend_sub": "מדליות צפויות לישראל בלוס אנג׳לס, כל שבעת הענפים יחד, אחרי כל תחרות. באופני מסלול יש מספיק תוצאות רק מאוקטובר 2025, ולפני כן הענף נספר לפי הערך הראשון שלו.",
   "trend_label": "מדליות צפויות לישראל מאז אולימפיאדת פריז",
   "after_paris": "אחרי פריז",
   "now": "היום",
@@ -30,7 +30,7 @@
   "share": "שתפו בוואטסאפ",
   "share_q": "אהבתם את התחזית?",
   "share_s": "שלחו אותה למי שעוקב אחרי הג׳ודו",
-  "share_home": "רדאר אולימפי: ישראל בדרך ל-{v} מדליות בלוס אנג׳לס 2028, בחמישה ענפים. סיכוי של {p} למדליה אחת לפחות.",
+  "share_home": "רדאר אולימפי: ישראל בדרך ל-{v} מדליות בלוס אנג׳לס 2028, בשבעה ענפים. סיכוי של {p} למדליה אחת לפחות.",
   "share_j": "{name}: {p} סיכוי למדליה בלוס אנג׳לס 2028. התחזית החיה ברדאר אולימפי.",
   "share_jq": "עוקבים אחרי {name}?",
   "events_h": "התחרויות האחרונות",
@@ -46,7 +46,7 @@
   "lead": "בראש",
   "how_h": "איך זה עובד",
   "how_more": "להסבר המלא ולבדיקה מול טוקיו ופריז",
-  "footer": "רדאר אולימפי הוא פרויקט עצמאי מבית <a href=\"https://yonatanback.com/he/?utm_source=radar&utm_medium=footer\">Data Stories</a>. אין לו קשר לוועד האולימפי, לאיגודי הענפים או להתאחדויות העולמיות. תוצאות הג׳ודו מאתר ה-IJF, תוצאות ההתעמלות מאתר ה-FIG ותוצאות האופניים מאתר <a href=\"https://globalkeirin.com\">Global Keirin</a>. התחזית היא מודל, לא הבטחה.",
+  "footer": "רדאר אולימפי הוא פרויקט עצמאי מבית <a href=\"https://yonatanback.com/he/?utm_source=radar&utm_medium=footer\">Data Stories</a>. אין לו קשר לוועד האולימפי, לאיגודי הענפים או להתאחדויות העולמיות. תוצאות הג׳ודו מאתר ה-IJF, תוצאות ההתעמלות מאתר ה-FIG, תוצאות השחייה מאתר World Aquatics, תוצאות המרתון של World Athletics דרך ויקיפדיה ותוצאות האופניים מאתר <a href=\"https://globalkeirin.com\">Global Keirin</a>. התחזית היא מודל, לא הבטחה.",
   "men": "גברים",
   "women": "נשים",
   "upto": "עד {n} ק״ג",
@@ -86,8 +86,8 @@
   "loss": "הפסד",
   "pts": "נק׳ דירוג",
   "w_title": "{w}: מי בדרך למדליה בלוס אנג׳לס 2028",
-  "w_h1": "{w}: מי בדרך למדליה",
-  "w_sub": "16 הראשונים בדירוג הכושר של המודל, אחד מכל מדינה. ״עולמי״ הוא המקום בדירוג הרשמי של ה-IJF. זו לא הרשימה הרשמית של לוס אנג׳לס. היא תיקבע רק ב-2028.",
+  "w_h1": "מה הסיכוי למדליה ישראלית בשחייה בלוס אנג׳לס?",
+  "w_sub": "{n} תוצאות של ישראלים ב-50 הטובות בעולם",
   "w_isr_none": "אין כרגע ישראלי בין 40 הראשונים בעולם במשקל הזה.",
   "e_title": "{ev}: מה זז לישראלים",
   "e_meter": "התחזית של ישראל",
@@ -319,8 +319,8 @@
   "s_src": "התוצאות נאספו לכתבה <a href=\"https://yonatanback.com/windsurf/?utm_source=radar&utm_medium=sailing\">הנבחרת הכי טובה שהייתה לנו? חצי ממנה.</a> ב-Data Stories.",
   "nav_rg": "אמנותית",
   "nav_keirin": "אופניים",
-  "new_all5": "הרדאר מכסה עכשיו חמישה ענפים",
-  "new_all5_s": "קרקע, אמנותית, גלישת רוח ואופני מסלול הצטרפו לג׳ודו",
+  "new_all5": "הרדאר מכסה עכשיו שבעה ענפים",
+  "new_all5_s": "קרקע, אמנותית, גלישת רוח, אופני מסלול, שחייה ומרתון הצטרפו לג׳ודו",
   "sp_rg": "התעמלות אמנותית",
   "sp_rg_sub": "הנבחרת הקבוצתית {p}",
   "sp_keirin": "אופני מסלול",
@@ -418,14 +418,156 @@
   "st_r2": "סיבוב הזדמנות שנייה",
   "st_r1": "סיבוב ראשון",
   "rg_sub": "{g} לזהב · {f} להגיע לגמר",
-  "k_sub": "{g} לזהב · {f} להגיע לגמר"
+  "k_sub": "{g} לזהב · {f} להגיע לגמר",
+  "nav_swim": "שחייה",
+  "nav_run": "מרתון",
+  "sp_swim": "שחייה",
+  "sp_run": "מרתון",
+  "sp_run_sub": "{n} רצים",
+  "sp_swim_sub": "{name} {p}",
+  "m_how_swim": "איך זה עובד בשחייה",
+  "m_how_run": "איך זה עובד במרתון",
+  "sub_team": "נבחרות",
+  "t_h1": "מה הסיכוי של נבחרת הג׳ודו למדליה קבוצתית?",
+  "t_lab": "סיכוי למדליה בתחרות הקבוצות המעורבות",
+  "t_sub": "מקום {n} מכל המדינות במודל",
+  "t_lede": "שלוש נשים, שלושה גברים, הקבוצה הראשונה שמגיעה לארבעה ניצחונות. ישראל הפתיעה עם ארד בטוקיו, וזכתה בעוד ארד באליפות העולם 2022. היום המודל כמעט לא נותן לה סיכוי: הנשים יכולות להתחרות, אבל חסרים גברים מעל 73 ק״ג.",
+  "t_six_h": "מי היו נלחמים היום",
+  "t_six_sub": "הישראלי עם הכושר הגבוה ביותר לכל אחד משישה המקומות. מותר להתחרות גם במשקל שמעל.",
+  "t_place": "משקל",
+  "t_w57": "נשים, עד 57 ק״ג",
+  "t_w70": "נשים, עד 70 ק״ג",
+  "t_w70p": "נשים, מעל 70 ק״ג",
+  "t_m73": "גברים, עד 73 ק״ג",
+  "t_m90": "גברים, עד 90 ק״ג",
+  "t_m90p": "גברים, מעל 90 ק״ג",
+  "t_board_h": "מי מתחרה על הפודיום",
+  "t_board_sub": "הנבחרות החזקות היום, וישראל",
+  "t_team": "נבחרת",
+  "t_steps": [
+   [
+    "שישה דירוגים לכל מדינה",
+    "אותם דירוגים כמו בתחזית האישית. המודל בוחר לכל מדינה את הג׳ודוקא הטוב ביותר לכל אחד משישה המקומות."
+   ],
+   [
+    "מפגש הוא שישה קרבות",
+    "לכל קרב יש סיכוי לפי הפער בין השניים. ב-3:3 מגרילים אחד מהשישה ונלחמים שוב."
+   ],
+   [
+    "משחקים את לוס אנג׳לס 40 אלף פעם",
+    "16 נבחרות, טבלת ה-IJF, בית ניחומים ושתי מדליות ארד."
+   ],
+   [
+    "נבדק על העבר",
+    "על כל 11 תחרויות הקבוצות באליפויות העולם ובאולימפיאדות מאז 2017. 19 חודשים מראש, {n} נבחרות קיבלו סיכוי של 50% ומעלה, ו-{k} מהן זכו במדליה. הארד של ישראל בטוקיו היה הפתעה אמיתית: המודל נתן לה 5%."
+   ]
+  ],
+  "t_limits": [
+   "מדינות לא תמיד שולחות את השישה הטובים ביותר.",
+   "המודל מניח שלישראל תהיה נבחרת באולימפיאדה. בשביל זה צריך ג׳ודוקא שהעפיל לכל מקום."
+  ],
+  "t_src": "הדירוגים מתוצאות ה-IJF. תוצאות העבר של הקבוצות מוויקיפדיה.",
+  "t_share": "רדאר אולימפי: לנבחרת הג׳ודו של ישראל יש {p} סיכוי למדליה קבוצתית בלוס אנג׳לס 2028.",
+  "r_h1": "מה הסיכוי למדליה ישראלית במרתון של לוס אנג׳לס?",
+  "r_lab": "סיכוי למדליה אחת לפחות במרתון",
+  "r_sub": "שלושה רצים לכל מדינה",
+  "r_lede": "לישראל יש אחת מנבחרות המרתון לגברים הטובות באירופה: כסף באליפות העולם 2023, ומקומות 4 ו-7 ב-2025. המודל לוקח את המקומות של הרצים בכל אליפות עולם ואולימפיאדה, ובודק מה קרה לרצים עם כושר דומה באולימפיאדות הקודמות.",
+  "r_who_h": "מי יכול לעשות את זה",
+  "r_who_sub": "הסיכוי של כל אחד למדליה, אם ירוץ בלוס אנג׳לס",
+  "r_hist_h": "מה קרה לרצים עם כושר דומה",
+  "r_hist_sub": "כל מי שסיים מרתון אולימפי ב-2012 עד 2024, לפי המקום הממוצע שלו במרוצים הגדולים שלוש שנים קודם",
+  "r_none": "בלי אליפות עולם או אולימפיאדה בשנים שלפני",
+  "r_c_n": "רצים",
+  "r_c_s": "רץ",
+  "r_res_h": "התוצאות מאז טוקיו",
+  "r_res_sub": "המקום בכל מרוץ גדול. תא ריק: לא רץ, או לא סיים.",
+  "r_cols": [
+   "אולימפיאדה",
+   "עולם",
+   "עולם",
+   "אולימפיאדה",
+   "עולם"
+  ],
+  "r_steps": [
+   [
+    "כושר לכל רץ",
+    "ממוצע של המקומות באליפויות העולם ובאולימפיאדות בארבע השנים האחרונות. תוצאה חדשה שווה יותר מתוצאה ישנה."
+   ],
+   [
+    "השוואה לעבר",
+    "לכל מי שסיים מרתון בארבע האולימפיאדות האחרונות חושב הכושר שהיה לו באותו מרחק מהמשחקים. מזה יוצא הסיכוי למדליה."
+   ],
+   [
+    "מבחן",
+    "המודל נבדק על לונדון, ריו, טוקיו ופריז, כל פעם בלי לראות את אותה אולימפיאדה. הוא היה קצת יותר טוב מסיכוי שווה לכולם, לא יותר מזה. מרתון קשה לחזות."
+   ]
+  ],
+  "r_limits": [
+   "זו התחזית הכי פחות בטוחה ברדאר. קחו אותה כסדר גודל.",
+   "הרבה מהרצים הטובים של קניה ואתיופיה מדלגים על אליפויות העולם, ולכן המודל יודע עליהם מעט.",
+   "אליפויות אירופה ומרתוני ערים לא נספרים. ב-2026 ישראל זכתה בזהב הקבוצתי בבירמינגהם.",
+   "המודל לא מכיר גילים, ולא יודע מי עוד ירוץ ב-2028.",
+   "העמוד מתעדכן ביד אחרי כל אליפות עולם. הבאה היא בבייג׳ינג ב-2027.",
+   "כרגע נספר רק מרוץ הגברים."
+  ],
+  "r_src": "התוצאות מוויקיפדיה, לפי World Athletics.",
+  "r_share": "רדאר אולימפי: לישראל יש {p} סיכוי למדליה במרתון בלוס אנג׳לס 2028.",
+  "r_share_q": "עוקבים אחרי המרתון?",
+  "r_share_s": "שלחו את זה למי שרץ",
+  "t_share_q": "עוקבים אחרי נבחרת הג׳ודו?",
+  "w_lab": "סיכוי למדליה אחת לפחות",
+  "w_lede": "ישראל מעולם לא זכתה במדליה אולימפית בבריכה. המודל לוקח את הדירוג העולמי שנתיים לפני האולימפיאדה, ובודק כמה פעמים שחיינים מכל מקום זכו אחר כך במדליה. הסיכוי הטוב ביותר היום הוא של תומר שוסטר ב-50 מטר גב, תחרות חדשה באולימפיאדה ב-2028. באוגוסט הוא שבר את השיא הישראלי וסיים חמישי באליפות אירופה.",
+  "w_who_h": "מי יכול לעשות את זה",
+  "w_who_sub": "התחרות הטובה ביותר של כל אחד, והסיכוי למדליה בה",
+  "w_rank": "מקום {n} בעולם ב-2026",
+  "w_rank_y": "מקום {n} בעולם ב-{y}",
+  "w_hist_h": "אפשר לזכות משם?",
+  "w_hist_sub": "שחיינים לפי המקום שלהם בעולם שנתיים לפני לונדון, ריו, טוקיו ופריז",
+  "w_c_form": "מקום בעולם",
+  "w_c_n": "שחיינים",
+  "w_res_h": "הישראלים ב-50 הטובים בעולם",
+  "w_res_sub": "כל מי שנמצא שם השנה. המקום בכל שנה לפי התוצאה הטובה ביותר בבריכה של 50 מטר, עד שני שחיינים מכל מדינה. תא ריק: מחוץ ל-50 הראשונים.",
+  "w_c_s": "שחיין",
+  "w_steps": [
+   [
+    "איפה הם עומדים בעולם",
+    "התוצאה הטובה ביותר של כל שחיין בעונה, עד שניים מכל מדינה, כמו באולימפיאדה."
+   ],
+   [
+    "השוואה לעבר",
+    "כל מי שהיה ב-50 הראשונים בעולם שנתיים לפני ארבע האולימפיאדות האחרונות. כמה מהם זכו במדליה, לפי המקום?"
+   ],
+   [
+    "מבחן",
+    "המודל נבדק על כל אחת מארבע האולימפיאדות בלי לראות אותה. הוא היה טוב בהרבה מסיכוי שווה לכולם."
+   ]
+  ],
+  "w_limits": [
+   "נספרת רק התוצאה הטובה ביותר בעונה, לא ניצחונות או גמרים.",
+   "שליחים לא נספרים.",
+   "שחיינים מגיעים לשיא בגיל צעיר. המודל לא מכיר גילים, ולכן נער בעלייה יכול להיות טוב יותר ממה שכתוב כאן.",
+   "50 מטר גב, חזה ופרפר הם תחרויות חדשות באולימפיאדה ב-2028. הסיכוי בהן מחושב כמו בשאר התחרויות."
+  ],
+  "w_src": "התוצאות מאתר World Aquatics.",
+  "w_share": "רדאר אולימפי: לישראל יש {p} סיכוי למדליה בשחייה בלוס אנג׳לס 2028.",
+  "w_share_q": "עוקבים אחרי השחייה?",
+  "w_share_s": "שלחו את זה למי שאוהב בריכה",
+  "updated_y": "מעודכן ל-{d}",
+  "w_ev": "{d} מטר {s}",
+  "w_st": {
+   "FREESTYLE": "חופשי",
+   "BACKSTROKE": "גב",
+   "BREASTSTROKE": "חזה",
+   "BUTTERFLY": "פרפר",
+   "MEDLEY": "מעורב"
+  }
  },
  "en": {
   "brand": "Olympic Radar",
   "ctx": "Judo · Los Angeles 2028",
   "other": "עברית",
   "title_home": "Olympic Radar: how many medals will Israel win in Los Angeles?",
-  "desc_home": "A live forecast of Israel's medals at Los Angeles 2028 in five sports: judo, gymnastics, windsurfing and track cycling. It updates after every competition, with odds for every athlete.",
+  "desc_home": "A live forecast of Israel's medals at Los Angeles 2028 in seven sports, from judo and gymnastics to windsurfing and the marathon. It updates after every competition, with odds for every athlete.",
   "updated": "Updated after {ev} · {d}",
   "h1": "How many medals will Israel bring home from Los Angeles?",
   "exp_lab": "expected medals",
@@ -433,7 +575,7 @@
   "trend_down": "The forecast has dropped since Paris",
   "trend_up": "The forecast has risen since Paris",
   "trend_flat": "The forecast has barely moved since Paris",
-  "trend_sub": "Israel's expected medals in Los Angeles, all five sports together, after every competition. Track cycling results only allow odds from October 2025, so before that it counts at its first value.",
+  "trend_sub": "Israel's expected medals in Los Angeles, all seven sports together, after every competition. Track cycling results only allow odds from October 2025, so before that it counts at its first value.",
   "trend_label": "Israel's expected medals since the Paris Olympics",
   "after_paris": "After Paris",
   "now": "Today",
@@ -451,7 +593,7 @@
   "share": "Share on WhatsApp",
   "share_q": "Liked the forecast?",
   "share_s": "Send it to someone who follows judo",
-  "share_home": "Olympic Radar: Israel is on course for {v} medals at Los Angeles 2028, in five sports. {p} chance of at least one.",
+  "share_home": "Olympic Radar: Israel is on course for {v} medals at Los Angeles 2028, in seven sports. {p} chance of at least one.",
   "share_j": "{name}: {p} chance of a medal at Los Angeles 2028. The live forecast is on Olympic Radar.",
   "share_jq": "Following {name}?",
   "events_h": "Latest competitions",
@@ -467,7 +609,7 @@
   "lead": "Leader",
   "how_h": "How it works",
   "how_more": "The full method, and the test against Tokyo and Paris",
-  "footer": "Olympic Radar is an independent project from <a href=\"https://yonatanback.com/?utm_source=radar&utm_medium=footer\">Data Stories</a>. It is not affiliated with the Olympic Committee, the sports associations or the international federations. Judo results from the IJF, gymnastics results from the FIG, track cycling results from <a href=\"https://globalkeirin.com\">Global Keirin</a>. The forecast is a model, not a promise.",
+  "footer": "Olympic Radar is an independent project from <a href=\"https://yonatanback.com/?utm_source=radar&utm_medium=footer\">Data Stories</a>. It is not affiliated with the Olympic Committee, the sports associations or the international federations. Judo results from the IJF, gymnastics results from the FIG, swimming times from World Aquatics, marathon results from World Athletics through Wikipedia, track cycling results from <a href=\"https://globalkeirin.com\">Global Keirin</a>. The forecast is a model, not a promise.",
   "men": "Men",
   "women": "Women",
   "upto": "-{n} kg",
@@ -507,8 +649,8 @@
   "loss": "Loss",
   "pts": "rating pts",
   "w_title": "{w}: who is on course for a medal at Los Angeles 2028",
-  "w_h1": "{w}: who is on course for a medal",
-  "w_sub": "The top 16 on the model's form rating, one per country. World is the place on the official IJF ranking. This is not the official Los Angeles entry list. That is set only in 2028.",
+  "w_h1": "What are the chances of an Israeli swimming medal in Los Angeles?",
+  "w_sub": "{n} Israeli swims in the world top 50",
   "w_isr_none": "No Israeli is in the world top 40 of this weight right now.",
   "e_title": "{ev}: what moved for Israel",
   "e_meter": "Israel's forecast",
@@ -740,8 +882,8 @@
   "s_src": "Results were collected for the story <a href=\"https://yonatanback.com/windsurf/en/?utm_source=radar&utm_medium=sailing\">The Best Team Ever? Half of It.</a> on Data Stories.",
   "nav_rg": "Rhythmic",
   "nav_keirin": "Cycling",
-  "new_all5": "The radar now covers five sports",
-  "new_all5_s": "Floor, rhythmic, windsurfing and track cycling joined judo",
+  "new_all5": "The radar now covers seven sports",
+  "new_all5_s": "Floor, rhythmic, windsurfing, track cycling, swimming and marathon joined judo",
   "sp_rg": "Rhythmic gymnastics",
   "sp_rg_sub": "Israel's group {p}",
   "sp_keirin": "Track cycling",
@@ -839,6 +981,148 @@
   "st_r2": "Second chance round",
   "st_r1": "First round",
   "rg_sub": "{g} for gold · {f} to make the final",
-  "k_sub": "{g} for gold · {f} to make the final"
+  "k_sub": "{g} for gold · {f} to make the final",
+  "nav_swim": "Swimming",
+  "nav_run": "Marathon",
+  "sp_swim": "Swimming",
+  "sp_run": "Marathon",
+  "sp_run_sub": "{n} runners",
+  "sp_swim_sub": "{name} {p}",
+  "m_how_swim": "How it works in swimming",
+  "m_how_run": "How it works in marathon",
+  "sub_team": "Mixed team",
+  "t_h1": "What are the chances of a medal for Israel's judo team?",
+  "t_lab": "chance of a mixed team medal",
+  "t_sub": "No. {n} among all countries in the model",
+  "t_lede": "Three women, three men, first team to four wins. Israel surprised everyone with a bronze in Tokyo, and won another at the 2022 Worlds. Today the model gives it almost no chance: the women can compete, but it is short of men above 73 kg.",
+  "t_six_h": "Who would fight today",
+  "t_six_sub": "The best rated Israeli for each of the six places. Judoka from lighter weights can move up.",
+  "t_place": "Place",
+  "t_w57": "Women up to 57 kg",
+  "t_w70": "Women up to 70 kg",
+  "t_w70p": "Women over 70 kg",
+  "t_m73": "Men up to 73 kg",
+  "t_m90": "Men up to 90 kg",
+  "t_m90p": "Men over 90 kg",
+  "t_board_h": "Who is in the running",
+  "t_board_sub": "The strongest teams today, and Israel",
+  "t_team": "Team",
+  "t_steps": [
+   [
+    "Six ratings for every country",
+    "The same ratings as in the individual forecast. The model picks each country's best judoka for the six places."
+   ],
+   [
+    "A match is six fights",
+    "Every fight has odds from the gap between the two. At 3-3 one of the six is drawn and fought again."
+   ],
+   [
+    "Play Los Angeles 40,000 times",
+    "Sixteen teams, the IJF bracket, a repechage and two bronzes."
+   ],
+   [
+    "Tested on the past",
+    "On all 11 mixed team events at the Worlds and Olympics since 2017. Nineteen months ahead, {n} teams got a chance of 50% or more, and {k} of them won a medal. Israel's bronze in Tokyo was a real surprise: the model gave it 5%."
+   ]
+  ],
+  "t_limits": [
+   "Countries do not always send their best six.",
+   "The model assumes Israel gets a team to the Games. That needs a qualified judoka for every place."
+  ],
+  "t_src": "Ratings from IJF results. Past team results from Wikipedia.",
+  "t_share": "Olympic Radar: Israel's judo team has a {p} chance of a mixed team medal at Los Angeles 2028.",
+  "r_h1": "What are the chances of an Israeli medal in the Los Angeles marathon?",
+  "r_lab": "chance of at least one marathon medal",
+  "r_sub": "three runners per country",
+  "r_lede": "Israel has one of the best men's marathon teams in Europe: silver at the 2023 Worlds, and fourth and seventh in 2025. The model takes the places of runners at every World Championships and Olympics and checks what happened to runners in similar form at past Games.",
+  "r_who_h": "Who can do it",
+  "r_who_sub": "Each one's chance of a medal, if he runs in Los Angeles",
+  "r_hist_h": "What happened to runners in similar form",
+  "r_hist_sub": "Everyone who finished an Olympic marathon from 2012 to 2024, by their average place at the big races three years before",
+  "r_none": "No Worlds or Olympics in the years before",
+  "r_c_n": "Runners",
+  "r_c_s": "Runner",
+  "r_res_h": "Results since Tokyo",
+  "r_res_sub": "Place at each big race. An empty cell: did not run, or did not finish.",
+  "r_cols": [
+   "Olympics",
+   "Worlds",
+   "Worlds",
+   "Olympics",
+   "Worlds"
+  ],
+  "r_steps": [
+   [
+    "A form number for every runner",
+    "An average of places at the Worlds and the Olympics over the last four years. A new result counts more than an old one."
+   ],
+   [
+    "A look at the past",
+    "Every finisher at the last four Olympics gets the form they had at the same distance from the Games. That gives the chance of a medal."
+   ],
+   [
+    "The test",
+    "The model was tested on London, Rio, Tokyo and Paris, each time without seeing that Games. It did a bit better than giving everyone the same chance, not more. The marathon is hard to predict."
+   ]
+  ],
+  "r_limits": [
+   "This is the shakiest forecast on the radar. Take it as a rough size.",
+   "Many of the best runners from Kenya and Ethiopia skip the Worlds, so the model knows little about them.",
+   "European Championships and city marathons are not counted. Israel won the team gold in Birmingham in 2026.",
+   "The model does not know ages, and who will still be running in 2028.",
+   "This page is updated by hand after every World Championships. The next one is in Beijing in 2027.",
+   "Only the men's race is counted for now."
+  ],
+  "r_src": "Results from Wikipedia, based on World Athletics.",
+  "r_share": "Olympic Radar: Israel has a {p} chance of a marathon medal at Los Angeles 2028.",
+  "r_share_q": "Following the marathon?",
+  "r_share_s": "Send it to someone who runs",
+  "t_share_q": "Following the judo team?",
+  "w_lab": "chance of at least one medal",
+  "w_lede": "Israel has never won an Olympic medal in the pool. The model takes the world ranking two years before the Games, and checks how often swimmers from each place went on to win a medal. The best chance today is Tomer Shuster in the 50 metre backstroke, an event that is new to the Olympics in 2028. In August he broke the Israeli record and came fifth at the European Championships.",
+  "w_who_h": "Who can do it",
+  "w_who_sub": "Each one's best event and the chance of a medal in it",
+  "w_rank": "No. {n} in the world in 2026",
+  "w_rank_y": "No. {n} in the world in {y}",
+  "w_hist_h": "Can you win from there?",
+  "w_hist_sub": "Swimmers by their place in the world two years before London, Rio, Tokyo and Paris",
+  "w_c_form": "Place in the world",
+  "w_c_n": "Swimmers",
+  "w_res_h": "Israelis in the world top 50",
+  "w_res_sub": "Everyone who is there this year. Place by year by best time in a 50 metre pool, two swimmers per country. An empty cell: outside the top 50.",
+  "w_c_s": "Swimmer",
+  "w_steps": [
+   [
+    "Where do they stand in the world",
+    "The best time of every swimmer in the season, up to two per country, like at the Olympics."
+   ],
+   [
+    "A look at the past",
+    "Every swimmer in the world top 50 two years before the last four Games. How many of them won a medal, by place?"
+   ],
+   [
+    "The test",
+    "The model was tested on each of the four Games without seeing it. It was clearly better than giving everyone the same chance."
+   ]
+  ],
+  "w_limits": [
+   "Only the season's best time counts, not wins or finals.",
+   "Relays are not counted.",
+   "Swimmers peak young. The model does not know ages, so a teenager on the way up may be better than it says.",
+   "The 50 metres in backstroke, breaststroke and butterfly are new to the Olympics in 2028. They use the odds of the other events."
+  ],
+  "w_src": "Times from World Aquatics.",
+  "w_share": "Olympic Radar: Israel has a {p} chance of a swimming medal at Los Angeles 2028.",
+  "w_share_q": "Following swimming?",
+  "w_share_s": "Send it to someone who loves the pool",
+  "updated_y": "Updated to {d}",
+  "w_ev": "{d} m {s}",
+  "w_st": {
+   "FREESTYLE": "freestyle",
+   "BACKSTROKE": "backstroke",
+   "BREASTSTROKE": "breaststroke",
+   "BUTTERFLY": "butterfly",
+   "MEDLEY": "medley"
+  }
  }
 }

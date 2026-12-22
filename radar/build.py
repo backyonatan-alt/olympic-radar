@@ -75,10 +75,6 @@ esc = html.escape
 def icon(k): return open(os.path.join(HERE, 'art', f'i-{k}.svg')).read().strip()
 
 
-# things that changed on the site itself, shown in "What's new" for 30 days: day, sport, strings key, page
-SITE_NEWS = [('2026-12-22', 'main', 'new_all5', None)]
-
-
 def pct(x): return f'{int(x * 100 + 0.5)}%'
 def n1(x): return f'{x:.1f}'
 def nx(x): return n1(x) if x >= 0.095 else n2(x)      # a sport's medals: 0.9, but 0.05 and not 0.0
@@ -297,17 +293,20 @@ def banner(P, big, lab, sub, h1, kick, *arts):
             f'<div class="bigsub"><b>{lab}</b><span>{sub}</span></div></div>{P.art(*arts)}</div></div>')
 
 
-def trend_title(T, d): return T['trend_down'] if d < -0.1 else T['trend_up'] if d > 0.1 else T['trend_flat']
+def trend_title(T, tr):
+    """From 4.2 medals to 3.0: the first value and today's. One number when they read the same."""
+    a, b = n1(tr[0][1]), n1(tr[-1][1])
+    return T['trend_h'].format(a=a, b=b) if a != b else T['trend_flat'].format(b=b)
 
 
 def trend_chart(P, tr, label):
     top = max(t[1] for t in tr)
-    return P.chart(dict(label=label, x1=max(D['as_of'], tr[-1][0]), y=yaxis(0, max(2.0, -(-top // 0.5) * 0.5), 0.5, 'num1'),
-                        s=[dict(p=tr, smooth=True)], ann=[dict(i=0, text=P.T['after_paris'], anchor='start', dx=-2)]))
+    return P.chart(dict(label=label, x1=max(D['as_of'], tr[-1][0]), y=yaxis(0, max(2.0, -(-top // 0.5) * 0.5), 0.5, 'num1') if top <= 2.5 else yaxis(0, -(-top // 1), 1, 'num1'),
+                        s=[dict(p=tr, smooth=True)], ann=[dict(i=0, text=P.month(tr[0][0]), anchor='start', dx=-2)]))
 
 
 def news(P):
-    """What's new on the main radar, newest first: the biggest moves at the last competition of each sport, and new parts of the site."""
+    """What's new on the main radar, newest first: the biggest moves at the last competition of each sport. Results only."""
     T, last = P.T, D['events'][-1]
     noyear = lambda s: esc(re.sub(r' 20\d\d$', '', s))      # the date is on the next line
     items = []
@@ -338,10 +337,6 @@ def news(P):
         res = P.place(rank) if rank else T['st_' + r['stage']]
         if k: items.append((e['d'], sp, esc(nm), f'{res}, {noyear(fev(P, e))}<br>{P.date(e["d"])}', P.change(X['trend'][k - 1]['medal'], X['trend'][k]['medal']), path))
     items = sorted(items, key=lambda x: x[0], reverse=True)[:6]
-    for d, sp, k, path in SITE_NEWS:
-        if (date.fromisoformat(as_of) - date.fromisoformat(d)).days <= 30:
-            items.append((d, sp, T[k], T[k + '_s'], '', path))
-    items.sort(key=lambda x: x[0], reverse=True)
     link = lambda sp, path: f'a class="nw s-{sp}" href="{P.href(path)}"' if path else f'div class="nw s-{sp}"'
     rows = ''.join(f'<{link(sp, path)}><span class="dot">{icon(sp)}</span><span class="n"><b>{a}</b><small>{s}</small></span>{c}</{"a" if path else "div"}>'
                    for _, sp, a, s, c, path in items)
@@ -490,13 +485,13 @@ def home(L):
         (F, 'floor', 'floor/', 'm_how_f'), (G, 'rg', 'rhythmic/', 'm_how_rg'), (W, 'sail', 'sailing/', 'm_how_s'), (K, 'keirin', 'cycling/', 'm_how_keirin'),
         (A, 'swim', 'swimming/', 'm_how_swim'), (M, 'run', 'marathon/', 'm_how_run')) if X)
     body = f'''{banner(P, n1(exp), T['exp_lab'], T['one_lab'].format(p=pct(one)), T['h1'], T['updated'].format(ev=esc(ev), d=P.date(day)), 'judo', *(k for _, k in OTHERS))}
+<section><h2>{trend_title(T, tr)}</h2><p class="sub">{T['trend_sub']}</p>{trend_chart(P, tr, T['trend_label'])}</section>
 {next_up(P)}
 {news(P)}
 {candidates(P)}
 {sports(P)}
-<section><h2>{trend_title(T, tr[-1][1] - tr[0][1])}</h2><p class="sub">{T['trend_sub']}</p>{trend_chart(P, tr, T['trend_label'])}</section>
 {P.share(T['share_home'].format(v=n1(exp), p=pct(one)), 'home', T['share_q'], T['m_share_s'])}
-<section><h2>{T['how_h']}</h2><p class="lede">{T['m_how']}</p><div class="two"><a class="more s-judo" href="{P.href('how/')}">{T['m_how_j']}</a>{fl}</div></section>'''
+<section><h2>{T['how_h']}</h2><p class="lede">{T['m_how']}</p><p class="note">{T['trend_note']}</p><div class="two"><a class="more s-judo" href="{P.href('how/')}">{T['m_how_j']}</a>{fl}</div></section>'''
     P.write(T['title_home'], T['desc_home'], body)
 
 
@@ -524,7 +519,7 @@ def judo(L):
     body = f'''{banner(P, nx(D['now']['exp']), T['exp_lab'], T['one_lab'].format(p=pct(D['now']['one'])), T['jd_h1'], T['updated'].format(ev=esc(P.ev(D['last_event'])), d=P.date(D['as_of'])), 'judo')}
 <p class="lede">{T['jd_lede']}</p>
 {next_sport(P, 'judo')}
-<section><h2>{trend_title(T, tr[-1][1] - tr[0][1])}</h2><p class="sub">{T['jd_trend_sub']}</p>{trend_chart(P, tr, T['jd_trend_label'])}</section>
+<section><h2>{trend_title(T, tr)}</h2><p class="sub">{T['jd_trend_sub']}</p>{trend_chart(P, tr, T['jd_trend_label'])}</section>
 <section class="card"><h2>{T['moved_h'].format(ev=esc(P.ev(last)))}</h2>
 <div class="mv"><span class="n"><b>{T['moved_meter']}</b></span>{P.change(last['exp0'], last['exp1'], 'n2')}</div>
 {mv}<a class="more" href="{P.href('e/' + last['id'] + '/')}">{T['all_fights']}</a></section>
@@ -586,7 +581,7 @@ def floor(L):
     pts.append([F['as_of'], me['medal'], T['f_now']])
     top = max(p[1] for p in pts)
     chart = P.chart(dict(label=T['f_trend_label'], x1=F['as_of'], y=yaxis(0, max(0.5, -(-top // 0.1) * 0.1), 0.1, 'pct'),
-                         s=[dict(p=pts, smooth=True)], ann=[dict(i=0, text=T['after_paris'], anchor='start', dx=-2)]))
+                         s=[dict(p=pts, smooth=True)], ann=[dict(i=0, text=P.month(pts[0][0]), anchor='start', dx=-2)]))
     rows = ''
     for b in F['board']:
         mine = b['gid'] == me['gid']
@@ -631,7 +626,7 @@ def one_event(L, X, k, path, first, who, col, last_h, last_sub, last_table):
     pts = [[t['d'], t['medal'], first if i == 0 else fev(P, X['events'][t['e']])] for i, t in enumerate(X['trend'])] + [[X['as_of'], me['medal'], T['f_now']]]
     top = max(p[1] for p in pts); step = 0.05 if top <= 0.2 else 0.2 if top > 0.5 else 0.1
     chart = P.chart(dict(label=T[k + '_trend_label'], x1=X['as_of'], y=yaxis(0, round(-(-top // step) * step, 2), step, 'pct'),
-                         s=[dict(p=pts, smooth=True)], ann=[dict(i=0, text=first, anchor='start', dx=-2)]))
+                         s=[dict(p=pts, smooth=True)], ann=[dict(i=0, text=P.month(pts[0][0]), anchor='start', dx=-2)]))
     rows = ''.join(f'<tr class="{"me" if b["nat"] == "ISR" else ""}"><td>{P.flag(b["nat"])}{who(P, b)}</td><td class="num">{b["w"] or ""}</td>'
                    f'<td class="num">{pct(b["final"])}</td><td class="num">{pct(b["medal"])}</td></tr>' for b in X['board'])
     board = f'<table class="tbl"><tr><th>{col}</th><th class="num">{T["c_worlds"]}</th><th class="num">{T["c_final"]}</th><th class="num">{T["c_medal"]}</th></tr>{rows}</table>'
@@ -769,7 +764,7 @@ def sailing(L):
     chart = P.chart(dict(label=T['s_trend_label'], x1=W['as_of'], y=yaxis(0, 0.8 if max(t['w'] for t in W['trend']) <= .8 else 1.0, 0.2, 'pct'),
                          s=[dict(p=[[t['d'], t['w'], lab(i, t)] for i, t in enumerate(W['trend'])], smooth=True),
                             dict(p=[[t['d'], t['m'], lab(i, t)] for i, t in enumerate(W['trend'])], smooth=True, c='ref', name=T['s_m'])],
-                         ann=[dict(i=0, text=T['after_paris'], anchor='start', dx=-2)] + [dict(i=i, text='') for i in range(1, len(W['trend']) - 1)]))
+                         ann=[dict(i=0, text=P.month(W['trend'][0]['d']), anchor='start', dx=-2)] + [dict(i=i, text='') for i in range(1, len(W['trend']) - 1)]))
     key = f'<div class="key"><span><i></i>{T["s_w"]}</span><span><i class="ref"></i>{T["s_m"]}</span></div>'
     hist = ''
     for g in W['groups']:

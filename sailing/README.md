@@ -11,7 +11,7 @@ Two Olympic events: iQFOiL, women and men. One sailor per country in each (World
 Limits: no full tables for the 2022, 2025 and 2026 Worlds (only medalists and Israelis; the results site does not allow robots), women 2016 missing.
 So there is no board of foreign rivals. Europeans are shown, not counted: we lack them for other countries. The model does not know who will be picked.
 
-After a Worlds: add the Israeli rows to `data/isr_worlds.csv` with a source, a row to `STEPS` in `sail_data.py`, and run it.
+New results come in by themselves, see below.
 There is no nightly fetch for this sport.
 
 ## Automatic results (Dec 2026)

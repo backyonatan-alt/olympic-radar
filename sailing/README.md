@@ -13,3 +13,7 @@ So there is no board of foreign rivals. Europeans are shown, not counted: we lac
 
 After a Worlds: add the Israeli rows to `data/isr_worlds.csv` with a source, a row to `STEPS` in `sail_data.py`, and run it.
 There is no nightly fetch for this sport.
+
+## Automatic results (Dec 2026)
+
+`fetch.py` reads the World Sailing ranking feed behind sailing.org/rankings (`datafeed.sailing.org`, robots.txt allows all). Each ranking lists every sailor's results of the last two years, with places. It keeps the iQFOiL Worlds, Europeans and Olympics in `data/ws_results.csv`; from 2025 on the model uses it, and it matches the hand table for every Israeli in both 2025 and 2026. Rankings come out about monthly, so a result can be in a few days or a few weeks late. For a quicker update add rows by hand to `data/isr_worlds.csv`. `kind()` picks competitions by name: check it if a Worlds gets an unusual name.

@@ -1,0 +1,561 @@
+date,kind,gender,rank,fleet,nation,name,regatta
+2025-07-11,wch,M,1,117,GBR,Andy Brown,iQFOiL World Championships
+2025-07-11,wch,M,2,117,FRA,Tom Arnoux,iQFOiL World Championships
+2025-07-11,wch,M,3,117,ITA,Nicolo Renna,iQFOiL World Championships
+2025-07-11,wch,M,4,117,BRA,Mateus Isaac,iQFOiL World Championships
+2025-07-11,wch,M,5,117,FRA,Nicolas Goyard,iQFOiL World Championships
+2025-07-11,wch,M,6,117,NED,Kiran Badloe,iQFOiL World Championships
+2025-07-11,wch,M,7,117,ISR,Tomer Vardimon,iQFOiL World Championships
+2025-07-11,wch,M,8,117,NED,Luuc Van Opzeeland,iQFOiL World Championships
+2025-07-11,wch,M,9,117,ISR,Yoav Omer,iQFOiL World Championships
+2025-07-11,wch,M,10,117,USA,Noah Lyons,iQFOiL World Championships
+2025-07-11,wch,M,11,117,POL,Pawel Tarnowski,iQFOiL World Championships
+2025-07-11,wch,M,12,117,DEN,Johan Soe,iQFOiL World Championships
+2025-07-11,wch,M,13,117,SUI,Elia Colombo,iQFOiL World Championships
+2025-07-11,wch,M,14,117,AUS,Grae Morris,iQFOiL World Championships
+2025-07-11,wch,M,15,117,NZL,Josh Armit,iQFOiL World Championships
+2025-07-11,wch,M,16,117,FRA,Yun Poulquen,iQFOiL World Championships
+2025-07-11,wch,M,17,117,FRA,Clement Bourgeois,iQFOiL World Championships
+2025-07-11,wch,M,18,117,ITA,Federico Pilloni,iQFOiL World Championships
+2025-07-11,wch,M,19,117,NED,Max Castelein,iQFOiL World Championships
+2025-07-11,wch,M,20,117,LTU,Rytis Jasiunas,iQFOiL World Championships
+2025-07-11,wch,M,21,117,FRA,Emile Roullet,iQFOiL World Championships
+2025-07-11,wch,M,22,117,POL,Igor Lewinski,iQFOiL World Championships
+2025-07-11,wch,M,23,117,CHN,Jingye Huang,iQFOiL World Championships
+2025-07-11,wch,M,24,117,GBR,Finn Hawkins,iQFOiL World Championships
+2025-07-11,wch,M,25,117,ESP,Nacho Baltasar Summers,iQFOiL World Championships
+2025-07-11,wch,M,26,117,USA,Makani Andrews,iQFOiL World Championships
+2025-07-11,wch,M,27,117,NED,Joost Vink,iQFOiL World Championships
+2025-07-11,wch,M,28,117,CHN,Kun Bi,iQFOiL World Championships
+2025-07-11,wch,M,29,117,DEN,Rasmus Blakskjær,iQFOiL World Championships
+2025-07-11,wch,M,30,117,FIN,Jakob Eklund,iQFOiL World Championships
+2025-07-11,wch,M,31,117,FRA,Louis Pignolet,iQFOiL World Championships
+2025-07-11,wch,M,32,117,POL,Michal Polak,iQFOiL World Championships
+2025-07-11,wch,M,33,117,GBR,Mathew Barton,iQFOiL World Championships
+2025-07-11,wch,M,34,117,POL,Dominik Lewinski,iQFOiL World Championships
+2025-07-11,wch,M,35,117,FRA,Adrien Mestre,iQFOiL World Championships
+2025-07-11,wch,M,36,117,FRA,Gaspard Carfantan,iQFOiL World Championships
+2025-07-11,wch,M,37,117,NED,Hidde van der Meer,iQFOiL World Championships
+2025-07-11,wch,M,38,117,GBR,Boris Shaw,iQFOiL World Championships
+2025-07-11,wch,M,39,117,POL,Stas Trepczynski,iQFOiL World Championships
+2025-07-11,wch,M,40,117,GBR,Duncan Monaghan,iQFOiL World Championships
+2025-07-11,wch,M,41,117,ISR,Tom Reuveny,iQFOiL World Championships
+2025-07-11,wch,M,42,117,ITA,manolo umberto modena,iQFOiL World Championships
+2025-07-11,wch,M,43,117,AUS,Rory Meehan,iQFOiL World Championships
+2025-07-11,wch,M,44,117,ITA,Luca di Tomassi,iQFOiL World Championships
+2025-07-11,wch,M,45,117,TUR,Onur Cavit Biriz,iQFOiL World Championships
+2025-07-11,wch,M,47,117,CHN,JiaXin Jiang,iQFOiL World Championships
+2025-07-11,wch,M,48,117,GBR,Max Beaman,iQFOiL World Championships
+2025-07-11,wch,M,49,117,DEN,Niklas Lillelund,iQFOiL World Championships
+2025-07-11,wch,M,50,117,LAT,Davis Mazais,iQFOiL World Championships
+2025-07-11,wch,M,51,117,FRA,Côme Joly,iQFOiL World Championships
+2025-07-11,wch,M,52,117,DEN,Malthe Lillelund,iQFOiL World Championships
+2025-07-11,wch,M,53,117,CHN,Zhang Heng,iQFOiL World Championships
+2025-07-11,wch,M,54,117,BRA,Guilherme Trainini Plentz,iQFOiL World Championships
+2025-07-11,wch,M,55,117,CHN,Zhen Huang,iQFOiL World Championships
+2025-07-11,wch,M,56,117,DEN,Oscar Buch,iQFOiL World Championships
+2025-07-11,wch,M,57,117,ARG,Francisco Cruz Saubidet Birkner,iQFOiL World Championships
+2025-07-11,wch,M,58,117,LTU,Juozas Bernotas,iQFOiL World Championships
+2025-07-11,wch,M,59,117,GER,Lenny Friemel,iQFOiL World Championships
+2025-07-11,wch,M,60,117,ISR,IDO POMERANTZ,iQFOiL World Championships
+2025-07-11,wch,M,61,117,HKG,Jason Au,iQFOiL World Championships
+2025-07-11,wch,M,62,117,HKG,Ching Yin Cheng,iQFOiL World Championships
+2025-07-11,wch,M,63,117,GER,Max Koerner,iQFOiL World Championships
+2025-07-11,wch,M,64,117,FRA,Jules Chantrel,iQFOiL World Championships
+2025-07-11,wch,M,65,117,TUR,Artun SENOL,iQFOiL World Championships
+2025-07-11,wch,M,66,117,KOR,GUNHAK CHOI,iQFOiL World Championships
+2025-07-11,wch,M,67,117,GER,Fabian Wolf,iQFOiL World Championships
+2025-07-11,wch,M,68,117,ESP,Guillem Guillem,iQFOiL World Championships
+2025-07-11,wch,M,69,117,ISR,gur prag,iQFOiL World Championships
+2025-07-11,wch,M,70,117,SWE,Vidar Nystrom,iQFOiL World Championships
+2025-07-11,wch,M,71,117,CZE,David Drda,iQFOiL World Championships
+2025-07-11,wch,M,72,117,SUI,Sebastian Scharer,iQFOiL World Championships
+2025-07-11,wch,M,74,117,NZL,Elijah Liefting,iQFOiL World Championships
+2025-07-11,wch,M,75,117,FRA,Fabien Pianazza,iQFOiL World Championships
+2025-07-11,wch,M,76,117,FRA,Titouan Fasquelle,iQFOiL World Championships
+2025-07-11,wch,M,77,117,SLO,Val Erzen,iQFOiL World Championships
+2025-07-11,wch,M,78,117,JPN,Kensei Ikeda,iQFOiL World Championships
+2025-07-11,wch,M,79,117,GBR,William Ziegler,iQFOiL World Championships
+2025-07-11,wch,M,80,117,KOR,Tae Hoon Lee,iQFOiL World Championships
+2025-07-11,wch,M,81,117,SIN,Elkan Oh,iQFOiL World Championships
+2025-07-11,wch,M,82,117,NED,Skip Brüll,iQFOiL World Championships
+2025-07-11,wch,M,83,117,AUS,Philip Cripsey,iQFOiL World Championships
+2025-07-11,wch,M,84,117,FRA,Lucas GADEYNE,iQFOiL World Championships
+2025-07-11,wch,M,85,117,EST,Romek Roolaht,iQFOiL World Championships
+2025-07-11,wch,M,86,117,ESP,Bernat Tomas Cardell,iQFOiL World Championships
+2025-07-11,wch,M,87,117,CRO,Ian ANIC,iQFOiL World Championships
+2025-07-11,wch,M,88,117,DEN,Magne Sejer Iversen,iQFOiL World Championships
+2025-07-11,wch,M,89,117,ESP,Sandro Portune,iQFOiL World Championships
+2025-07-11,wch,M,90,117,HKG,ASGAR KIKABHOY,iQFOiL World Championships
+2025-07-11,wch,M,91,117,NOR,Felix Dybdahl,iQFOiL World Championships
+2025-07-11,wch,M,92,117,AUS,Jarrod Jones,iQFOiL World Championships
+2025-07-11,wch,M,93,117,POL,Tomasz Romanowski,iQFOiL World Championships
+2025-07-11,wch,M,94,117,MEX,Jeronimo Abogado Irish Stephenson,iQFOiL World Championships
+2025-07-11,wch,M,95,117,IND,Dayne Edgar Agnelo Coelho,iQFOiL World Championships
+2025-07-11,wch,M,96,117,ITA,Francesco Forani,iQFOiL World Championships
+2025-07-11,wch,M,97,117,JPN,Gakushi Takeda,iQFOiL World Championships
+2025-07-11,wch,M,98,117,NOR,Johan Fiskvik Mjøen,iQFOiL World Championships
+2025-07-11,wch,M,99,117,ARG,Jeronimo Zotta,iQFOiL World Championships
+2025-07-11,wch,M,100,117,HUN,Máté Kossovics,iQFOiL World Championships
+2025-07-11,wch,M,101,117,ALG,Ahmed ramzi Boudjatit,iQFOiL World Championships
+2025-07-11,wch,M,102,117,AUT,Theo Peter,iQFOiL World Championships
+2025-07-11,wch,M,103,117,DEN,Noah Vinther,iQFOiL World Championships
+2025-07-11,wch,M,104,117,GER,Jakob Ditzen,iQFOiL World Championships
+2025-07-11,wch,M,105,117,FIN,Felix Sergelius,iQFOiL World Championships
+2025-07-11,wch,M,106,117,EST,Aksel Haava,iQFOiL World Championships
+2025-07-11,wch,M,107,117,ARU,Ethan Westera,iQFOiL World Championships
+2025-07-11,wch,M,108,117,THA,Nitiphat Chaiwuttiwet,iQFOiL World Championships
+2025-07-11,wch,M,109,117,NOR,Jørgen Schulstock,iQFOiL World Championships
+2025-07-11,wch,M,110,117,NOR,Arthur Andresen,iQFOiL World Championships
+2025-07-11,wch,M,111,117,THA,Passapong Lianglam,iQFOiL World Championships
+2025-07-11,wch,M,112,117,LAT,Gustavs Fenuks,iQFOiL World Championships
+2025-07-11,wch,M,113,117,GER,Bastian Weber,iQFOiL World Championships
+2025-07-11,wch,M,114,117,ALG,Rami BOUDROUMA,iQFOiL World Championships
+2025-07-11,wch,M,115,117,DEN,Christopher Thannel-Frederiksen,iQFOiL World Championships
+2025-07-11,wch,M,116,117,THA,WACHIRAWIT THONUP,iQFOiL World Championships
+2025-07-11,wch,M,117,117,IND,Aditya Sangwan,iQFOiL World Championships
+2025-07-11,wch,W,1,79,GBR,Emma Wilson,iQFOiL World Championships
+2025-07-11,wch,W,2,79,ISR,Tamar Steinberg,iQFOiL World Championships
+2025-07-11,wch,W,3,79,GER,Theresa Marie Steinlein,iQFOiL World Championships
+2025-07-11,wch,W,4,79,NOR,Maya Gysler,iQFOiL World Championships
+2025-07-11,wch,W,5,79,ISR,Daniela Peleg,iQFOiL World Championships
+2025-07-11,wch,W,6,79,ISR,Sharon Kantor,iQFOiL World Championships
+2025-07-11,wch,W,7,79,POL,Maja Dziarnowska,iQFOiL World Championships
+2025-07-11,wch,W,8,79,CRO,Palma Cargo,iQFOiL World Championships
+2025-07-11,wch,W,9,79,ISR,Shahar Tibi,iQFOiL World Championships
+2025-07-11,wch,W,10,79,NZL,Veerle Ten Have,iQFOiL World Championships
+2025-07-11,wch,W,11,79,GBR,Islay Watson,iQFOiL World Championships
+2025-07-11,wch,W,12,79,ITA,Marta Maggetti,iQFOiL World Championships
+2025-07-11,wch,W,13,79,MEX,Mariana Aguilar Chavez Peon,iQFOiL World Championships
+2025-07-11,wch,W,14,79,CHN,Zheng Yan,iQFOiL World Championships
+2025-07-11,wch,W,15,79,NZL,Aimee Bright,iQFOiL World Championships
+2025-07-11,wch,W,16,79,NOR,Mina Mobekk,iQFOiL World Championships
+2025-07-11,wch,W,17,79,CHN,Wen qi Li,iQFOiL World Championships
+2025-07-11,wch,W,18,79,CZE,Katerina Svikova,iQFOiL World Championships
+2025-07-11,wch,W,19,79,NOR,Tuva Oppedal,iQFOiL World Championships
+2025-07-11,wch,W,20,79,NED,Sara Wennekes,iQFOiL World Championships
+2025-07-11,wch,W,21,79,ISR,Katy Spychakov,iQFOiL World Championships
+2025-07-11,wch,W,22,79,FRA,Marion Couturier,iQFOiL World Championships
+2025-07-11,wch,W,23,79,AUS,Stella Bilger,iQFOiL World Championships
+2025-07-11,wch,W,24,79,FRA,Manon Pianazza,iQFOiL World Championships
+2025-07-11,wch,W,25,79,CHN,Jie Du,iQFOiL World Championships
+2025-07-11,wch,W,26,79,USA,Dominique Stater,iQFOiL World Championships
+2025-07-11,wch,W,27,79,HKG,Kwan Ching Ma,iQFOiL World Championships
+2025-07-11,wch,W,28,79,CHN,Xialing Tan,iQFOiL World Championships
+2025-07-11,wch,W,29,79,ESP,Pilar Lamadrid Trueba,iQFOiL World Championships
+2025-07-11,wch,W,30,79,ISR,Maya Morris,iQFOiL World Championships
+2025-07-11,wch,W,31,79,ITA,Sofia Renna,iQFOiL World Championships
+2025-07-11,wch,W,32,79,ESP,Andrea Torres Fullana,iQFOiL World Championships
+2025-07-11,wch,W,33,79,CHN,Yunxiu Lu,iQFOiL World Championships
+2025-07-11,wch,W,34,79,EST,Emma Viktoria Millend,iQFOiL World Championships
+2025-07-11,wch,W,35,79,CYP,Natasa Lappa,iQFOiL World Championships
+2025-07-11,wch,W,36,79,CHN,Xianting Huang,iQFOiL World Championships
+2025-07-11,wch,W,37,79,SWE,Johanna Hjertberg,iQFOiL World Championships
+2025-07-11,wch,W,38,79,POL,Maja Kuchta,iQFOiL World Championships
+2025-07-11,wch,W,39,79,FRA,Ambar Papazian,iQFOiL World Championships
+2025-07-11,wch,W,40,79,POL,Anastasiya Valkevich,iQFOiL World Championships
+2025-07-11,wch,W,41,79,FIN,Sofia Hamalainen,iQFOiL World Championships
+2025-07-11,wch,W,42,79,CZE,Kristýna Pinosová,iQFOiL World Championships
+2025-07-11,wch,W,43,79,CZE,Nela Sadílková,iQFOiL World Championships
+2025-07-11,wch,W,44,79,CZE,Barbora Svikova,iQFOiL World Championships
+2025-07-11,wch,W,45,79,GER,Sophia Meyer,iQFOiL World Championships
+2025-07-11,wch,W,46,79,GBR,Lucy Kenyon,iQFOiL World Championships
+2025-07-11,wch,W,47,79,GBR,Alice Read,iQFOiL World Championships
+2025-07-11,wch,W,48,79,ESP,Barbara Winau Ordinas,iQFOiL World Championships
+2025-07-11,wch,W,49,79,ITA,Linda Oprandi,iQFOiL World Championships
+2025-07-11,wch,W,50,79,FRA,Lola Sorin,iQFOiL World Championships
+2025-07-11,wch,W,51,79,GRE,Danae Pontifex,iQFOiL World Championships
+2025-07-11,wch,W,52,79,JPN,Rina Niijima,iQFOiL World Championships
+2025-07-11,wch,W,53,79,ESP,Julia Gomez Roa,iQFOiL World Championships
+2025-07-11,wch,W,54,79,SUI,Elena Sandera,iQFOiL World Championships
+2025-07-11,wch,W,55,79,ARU,Zara Rozeboom,iQFOiL World Championships
+2025-07-11,wch,W,56,79,POL,Martyna Duzowska,iQFOiL World Championships
+2025-07-11,wch,W,57,79,JPN,Junna Watanabe,iQFOiL World Championships
+2025-07-11,wch,W,58,79,POL,Aleksandra Wasiewicz,iQFOiL World Championships
+2025-07-11,wch,W,59,79,AUS,Samantha Costin,iQFOiL World Championships
+2025-07-11,wch,W,60,79,AUS,Anna Cripsey,iQFOiL World Championships
+2025-07-11,wch,W,61,79,CZE,Katerina Altmannova,iQFOiL World Championships
+2025-07-11,wch,W,62,79,DEN,Cecilia Haslund Oreskov,iQFOiL World Championships
+2025-07-11,wch,W,63,79,NED,Louisa Schmidt,iQFOiL World Championships
+2025-07-11,wch,W,64,79,ITA,CAROLA COLASANTO,iQFOiL World Championships
+2025-07-11,wch,W,65,79,ARG,chiara ferretti,iQFOiL World Championships
+2025-07-11,wch,W,66,79,JPN,Yuki Sunaga,iQFOiL World Championships
+2025-07-11,wch,W,67,79,ESP,MARTINA  MANTOVANI BORRAS,iQFOiL World Championships
+2025-07-11,wch,W,68,79,THA,Aticha Homraruen,iQFOiL World Championships
+2025-07-11,wch,W,69,79,THA,Siripon Kaewduang-Ngam,iQFOiL World Championships
+2025-07-11,wch,W,70,79,ESP,Enrichetta Bettini,iQFOiL World Championships
+2025-07-11,wch,W,71,79,SLO,Lina Erzen,iQFOiL World Championships
+2025-07-11,wch,W,72,79,GER,Alica Stuhlemmer,iQFOiL World Championships
+2025-07-11,wch,W,73,79,HKG,Tsz Yuet CHEUNG,iQFOiL World Championships
+2025-07-11,wch,W,74,79,GBR,Jennie Roberts,iQFOiL World Championships
+2025-07-11,wch,W,75,79,HKG,Ching Suet Yuen,iQFOiL World Championships
+2025-07-11,wch,W,76,79,FRA,Justine Lemeteyer,iQFOiL World Championships
+2025-07-11,wch,W,77,79,THA,Chanatkan Charoensuk,iQFOiL World Championships
+2025-07-11,wch,W,78,79,ARG,Constanza Almenara,iQFOiL World Championships
+2025-07-11,wch,W,79,79,IND,Katya Ida Coelho,iQFOiL World Championships
+2026-05-23,ech,M,1,117,NED,Luuc Van Opzeeland,iQFOiL European Championships
+2026-05-23,ech,M,2,117,DEN,Johan Soe,iQFOiL European Championships
+2026-05-23,ech,M,3,117,ITA,Federico Pilloni,iQFOiL European Championships
+2026-05-23,ech,M,4,117,ISR,Tom Reuveny,iQFOiL European Championships
+2026-05-23,ech,M,5,117,ISR,Yoav Omer,iQFOiL European Championships
+2026-05-23,ech,M,6,117,FRA,Tom Arnoux,iQFOiL European Championships
+2026-05-23,ech,M,7,117,AUS,Grae Morris,iQFOiL European Championships
+2026-05-23,ech,M,8,117,ITA,Leonardo Tomasini,iQFOiL European Championships
+2026-05-23,ech,M,9,117,GBR,Finn Hawkins,iQFOiL European Championships
+2026-05-23,ech,M,10,117,FRA,Nicolas Goyard,iQFOiL European Championships
+2026-05-23,ech,M,11,117,ITA,Nicolo Renna,iQFOiL European Championships
+2026-05-23,ech,M,12,117,ITA,Luca di Tomassi,iQFOiL European Championships
+2026-05-23,ech,M,13,117,GBR,Andy Brown,iQFOiL European Championships
+2026-05-23,ech,M,14,117,FRA,Yun Poulquen,iQFOiL European Championships
+2026-05-23,ech,M,15,117,BRA,Mateus Isaac,iQFOiL European Championships
+2026-05-23,ech,M,16,117,CHN,Kun Bi,iQFOiL European Championships
+2026-05-23,ech,M,17,117,USA,Noah Lyons,iQFOiL European Championships
+2026-05-23,ech,M,18,117,NZL,Elijah Liefting,iQFOiL European Championships
+2026-05-23,ech,M,19,117,ITA,manolo umberto modena,iQFOiL European Championships
+2026-05-23,ech,M,20,117,POL,Pawel Tarnowski,iQFOiL European Championships
+2026-05-23,ech,M,21,117,ESP,Nacho Baltasar Summers,iQFOiL European Championships
+2026-05-23,ech,M,22,117,FRA,Clement Bourgeois,iQFOiL European Championships
+2026-05-23,ech,M,23,117,GBR,Duncan Monaghan,iQFOiL European Championships
+2026-05-23,ech,M,24,117,NED,Joost Vink,iQFOiL European Championships
+2026-05-23,ech,M,25,117,POL,Stas Trepczynski,iQFOiL European Championships
+2026-05-23,ech,M,26,117,ISR,Tomer Vardimon,iQFOiL European Championships
+2026-05-23,ech,M,27,117,AUS,Rory Meehan,iQFOiL European Championships
+2026-05-23,ech,M,28,117,FRA,Côme Joly,iQFOiL European Championships
+2026-05-23,ech,M,29,117,ESP,Bernat Tomas Cardell,iQFOiL European Championships
+2026-05-23,ech,M,30,117,ISR,Yoav Cohen,iQFOiL European Championships
+2026-05-23,ech,M,31,117,NED,Max Castelein,iQFOiL European Championships
+2026-05-23,ech,M,32,117,FRA,Louis Pignolet,iQFOiL European Championships
+2026-05-23,ech,M,33,117,HKG,Ching Yin Cheng,iQFOiL European Championships
+2026-05-23,ech,M,34,117,USA,Makani Andrews,iQFOiL European Championships
+2026-05-23,ech,M,35,117,FRA,Adrien Mestre,iQFOiL European Championships
+2026-05-23,ech,M,36,117,HKG,Jason Au,iQFOiL European Championships
+2026-05-23,ech,M,37,117,GBR,Sam Sills,iQFOiL European Championships
+2026-05-23,ech,M,38,117,NED,Kiran Badloe,iQFOiL European Championships
+2026-05-23,ech,M,40,117,POL,Igor Lewinski,iQFOiL European Championships
+2026-05-23,ech,M,41,117,TUR,Onur Cavit Biriz,iQFOiL European Championships
+2026-05-23,ech,M,42,117,LTU,Rytis Jasiunas,iQFOiL European Championships
+2026-05-23,ech,M,43,117,SUI,Elia Colombo,iQFOiL European Championships
+2026-05-23,ech,M,44,117,GBR,Mathew Barton,iQFOiL European Championships
+2026-05-23,ech,M,45,117,FRA,Fabien Pianazza,iQFOiL European Championships
+2026-05-23,ech,M,46,117,FRA,Gaspard Carfantan,iQFOiL European Championships
+2026-05-23,ech,M,47,117,ARU,Ethan Westera,iQFOiL European Championships
+2026-05-23,ech,M,48,117,ITA,Mattia Saoncella,iQFOiL European Championships
+2026-05-23,ech,M,49,117,SVK,Robert Kubin,iQFOiL European Championships
+2026-05-23,ech,M,50,117,THA,William McMillan,iQFOiL European Championships
+2026-05-23,ech,M,51,117,FRA,Titouan Fasquelle,iQFOiL European Championships
+2026-05-23,ech,M,52,117,SLO,Val Erzen,iQFOiL European Championships
+2026-05-23,ech,M,53,117,SUI,Sebastian Scharer,iQFOiL European Championships
+2026-05-23,ech,M,54,117,AUS,Philip Cripsey,iQFOiL European Championships
+2026-05-23,ech,M,55,117,ITA,Francesco Forani,iQFOiL European Championships
+2026-05-23,ech,M,56,117,FRA,Hoël Quintric,iQFOiL European Championships
+2026-05-23,ech,M,57,117,GBR,William Ziegler,iQFOiL European Championships
+2026-05-23,ech,M,58,117,NED,Hidde van der Meer,iQFOiL European Championships
+2026-05-23,ech,M,59,117,ISR,gur prag,iQFOiL European Championships
+2026-05-23,ech,M,60,117,CHN,Hao Chen,iQFOiL European Championships
+2026-05-23,ech,M,61,117,LAT,Davis Mazais,iQFOiL European Championships
+2026-05-23,ech,M,62,117,JPN,Kensei Ikeda,iQFOiL European Championships
+2026-05-23,ech,M,63,117,SWE,Vidar Nystrom,iQFOiL European Championships
+2026-05-23,ech,M,64,117,EST,Aksel Haava,iQFOiL European Championships
+2026-05-23,ech,M,65,117,FRA,Maxime Parisse,iQFOiL European Championships
+2026-05-23,ech,M,66,117,CZE,David Drda,iQFOiL European Championships
+2026-05-23,ech,M,67,117,ESP,Sandro Portune,iQFOiL European Championships
+2026-05-23,ech,M,68,117,ESP,Antonio MEDINA RODRIGUEZ,iQFOiL European Championships
+2026-05-23,ech,M,69,117,HKG,ASGAR KIKABHOY,iQFOiL European Championships
+2026-05-23,ech,M,70,117,SUI,Loïc Huguenin,iQFOiL European Championships
+2026-05-23,ech,M,71,117,GRE,Alexandros KOKKINAKIS,iQFOiL European Championships
+2026-05-23,ech,M,72,117,AUT,Theo Peter,iQFOiL European Championships
+2026-05-23,ech,M,73,117,FRA,Lucas GADEYNE,iQFOiL European Championships
+2026-05-23,ech,M,74,117,SUI,Robin Zeley,iQFOiL European Championships
+2026-05-23,ech,M,75,117,ESP,Guillem Guillem,iQFOiL European Championships
+2026-05-23,ech,M,76,117,AUS,Jarrod Jones,iQFOiL European Championships
+2026-05-23,ech,M,77,117,FRA,Constantin Flotard,iQFOiL European Championships
+2026-05-23,ech,M,78,117,GER,Max Koerner,iQFOiL European Championships
+2026-05-23,ech,M,79,117,ARU,Kaj Rozeboom,iQFOiL European Championships
+2026-05-23,ech,M,80,117,MEX,Jeronimo Abogado Irish Stephenson,iQFOiL European Championships
+2026-05-23,ech,M,81,117,MAR,Lenny Achlif,iQFOiL European Championships
+2026-05-23,ech,M,82,117,CRO,Ian ANIC,iQFOiL European Championships
+2026-05-23,ech,M,83,117,GER,Lenny Friemel,iQFOiL European Championships
+2026-05-23,ech,M,84,117,RUS,Ekaterina Zyuzina,iQFOiL European Championships
+2026-05-23,ech,M,85,117,RUS,Aleksandr Askerov,iQFOiL European Championships
+2026-05-23,ech,M,86,117,GRE,PETROS KONTARINIS,iQFOiL European Championships
+2026-05-23,ech,M,87,117,TUR,Artun SENOL,iQFOiL European Championships
+2026-05-23,ech,M,88,117,SUI,Nino Livio Lofterød,iQFOiL European Championships
+2026-05-23,ech,M,89,117,CYP,Iakovos Christofidis,iQFOiL European Championships
+2026-05-23,ech,M,90,117,NOR,Jørgen Schulstock,iQFOiL European Championships
+2026-05-23,ech,M,91,117,THA,Nitiphat Chaiwuttiwet,iQFOiL European Championships
+2026-05-23,ech,M,92,117,POR,Ricardo Correia,iQFOiL European Championships
+2026-05-23,ech,M,93,117,HUN,Máté Kossovics,iQFOiL European Championships
+2026-05-23,ech,M,94,117,SUI,Devin Hauser,iQFOiL European Championships
+2026-05-23,ech,M,95,117,BRA,Guilherme Trainini Plentz,iQFOiL European Championships
+2026-05-23,ech,M,96,117,GER,Finley Evans,iQFOiL European Championships
+2026-05-23,ech,M,97,117,JPN,Takumi Kuragano,iQFOiL European Championships
+2026-05-23,ech,M,98,117,NED,Skip Brüll,iQFOiL European Championships
+2026-05-23,ech,M,99,117,JPN,Gakushi Takeda,iQFOiL European Championships
+2026-05-23,ech,M,100,117,ARG,Franco Cazamajou,iQFOiL European Championships
+2026-05-23,ech,M,101,117,NOR,Felix Dybdahl,iQFOiL European Championships
+2026-05-23,ech,M,102,117,RUS,Vladislav Burmistrenko,iQFOiL European Championships
+2026-05-23,ech,M,103,117,GRE,Leonidas Efstathiou,iQFOiL European Championships
+2026-05-23,ech,M,105,117,ALG,RAMZI BOUJATIT,iQFOiL European Championships
+2026-05-23,ech,M,106,117,ALG,Rami BOUDROUMA,iQFOiL European Championships
+2026-05-23,ech,M,107,117,THA,Wachirawit Manbumrung,iQFOiL European Championships
+2026-05-23,ech,M,108,117,CRO,Mateo Uvodic,iQFOiL European Championships
+2026-05-23,ech,M,109,117,IND,Aditya Sangwan,iQFOiL European Championships
+2026-05-23,ech,M,110,117,JPN,Takashi Inoue,iQFOiL European Championships
+2026-05-23,ech,M,111,117,THA,Ratcharnon Khunjeng,iQFOiL European Championships
+2026-05-23,ech,M,112,117,TUR,Markus Bekisoglu,iQFOiL European Championships
+2026-05-23,ech,M,113,117,THA,WACHIRAWIT THONUP,iQFOiL European Championships
+2026-05-23,ech,M,114,117,FRA,Emile Roullet,iQFOiL European Championships
+2026-05-23,ech,M,115,117,POR,Belchior Neves,iQFOiL European Championships
+2026-05-23,ech,M,117,117,DEN,Christopher Thannel-Frederiksen,iQFOiL European Championships
+2026-05-23,ech,W,1,75,ISR,Tamar Steinberg,iQFOiL European Championships
+2026-05-23,ech,W,2,75,NZL,Aimee Bright,iQFOiL European Championships
+2026-05-23,ech,W,3,75,ISR,Shahar Tibi,iQFOiL European Championships
+2026-05-23,ech,W,4,75,ESP,Pilar Lamadrid Trueba,iQFOiL European Championships
+2026-05-23,ech,W,5,75,CHN,Wen qi Li,iQFOiL European Championships
+2026-05-23,ech,W,6,75,ISR,Daniela Peleg,iQFOiL European Championships
+2026-05-23,ech,W,7,75,CHN,Zheng Yan,iQFOiL European Championships
+2026-05-23,ech,W,8,75,FRA,Helene Noesmoen,iQFOiL European Championships
+2026-05-23,ech,W,9,75,ITA,Marta Maggetti,iQFOiL European Championships
+2026-05-23,ech,W,10,75,NOR,Maya Gysler,iQFOiL European Championships
+2026-05-23,ech,W,11,75,FRA,Manon Pianazza,iQFOiL European Championships
+2026-05-23,ech,W,12,75,GBR,Emma Wilson,iQFOiL European Championships
+2026-05-23,ech,W,13,75,NOR,Tuva Oppedal,iQFOiL European Championships
+2026-05-23,ech,W,14,75,AUS,Stella Bilger,iQFOiL European Championships
+2026-05-23,ech,W,15,75,NZL,Veerle Ten Have,iQFOiL European Championships
+2026-05-23,ech,W,16,75,GBR,Islay Watson,iQFOiL European Championships
+2026-05-23,ech,W,17,75,ITA,Medea Marisa Falcioni,iQFOiL European Championships
+2026-05-23,ech,W,18,75,NED,Sara Wennekes,iQFOiL European Championships
+2026-05-23,ech,W,19,75,POL,Anastasiya Valkevich,iQFOiL European Championships
+2026-05-23,ech,W,20,75,CHN,Yongqi Li,iQFOiL European Championships
+2026-05-23,ech,W,21,75,EST,Emma Viktoria Millend,iQFOiL European Championships
+2026-05-23,ech,W,22,75,NOR,Mina Mobekk,iQFOiL European Championships
+2026-05-23,ech,W,23,75,MEX,Mariana Aguilar Chavez Peon,iQFOiL European Championships
+2026-05-23,ech,W,24,75,CZE,Katerina Svikova,iQFOiL European Championships
+2026-05-23,ech,W,25,75,FRA,Marion Couturier,iQFOiL European Championships
+2026-05-23,ech,W,26,75,ITA,CAROLA COLASANTO,iQFOiL European Championships
+2026-05-23,ech,W,27,75,CHN,Xialing Tan,iQFOiL European Championships
+2026-05-23,ech,W,28,75,FRA,Lola Sorin,iQFOiL European Championships
+2026-05-23,ech,W,29,75,ISR,adi millo,iQFOiL European Championships
+2026-05-23,ech,W,30,75,RUS,Taisia Stopchenko,iQFOiL European Championships
+2026-05-23,ech,W,31,75,ITA,Linda Oprandi,iQFOiL European Championships
+2026-05-23,ech,W,32,75,GBR,Jennie Roberts,iQFOiL European Championships
+2026-05-23,ech,W,33,75,GRE,Danai Giannouli,iQFOiL European Championships
+2026-05-23,ech,W,34,75,POL,Aleksandra Wasiewicz,iQFOiL European Championships
+2026-05-23,ech,W,35,75,USA,Bryn Muller,iQFOiL European Championships
+2026-05-23,ech,W,36,75,CYP,Natasa Lappa,iQFOiL European Championships
+2026-05-23,ech,W,37,75,FRA,Lucie Belbeoch,iQFOiL European Championships
+2026-05-23,ech,W,38,75,POL,Maja Kuchta,iQFOiL European Championships
+2026-05-23,ech,W,39,75,ESP,Andrea Torres Fullana,iQFOiL European Championships
+2026-05-23,ech,W,40,75,CRO,Palma Cargo,iQFOiL European Championships
+2026-05-23,ech,W,41,75,USA,Dominique Stater,iQFOiL European Championships
+2026-05-23,ech,W,42,75,CZE,Kristýna Pinosová,iQFOiL European Championships
+2026-05-23,ech,W,43,75,ITA,Sofia Renna,iQFOiL European Championships
+2026-05-23,ech,W,44,75,CZE,Nela Sadílková,iQFOiL European Championships
+2026-05-23,ech,W,45,75,FRA,Ambar Papazian,iQFOiL European Championships
+2026-05-23,ech,W,46,75,GRE,Danae Pontifex,iQFOiL European Championships
+2026-05-23,ech,W,47,75,HKG,Kwan Ching Ma,iQFOiL European Championships
+2026-05-23,ech,W,48,75,SLO,Lina Erzen,iQFOiL European Championships
+2026-05-23,ech,W,49,75,GBR,Lucy Kenyon,iQFOiL European Championships
+2026-05-23,ech,W,50,75,NOR,Helle Oppedal,iQFOiL European Championships
+2026-05-23,ech,W,51,75,ESP,Julia Gomez Roa,iQFOiL European Championships
+2026-05-23,ech,W,52,75,ESP,Barbara Winau Ordinas,iQFOiL European Championships
+2026-05-23,ech,W,53,75,ISR,Yaheli Leen,iQFOiL European Championships
+2026-05-23,ech,W,54,75,ARU,Zara Rozeboom,iQFOiL European Championships
+2026-05-23,ech,W,55,75,TUR,Nurhayat Güven,iQFOiL European Championships
+2026-05-23,ech,W,56,75,ESP,Enrichetta Bettini,iQFOiL European Championships
+2026-05-23,ech,W,57,75,AUS,Samantha Costin,iQFOiL European Championships
+2026-05-23,ech,W,58,75,SWE,Johanna Hjertberg,iQFOiL European Championships
+2026-05-23,ech,W,59,75,FIN,Sofia Hamalainen,iQFOiL European Championships
+2026-05-23,ech,W,60,75,RUS,Yana Reznikova,iQFOiL European Championships
+2026-05-23,ech,W,61,75,GER,Emma Schleicher,iQFOiL European Championships
+2026-05-23,ech,W,62,75,HUN,Hanna Simon,iQFOiL European Championships
+2026-05-23,ech,W,63,75,POL,wiktoria giec,iQFOiL European Championships
+2026-05-23,ech,W,64,75,THA,Siripon Kaewduang-Ngam,iQFOiL European Championships
+2026-05-23,ech,W,65,75,AUS,Anna Cripsey,iQFOiL European Championships
+2026-05-23,ech,W,66,75,POL,Julia Przybyl,iQFOiL European Championships
+2026-05-23,ech,W,67,75,USA,Brianna Orams,iQFOiL European Championships
+2026-05-23,ech,W,68,75,POL,Ewa Miarczynska,iQFOiL European Championships
+2026-05-23,ech,W,69,75,FRA,Juliette BABEY,iQFOiL European Championships
+2026-05-23,ech,W,70,75,CAN,Rebecca Heller,iQFOiL European Championships
+2026-05-23,ech,W,71,75,RUS,Anna Khvorikova,iQFOiL European Championships
+2026-05-23,ech,W,72,75,GER,Sophia Meyer,iQFOiL European Championships
+2026-05-23,ech,W,73,75,ITA,Livia Passoni,iQFOiL European Championships
+2026-05-23,ech,W,74,75,THA,Chanatkan Charoensuk,iQFOiL European Championships
+2026-05-23,ech,W,75,75,ALG,Alicia KHIDER,iQFOiL European Championships
+2026-09-12,wch,M,1,109,NED,Luuc Van Opzeeland,iQFOiL World Championships
+2026-09-12,wch,M,2,109,USA,Noah Lyons,iQFOiL World Championships
+2026-09-12,wch,M,3,109,DEN,Johan Soe,iQFOiL World Championships
+2026-09-12,wch,M,4,109,FRA,Nicolas Goyard,iQFOiL World Championships
+2026-09-12,wch,M,5,109,ISR,Tom Reuveny,iQFOiL World Championships
+2026-09-12,wch,M,6,109,ITA,Federico Pilloni,iQFOiL World Championships
+2026-09-12,wch,M,7,109,NED,Kiran Badloe,iQFOiL World Championships
+2026-09-12,wch,M,8,109,ISR,Yoav Omer,iQFOiL World Championships
+2026-09-12,wch,M,9,109,ITA,Nicolo Renna,iQFOiL World Championships
+2026-09-12,wch,M,10,109,AUS,Grae Morris,iQFOiL World Championships
+2026-09-12,wch,M,11,109,POL,Pawel Tarnowski,iQFOiL World Championships
+2026-09-12,wch,M,12,109,GBR,Finn Hawkins,iQFOiL World Championships
+2026-09-12,wch,M,13,109,AUS,Rory Meehan,iQFOiL World Championships
+2026-09-12,wch,M,14,109,NZL,Josh Armit,iQFOiL World Championships
+2026-09-12,wch,M,15,109,ITA,Leonardo Tomasini,iQFOiL World Championships
+2026-09-12,wch,M,16,109,GBR,Andy Brown,iQFOiL World Championships
+2026-09-12,wch,M,17,109,GBR,Duncan Monaghan,iQFOiL World Championships
+2026-09-12,wch,M,18,109,USA,Makani Andrews,iQFOiL World Championships
+2026-09-12,wch,M,19,109,BRA,Mateus Isaac,iQFOiL World Championships
+2026-09-12,wch,M,20,109,FRA,Clement Bourgeois,iQFOiL World Championships
+2026-09-12,wch,M,21,109,ISR,Tomer Vardimon,iQFOiL World Championships
+2026-09-12,wch,M,22,109,GBR,Mathew Barton,iQFOiL World Championships
+2026-09-12,wch,M,23,109,FRA,Côme Joly,iQFOiL World Championships
+2026-09-12,wch,M,24,109,NED,Hidde van der Meer,iQFOiL World Championships
+2026-09-12,wch,M,25,109,FRA,Adrien Mestre,iQFOiL World Championships
+2026-09-12,wch,M,26,109,FRA,Louis Pignolet,iQFOiL World Championships
+2026-09-12,wch,M,27,109,ISR,Yoav Cohen,iQFOiL World Championships
+2026-09-12,wch,M,28,109,ESP,Nacho Baltasar Summers,iQFOiL World Championships
+2026-09-12,wch,M,29,109,ITA,manolo umberto modena,iQFOiL World Championships
+2026-09-12,wch,M,30,109,ITA,Luca di Tomassi,iQFOiL World Championships
+2026-09-12,wch,M,31,109,FRA,Yun Poulquen,iQFOiL World Championships
+2026-09-12,wch,M,32,109,TUR,Onur Cavit Biriz,iQFOiL World Championships
+2026-09-12,wch,M,33,109,CHN,Kun Bi,iQFOiL World Championships
+2026-09-12,wch,M,34,109,ARU,Ethan Westera,iQFOiL World Championships
+2026-09-12,wch,M,35,109,FRA,Tom Arnoux,iQFOiL World Championships
+2026-09-12,wch,M,36,109,GBR,Max Beaman,iQFOiL World Championships
+2026-09-12,wch,M,37,109,FRA,Gaspard Carfantan,iQFOiL World Championships
+2026-09-12,wch,M,38,109,NZL,Elijah Liefting,iQFOiL World Championships
+2026-09-12,wch,M,39,109,SLO,Val Erzen,iQFOiL World Championships
+2026-09-12,wch,M,40,109,POL,Stas Trepczynski,iQFOiL World Championships
+2026-09-12,wch,M,41,109,ESP,Bernat Tomas Cardell,iQFOiL World Championships
+2026-09-12,wch,M,42,109,GBR,Sam Sills,iQFOiL World Championships
+2026-09-12,wch,M,43,109,DEN,Rasmus Blakskjær,iQFOiL World Championships
+2026-09-12,wch,M,44,109,FRA,Fabien Pianazza,iQFOiL World Championships
+2026-09-12,wch,M,45,109,CHN,Jingye Huang,iQFOiL World Championships
+2026-09-12,wch,M,46,109,CHN,Fuhao Zhang,iQFOiL World Championships
+2026-09-12,wch,M,47,109,SUI,Elia Colombo,iQFOiL World Championships
+2026-09-12,wch,M,48,109,TUR,Artun SENOL,iQFOiL World Championships
+2026-09-12,wch,M,49,109,GBR,Boris Shaw,iQFOiL World Championships
+2026-09-12,wch,M,50,109,ITA,Mattia Saoncella,iQFOiL World Championships
+2026-09-12,wch,M,51,109,POL,Igor Lewinski,iQFOiL World Championships
+2026-09-12,wch,M,52,109,AUS,Jarrod Jones,iQFOiL World Championships
+2026-09-12,wch,M,53,109,SUI,Sebastian Scharer,iQFOiL World Championships
+2026-09-12,wch,M,54,109,HKG,Jason Au,iQFOiL World Championships
+2026-09-12,wch,M,55,109,AUS,Philip Cripsey,iQFOiL World Championships
+2026-09-12,wch,M,56,109,GBR,William Ziegler,iQFOiL World Championships
+2026-09-12,wch,M,57,109,KOR,Tae Hoon Lee,iQFOiL World Championships
+2026-09-12,wch,M,58,109,LTU,Rytis Jasiunas,iQFOiL World Championships
+2026-09-12,wch,M,59,109,NED,Joost Vink,iQFOiL World Championships
+2026-09-12,wch,M,60,109,THA,William McMillan,iQFOiL World Championships
+2026-09-12,wch,M,61,109,SWE,Vidar Nystrom,iQFOiL World Championships
+2026-09-12,wch,M,62,109,POL,Leon Jankowski,iQFOiL World Championships
+2026-09-12,wch,M,63,109,FRA,Titouan Fasquelle,iQFOiL World Championships
+2026-09-12,wch,M,64,109,EST,Aksel Haava,iQFOiL World Championships
+2026-09-12,wch,M,65,109,DEN,Oscar Buch,iQFOiL World Championships
+2026-09-12,wch,M,66,109,DEN,Malthe Lillelund,iQFOiL World Championships
+2026-09-12,wch,M,67,109,FRA,Hoël Quintric,iQFOiL World Championships
+2026-09-12,wch,M,68,109,FRA,Maxime Parisse,iQFOiL World Championships
+2026-09-12,wch,M,69,109,KOR,GUNHAK CHOI,iQFOiL World Championships
+2026-09-12,wch,M,70,109,SUI,Loïc Huguenin,iQFOiL World Championships
+2026-09-12,wch,M,71,109,GER,Lenny Friemel,iQFOiL World Championships
+2026-09-12,wch,M,72,109,CZE,David Drda,iQFOiL World Championships
+2026-09-12,wch,M,73,109,POL,Tomek Kisielewski,iQFOiL World Championships
+2026-09-12,wch,M,74,109,SUI,Robin Zeley,iQFOiL World Championships
+2026-09-12,wch,M,75,109,NED,Peyton Dits,iQFOiL World Championships
+2026-09-12,wch,M,76,109,AUT,Theo Peter,iQFOiL World Championships
+2026-09-12,wch,M,77,109,LAT,Davis Mazais,iQFOiL World Championships
+2026-09-12,wch,M,78,109,DEN,Magne Sejer Iversen,iQFOiL World Championships
+2026-09-12,wch,M,79,109,ITA,Francesco Forani,iQFOiL World Championships
+2026-09-12,wch,M,80,109,SUI,Nino Livio Lofterød,iQFOiL World Championships
+2026-09-12,wch,M,81,109,GER,Max Koerner,iQFOiL World Championships
+2026-09-12,wch,M,82,109,CHN,Zhang Heng,iQFOiL World Championships
+2026-09-12,wch,M,83,109,SVK,Robert Kubin,iQFOiL World Championships
+2026-09-12,wch,M,84,109,ESP,Antonio MEDINA RODRIGUEZ,iQFOiL World Championships
+2026-09-12,wch,M,85,109,POL,Maciej Dabek,iQFOiL World Championships
+2026-09-12,wch,M,86,109,ESP,Sandro Portune,iQFOiL World Championships
+2026-09-12,wch,M,87,109,NED,Skip Brüll,iQFOiL World Championships
+2026-09-12,wch,M,88,109,BRA,Guilherme Trainini Plentz,iQFOiL World Championships
+2026-09-12,wch,M,90,109,MAR,Lenny Achlif,iQFOiL World Championships
+2026-09-12,wch,M,91,109,CRO,Ian ANIC,iQFOiL World Championships
+2026-09-12,wch,M,92,109,GER,Finley Evans,iQFOiL World Championships
+2026-09-12,wch,M,93,109,MEX,Jeronimo Abogado Irish Stephenson,iQFOiL World Championships
+2026-09-12,wch,M,94,109,ESP,Guillem Guillem,iQFOiL World Championships
+2026-09-12,wch,M,95,109,NZL,Blake Hinsley,iQFOiL World Championships
+2026-09-12,wch,M,96,109,GRE,Alexandros KOKKINAKIS,iQFOiL World Championships
+2026-09-12,wch,M,97,109,AUS,Matthew Quinlan,iQFOiL World Championships
+2026-09-12,wch,M,98,109,CZE,Simon Skrepek,iQFOiL World Championships
+2026-09-12,wch,M,99,109,FRA,Lucas GADEYNE,iQFOiL World Championships
+2026-09-12,wch,M,100,109,NOR,Jørgen Schulstock,iQFOiL World Championships
+2026-09-12,wch,M,101,109,FRA,Constantin Flotard,iQFOiL World Championships
+2026-09-12,wch,M,103,109,JPN,Takumi Kuragano,iQFOiL World Championships
+2026-09-12,wch,M,104,109,GBR,Charlie Baker,iQFOiL World Championships
+2026-09-12,wch,M,105,109,NOR,Felix Dybdahl,iQFOiL World Championships
+2026-09-12,wch,M,106,109,NED,Max Castelein,iQFOiL World Championships
+2026-09-12,wch,M,107,109,IND,sachin ganesh,iQFOiL World Championships
+2026-09-12,wch,M,108,109,DEN,Christopher Thannel-Frederiksen,iQFOiL World Championships
+2026-09-12,wch,M,109,109,FRA,Félix Dary,iQFOiL World Championships
+2026-09-12,wch,W,1,70,ISR,Tamar Steinberg,iQFOiL World Championships
+2026-09-12,wch,W,2,70,ISR,Sharon Kantor,iQFOiL World Championships
+2026-09-12,wch,W,3,70,AUS,Stella Bilger,iQFOiL World Championships
+2026-09-12,wch,W,4,70,ISR,Daniela Peleg,iQFOiL World Championships
+2026-09-12,wch,W,5,70,NZL,Veerle Ten Have,iQFOiL World Championships
+2026-09-12,wch,W,6,70,NED,Sara Wennekes,iQFOiL World Championships
+2026-09-12,wch,W,7,70,ITA,Medea Marisa Falcioni,iQFOiL World Championships
+2026-09-12,wch,W,8,70,POL,Anastasiya Valkevich,iQFOiL World Championships
+2026-09-12,wch,W,9,70,GBR,Islay Watson,iQFOiL World Championships
+2026-09-12,wch,W,10,70,ISR,Shahar Tibi,iQFOiL World Championships
+2026-09-12,wch,W,11,70,FRA,Helene Noesmoen,iQFOiL World Championships
+2026-09-12,wch,W,12,70,NOR,Tuva Oppedal,iQFOiL World Championships
+2026-09-12,wch,W,13,70,GER,Theresa Marie Steinlein,iQFOiL World Championships
+2026-09-12,wch,W,14,70,FRA,Manon Pianazza,iQFOiL World Championships
+2026-09-12,wch,W,15,70,CHN,Yongqi Li,iQFOiL World Championships
+2026-09-12,wch,W,16,70,GBR,Emma Wilson,iQFOiL World Championships
+2026-09-12,wch,W,17,70,ESP,Pilar Lamadrid Trueba,iQFOiL World Championships
+2026-09-12,wch,W,18,70,ITA,Marta Maggetti,iQFOiL World Championships
+2026-09-12,wch,W,19,70,NZL,Aimee Bright,iQFOiL World Championships
+2026-09-12,wch,W,20,70,USA,Dominique Stater,iQFOiL World Championships
+2026-09-12,wch,W,21,70,CHN,Wen qi Li,iQFOiL World Championships
+2026-09-12,wch,W,22,70,CZE,Nela Sadílková,iQFOiL World Championships
+2026-09-12,wch,W,23,70,USA,Bryn Muller,iQFOiL World Championships
+2026-09-12,wch,W,24,70,CRO,Palma Cargo,iQFOiL World Championships
+2026-09-12,wch,W,25,70,CZE,Barbora Svikova,iQFOiL World Championships
+2026-09-12,wch,W,26,70,ITA,CAROLA COLASANTO,iQFOiL World Championships
+2026-09-12,wch,W,27,70,MEX,Mariana Aguilar Chavez Peon,iQFOiL World Championships
+2026-09-12,wch,W,28,70,NOR,Helle Oppedal,iQFOiL World Championships
+2026-09-12,wch,W,29,70,FIN,Sofia Hamalainen,iQFOiL World Championships
+2026-09-12,wch,W,30,70,CZE,Katerina Svikova,iQFOiL World Championships
+2026-09-12,wch,W,31,70,GRE,Danae Pontifex,iQFOiL World Championships
+2026-09-12,wch,W,32,70,FRA,Lola Sorin,iQFOiL World Championships
+2026-09-12,wch,W,33,70,GRE,Danai Giannouli,iQFOiL World Championships
+2026-09-12,wch,W,34,70,POL,Aleksandra Wasiewicz,iQFOiL World Championships
+2026-09-12,wch,W,35,70,FRA,Marion Couturier,iQFOiL World Championships
+2026-09-12,wch,W,36,70,GBR,Jennie Roberts,iQFOiL World Championships
+2026-09-12,wch,W,37,70,GBR,Lucy Kenyon,iQFOiL World Championships
+2026-09-12,wch,W,38,70,ESP,Andrea Torres Fullana,iQFOiL World Championships
+2026-09-12,wch,W,39,70,ITA,Sofia Renna,iQFOiL World Championships
+2026-09-12,wch,W,40,70,SLO,Lina Erzen,iQFOiL World Championships
+2026-09-12,wch,W,41,70,EST,Emma Viktoria Millend,iQFOiL World Championships
+2026-09-12,wch,W,42,70,FRA,Ambar Papazian,iQFOiL World Championships
+2026-09-12,wch,W,43,70,NOR,Maya Gysler,iQFOiL World Championships
+2026-09-12,wch,W,44,70,NED,Yfke van der Meer,iQFOiL World Championships
+2026-09-12,wch,W,45,70,ITA,Linda Oprandi,iQFOiL World Championships
+2026-09-12,wch,W,46,70,GER,Sophia Meyer,iQFOiL World Championships
+2026-09-12,wch,W,47,70,CHN,Minyao Qian,iQFOiL World Championships
+2026-09-12,wch,W,48,70,ESP,Julia Gomez Roa,iQFOiL World Championships
+2026-09-12,wch,W,49,70,CHN,Xialing Tan,iQFOiL World Championships
+2026-09-12,wch,W,50,70,USA,Brianna Orams,iQFOiL World Championships
+2026-09-12,wch,W,51,70,FRA,Lucie Belbeoch,iQFOiL World Championships
+2026-09-12,wch,W,52,70,CZE,Kristýna Pinosová,iQFOiL World Championships
+2026-09-12,wch,W,53,70,CYP,Natasa Lappa,iQFOiL World Championships
+2026-09-12,wch,W,54,70,SUI,Elena Sandera,iQFOiL World Championships
+2026-09-12,wch,W,55,70,GBR,Evelyn Clark,iQFOiL World Championships
+2026-09-12,wch,W,56,70,ESP,Barbara Winau Ordinas,iQFOiL World Championships
+2026-09-12,wch,W,57,70,AUS,Samantha Costin,iQFOiL World Championships
+2026-09-12,wch,W,58,70,ESP,MARTINA  MANTOVANI BORRAS,iQFOiL World Championships
+2026-09-12,wch,W,59,70,GER,Emma Schleicher,iQFOiL World Championships
+2026-09-12,wch,W,60,70,GBR,Sophie Clark,iQFOiL World Championships
+2026-09-12,wch,W,61,70,JPN,Junna Watanabe,iQFOiL World Championships
+2026-09-12,wch,W,62,70,GBR,Alysia Gibson,iQFOiL World Championships
+2026-09-12,wch,W,63,70,ESP,Lucía Guardiola,iQFOiL World Championships
+2026-09-12,wch,W,64,70,GBR,Abigail Smith,iQFOiL World Championships
+2026-09-12,wch,W,65,70,SGP,Angel Chew,iQFOiL World Championships
+2026-09-12,wch,W,66,70,CAN,Rebecca Heller,iQFOiL World Championships
+2026-09-12,wch,W,67,70,FRA,Juliette BABEY,iQFOiL World Championships
+2026-09-12,wch,W,68,70,AUS,Amelia Wilson,iQFOiL World Championships
+2026-09-12,wch,W,69,70,CZE,Marketa Stepankova,iQFOiL World Championships
+2026-09-12,wch,W,70,70,ITA,Livia Passoni,iQFOiL World Championships

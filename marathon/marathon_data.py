@@ -1,8 +1,9 @@
-"""Men's marathon for the radar: writes radar/marathon.json. No feed: after each Worlds or Olympics add the finishers to results.csv and a line to STEPS."""
-import datetime, json, math, os
+"""Men's marathon for the radar: writes radar/marathon.json.
+marathon/fetch.py adds each new Worlds to results.csv and races.csv."""
+import csv, datetime, json, math, os
 from model import HERE, fit, form, key, load, prob, same, starters, test
 
-STEPS = [(2024, '2024-08-10', 'og', 'Paris'), (2025, '2025-09-15', 'wch', 'Tokyo')]
+STEPS = [(int(r['year']), r['date'], r['kind'], r['city']) for r in csv.DictReader(open(os.path.join(HERE, 'races.csv'), encoding='utf8'))]
 HEB = json.load(open(os.path.join(HERE, 'names_he.json'), encoding='utf8'))
 
 
@@ -21,7 +22,8 @@ def main():
     cuts = [0, 12, 20, 999]
     groups = [dict(lo=a, hi=z, n=len(q), medals=sum(q)) for a, z in zip(cuts, cuts[1:]) for q in [[s[3] for s in S if a <= math.exp(s[1]) < z]]] + [dict(n=len(un), medals=sum(s[3] for s in un))]
     trend = [dict(d=d, kind=k, y=y, city=city, exp=round(sum(w), 4), one=round(1 - math.prod(1 - x for x in w), 4)) for (y, d, k, city), w in zip(STEPS, was)]
-    out = dict(as_of=STEPS[-1][1], last=trend[-1], now=dict(exp=trend[-1]['exp'], one=trend[-1]['one']), trend=trend, groups=groups,
+    big = sorted({('og' if r[1] == 'og' else 'wch') + str(r[0]) for r in R if r[0] >= 2021}, key=lambda k: k[-4:])[-5:]
+    out = dict(cols=big, as_of=STEPS[-1][1], last=trend[-1], now=dict(exp=trend[-1]['exp'], one=trend[-1]['one']), trend=trend, groups=groups,
                people=[dict(en=n, he=HEB.get(n, n), medal=round(hist[-1][n], 4), hist=[round(h[n], 4) for h in hist], res=res(n)) for n in top],
                test=dict(n=len(P), brier=round(b, 4), flat=round(f, 4)), n_races=len({r[:2] for r in R}), n=len(R))
     json.dump(out, open(os.path.join(HERE, '..', 'radar', 'marathon.json'), 'w'), indent=1, ensure_ascii=False)

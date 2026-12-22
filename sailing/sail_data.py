@@ -1,5 +1,5 @@
 """Windsurfing for the radar: writes radar/sail.json.  python3 sailing/sail_data.py
-New results are added by hand to sailing/data (the class publishes no open results feed): see README.md."""
+sailing/fetch.py brings the new Worlds and Europeans."""
 import json, math, os
 from backtest import test
 from model import *
@@ -7,8 +7,8 @@ from model import *
 HEB = {'Sharon Kantor': 'שרון קנטור', 'Tamar Steinberg': 'תמר שטיינברג', 'Daniela Peleg': 'דניאלה פלג', 'Shahar Tibi': 'שחר טיבי',
        'Katy Spychakov': 'קטי ספיצ׳קוב', 'Maya Morris': 'מאיה מוריס', 'Tom Reuveny': 'תום ראובני', 'Yoav Omer': 'יואב עומר',
        'Tomer Vardimon': 'תומר ורדימון', 'Yoav Cohen': 'יואב כהן', 'Shahar Reshef': 'שחר רשף'}
-# the competitions that move the odds since Paris: year of the results, last day, city. The first one is the Paris Games.
-STEPS = [(2024, '2024-08-11', 'og', 'Paris'), (2025, '2025-07-11', 'wch', 'Aarhus'), (2026, '2026-09-12', 'wch', 'Weymouth')]
+# the competitions that move the odds: the Paris Games and every Worlds since. year of the results, last day, kind, city
+STEPS = [(2024, '2024-08-11', 'og', 'Paris')] + sorted({(y, d, k, '') for y, d, k, g, *_ in feed() if k == 'wch' and y > 2024})
 SHOW = 0.05                                  # sailors under this chance are left out
 
 
@@ -29,11 +29,13 @@ def main():
             if int(r['year']) >= 2024 and r['position'].strip().isdigit():
                 n = ALIAS.get(r['athlete'].strip(), r['athlete'].strip())
                 places[n, tag + r['year']] = int(r['position'])
+    for y, d, kind, g, p, nat, n in feed():
+        if nat == 'ISR': places[n, kind + str(y)] = p
     sailors = []
     for g, n in active:
         p = hist[-1][g, n]
         if p >= SHOW:
-            sailors.append(dict(g=g, en=n, he=HEB[n], medal=round(p, 4), hist=[round(h[g, n], 4) for h in hist],
+            sailors.append(dict(g=g, en=n, he=HEB.get(n, n), medal=round(p, 4), hist=[round(h[g, n], 4) for h in hist],
                                 res={t: places[n, t] for (m, t) in places if m == n}))
     sailors.sort(key=lambda s: -s['medal'])
     trend = []
@@ -47,7 +49,8 @@ def main():
     P, brier, flat = test(R, 2028 - last)
     hi = [(p, s[4]) for p, s in P if p >= .3]
     t = trend[-1]
-    out = dict(as_of=t['d'], last=t, now=dict(exp=t['exp'], one=t['one']), w=t['w'], m=t['m'], sailors=sailors, trend=trend, groups=groups,
+    cols = sorted({k for s in sailors for k in s['res'] if k != 'og2024'}, key=lambda k: (k[-4:], k[:3]))[-4:]
+    out = dict(cols=['og2024'] + cols, as_of=t['d'], last=t, now=dict(exp=t['exp'], one=t['one']), w=t['w'], m=t['m'], sailors=sailors, trend=trend, groups=groups,
                test=dict(starters=len(P), brier=round(brier, 4), flat=round(flat, 4), hi_n=len(hi), hi_medals=sum(y for _, y in hi)))
     json.dump(out, open(os.path.join(HERE, '..', 'radar', 'sail.json'), 'w'), ensure_ascii=False, indent=1)
     print('sailing', out['now'], out['test'], groups, [(s['en'], s['medal'], s['hist'], s['res']) for s in sailors], sep='\n')

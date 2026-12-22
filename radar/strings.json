@@ -46,7 +46,7 @@
   "lead": "בראש",
   "how_h": "איך זה עובד",
   "how_more": "להסבר המלא ולבדיקה מול טוקיו ופריז",
-  "footer": "רדאר אולימפי הוא פרויקט עצמאי מבית <a href=\"https://yonatanback.com/he/?utm_source=radar&utm_medium=footer\">Data Stories</a>. אין לו קשר לוועד האולימפי, לאיגודי הענפים או להתאחדויות העולמיות. תוצאות הג׳ודו מאתר ה-IJF, תוצאות ההתעמלות מאתר ה-FIG, תוצאות השחייה מאתר World Aquatics, תוצאות המרתון של World Athletics דרך ויקיפדיה ותוצאות האופניים מאתר <a href=\"https://globalkeirin.com\">Global Keirin</a>. התחזית היא מודל, לא הבטחה.",
+  "footer": "רדאר אולימפי הוא פרויקט עצמאי מבית <a href=\"https://yonatanback.com/he/?utm_source=radar&utm_medium=footer\">Data Stories</a>. אין לו קשר לוועד האולימפי, לאיגודי הענפים או להתאחדויות העולמיות. תוצאות הג׳ודו מאתר ה-IJF, תוצאות ההתעמלות מאתר ה-FIG, תוצאות גלישת הרוח מאתר World Sailing, תוצאות השחייה מאתר World Aquatics, תוצאות המרתון של World Athletics דרך ויקיפדיה ותוצאות האופניים מאתר <a href=\"https://globalkeirin.com\">Global Keirin</a>. התחזית היא מודל, לא הבטחה.",
   "men": "גברים",
   "women": "נשים",
   "upto": "עד {n} ק״ג",
@@ -267,7 +267,7 @@
   "s_trend_sub": "הסיכוי של הישראלים המובילים, נשים וגברים, אחרי כל אליפות עולם",
   "s_trend_label": "הסיכוי של ישראל למדליה בגלישת רוח מאז פריז",
   "s_hist_h": "מה קרה לגולשים עם כושר דומה",
-  "s_hist_sub": "גולשים אולימפיים ב-2012 עד 2024, לפי המקום הממוצע שלהם שנתיים לפני האולימפיאדה",
+  "s_hist_sub": "גולשים אולימפיים ב-2012 עד 2024, לפי המקום הממוצע שלהם באותו מרחק זמן מהאולימפיאדה",
   "s_c_form": "מקום ממוצע",
   "s_c_n": "גולשים",
   "s_c_medals": "זכו במדליה",
@@ -278,13 +278,6 @@
   "s_res_h": "התוצאות מאז פריז",
   "s_res_sub": "המקום בכל תחרות. תא ריק: לא התחרו, או שלא מצאנו את התוצאה.",
   "s_c_s": "גולש",
-  "s_cols": [
-   "אולימפיאדה",
-   "אירופה",
-   "עולם",
-   "אירופה",
-   "עולם"
-  ],
   "s_share": "רדאר אולימפי: ישראל בדרך ל-{v} מדליות בגלישת רוח בלוס אנג׳לס 2028. סיכוי של {w} אצל הנשים ו-{m} אצל הגברים.",
   "s_share_q": "עוקבים אחרי גלישת הרוח?",
   "s_share_s": "שלחו את זה למי שאוהב ים",
@@ -303,17 +296,17 @@
    ],
    [
     "מבחן",
-    "המודל נבדק על לונדון, ריו, טוקיו ופריז, כל פעם בלי לראות את אותה אולימפיאדה. {n} גולשים קיבלו סיכוי של 30% ומעלה שנתיים מראש, ו-{k} מהם זכו במדליה."
+    "המודל נבדק על לונדון, ריו, טוקיו ופריז, כל פעם בלי לראות את אותה אולימפיאדה. {n} גולשים קיבלו סיכוי של 30% ומעלה באותו מרחק זמן מראש, ו-{k} מהם זכו במדליה."
    ]
   ],
   "s_limits": [
    "יש מעט נתונים: אליפות עולם אחת בשנה וארבע אולימפיאדות למבחן.",
-   "לשנים 2022, 2025 ו-2026 יש לנו רק את הישראלים ואת המדליסטים, ולכן אין כאן טבלה של היריבים מחו״ל.",
+   "המודל מדרג רק את הישראלים, ולכן אין כאן טבלה של היריבים מחו״ל.",
    "אליפויות אירופה מופיעות בטבלה אבל לא נכנסות לחישוב.",
    "המודל לא יודע את מי ישראל תבחר לשלוח, ומניח שישראל תשיג את המקום האולימפי.",
-   "העמוד מתעדכן ביד אחרי כל אליפות עולם, לא כל לילה."
+   "תוצאות חדשות מגיעות מהדירוג של World Sailing. לפעמים עוברים כמה שבועות מהתחרות עד שהן נכנסות אליו."
   ],
-  "s_src": "התוצאות נאספו לכתבה <a href=\"https://yonatanback.com/windsurf/?utm_source=radar&utm_medium=sailing\">הנבחרת הכי טובה שהייתה לנו? חצי ממנה.</a> ב-Data Stories.",
+  "s_src": "תוצאות חדשות מאתר World Sailing. התוצאות עד 2024 נאספו לכתבה <a href=\"https://yonatanback.com/windsurf/?utm_source=radar&utm_medium=sailing\">הנבחרת הכי טובה שהייתה לנו? חצי ממנה.</a> ב-Data Stories.",
   "nav_rg": "אמנותית",
   "nav_keirin": "אופניים",
   "new_all5": "הרדאר מכסה עכשיו שבעה ענפים",
@@ -468,19 +461,12 @@
   "r_who_h": "מי יכול לעשות את זה",
   "r_who_sub": "הסיכוי של כל אחד למדליה, אם ירוץ בלוס אנג׳לס",
   "r_hist_h": "מה קרה לרצים עם כושר דומה",
-  "r_hist_sub": "כל מי שסיים מרתון אולימפי ב-2012 עד 2024, לפי המקום הממוצע שלו במרוצים הגדולים שלוש שנים קודם",
+  "r_hist_sub": "כל מי שסיים מרתון אולימפי ב-2012 עד 2024, לפי המקום הממוצע שלו במרוצים הגדולים באותו מרחק זמן מהאולימפיאדה",
   "r_none": "בלי אליפות עולם או אולימפיאדה בשנים שלפני",
   "r_c_n": "רצים",
   "r_c_s": "רץ",
   "r_res_h": "התוצאות מאז טוקיו",
   "r_res_sub": "המקום בכל מרוץ גדול. תא ריק: לא רץ, או לא סיים.",
-  "r_cols": [
-   "אולימפיאדה",
-   "עולם",
-   "עולם",
-   "אולימפיאדה",
-   "עולם"
-  ],
   "r_steps": [
    [
     "כושר לכל רץ",
@@ -500,7 +486,7 @@
    "הרבה מהרצים הטובים של קניה ואתיופיה מדלגים על אליפויות העולם, ולכן המודל יודע עליהם מעט.",
    "אליפויות אירופה ומרתוני ערים לא נספרים. ב-2026 ישראל זכתה בזהב הקבוצתי בבירמינגהם.",
    "המודל לא מכיר גילים, ולא יודע מי עוד ירוץ ב-2028.",
-   "העמוד מתעדכן ביד אחרי כל אליפות עולם. הבאה היא בבייג׳ינג ב-2027.",
+   "העמוד זז רק אחרי אליפות עולם. הבאה היא בבייג׳ינג בספטמבר 2027.",
    "כרגע נספר רק מרוץ הגברים."
   ],
   "r_src": "התוצאות מוויקיפדיה, לפי World Athletics.",
@@ -554,7 +540,10 @@
    "MEDLEY": "מעורב"
   },
   "w_h1": "{w}: מי בדרך למדליה",
-  "w_sub": "16 הראשונים בדירוג הכושר של המודל, אחד מכל מדינה. ״עולמי״ הוא המקום בדירוג הרשמי של ה-IJF. זו לא הרשימה הרשמית של לוס אנג׳לס. היא תיקבע רק ב-2028."
+  "w_sub": "16 הראשונים בדירוג הכושר של המודל, אחד מכל מדינה. ״עולמי״ הוא המקום בדירוג הרשמי של ה-IJF. זו לא הרשימה הרשמית של לוס אנג׳לס. היא תיקבע רק ב-2028.",
+  "col_og": "אולימפיאדה",
+  "col_wch": "עולם",
+  "col_ech": "אירופה"
  },
  "en": {
   "brand": "Olympic Radar",
@@ -603,7 +592,7 @@
   "lead": "Leader",
   "how_h": "How it works",
   "how_more": "The full method, and the test against Tokyo and Paris",
-  "footer": "Olympic Radar is an independent project from <a href=\"https://yonatanback.com/?utm_source=radar&utm_medium=footer\">Data Stories</a>. It is not affiliated with the Olympic Committee, the sports associations or the international federations. Judo results from the IJF, gymnastics results from the FIG, swimming times from World Aquatics, marathon results from World Athletics through Wikipedia, track cycling results from <a href=\"https://globalkeirin.com\">Global Keirin</a>. The forecast is a model, not a promise.",
+  "footer": "Olympic Radar is an independent project from <a href=\"https://yonatanback.com/?utm_source=radar&utm_medium=footer\">Data Stories</a>. It is not affiliated with the Olympic Committee, the sports associations or the international federations. Judo results from the IJF, gymnastics results from the FIG, windsurfing results from World Sailing, swimming times from World Aquatics, marathon results from World Athletics through Wikipedia, track cycling results from <a href=\"https://globalkeirin.com\">Global Keirin</a>. The forecast is a model, not a promise.",
   "men": "Men",
   "women": "Women",
   "upto": "-{n} kg",
@@ -824,7 +813,7 @@
   "s_trend_sub": "The chance of the leading Israeli in each event, after every World Championships",
   "s_trend_label": "Israel's chance of a windsurfing medal since Paris",
   "s_hist_h": "What happened to sailors in similar form",
-  "s_hist_sub": "Olympic windsurfers from 2012 to 2024, by their average place two years before the Games",
+  "s_hist_sub": "Olympic windsurfers from 2012 to 2024, by their average place the same time before the Games",
   "s_c_form": "Average place",
   "s_c_n": "Sailors",
   "s_c_medals": "Won a medal",
@@ -835,13 +824,6 @@
   "s_res_h": "Results since Paris",
   "s_res_sub": "Place at each competition. An empty cell: did not compete, or we found no result.",
   "s_c_s": "Sailor",
-  "s_cols": [
-   "Olympics",
-   "Europe",
-   "Worlds",
-   "Europe",
-   "Worlds"
-  ],
   "s_share": "Olympic Radar: Israel is on course for {v} windsurfing medals at Los Angeles 2028. {w} chance for the women, {m} for the men.",
   "s_share_q": "Following windsurfing?",
   "s_share_s": "Send it to someone who loves the sea",
@@ -860,17 +842,17 @@
    ],
    [
     "The test",
-    "The model was tested on London, Rio, Tokyo and Paris, each time without seeing that Games. It gave {n} sailors a chance of 30% or more two years ahead, and {k} of them won a medal."
+    "The model was tested on London, Rio, Tokyo and Paris, each time without seeing that Games. It gave {n} sailors a chance of 30% or more that far ahead, and {k} of them won a medal."
    ]
   ],
   "s_limits": [
    "There is little data: one World Championships a year and four Olympics to test on.",
-   "For 2022, 2025 and 2026 we have only the Israelis and the medalists, so there is no table of foreign rivals here.",
+   "The model rates the Israelis only, so there is no table of foreign rivals here.",
    "European Championships are in the table but not in the calculation.",
    "The model does not know who Israel will pick, and assumes Israel earns its Olympic place.",
-   "This page is updated by hand after every World Championships, not every night."
+   "New results come from the World Sailing ranking. It can take a few weeks after a competition until they are in it."
   ],
-  "s_src": "Results were collected for the story <a href=\"https://yonatanback.com/windsurf/en/?utm_source=radar&utm_medium=sailing\">The Best Team Ever? Half of It.</a> on Data Stories.",
+  "s_src": "New results from World Sailing. Results up to 2024 were collected for the story <a href=\"https://yonatanback.com/windsurf/en/?utm_source=radar&utm_medium=sailing\">The Best Team Ever? Half of It.</a> on Data Stories.",
   "nav_rg": "Rhythmic",
   "nav_keirin": "Cycling",
   "new_all5": "The radar now covers seven sports",
@@ -1025,19 +1007,12 @@
   "r_who_h": "Who can do it",
   "r_who_sub": "Each one's chance of a medal, if he runs in Los Angeles",
   "r_hist_h": "What happened to runners in similar form",
-  "r_hist_sub": "Everyone who finished an Olympic marathon from 2012 to 2024, by their average place at the big races three years before",
+  "r_hist_sub": "Everyone who finished an Olympic marathon from 2012 to 2024, by their average place at the big races the same time before the Games",
   "r_none": "No Worlds or Olympics in the years before",
   "r_c_n": "Runners",
   "r_c_s": "Runner",
   "r_res_h": "Results since Tokyo",
   "r_res_sub": "Place at each big race. An empty cell: did not run, or did not finish.",
-  "r_cols": [
-   "Olympics",
-   "Worlds",
-   "Worlds",
-   "Olympics",
-   "Worlds"
-  ],
   "r_steps": [
    [
     "A form number for every runner",
@@ -1057,7 +1032,7 @@
    "Many of the best runners from Kenya and Ethiopia skip the Worlds, so the model knows little about them.",
    "European Championships and city marathons are not counted. Israel won the team gold in Birmingham in 2026.",
    "The model does not know ages, and who will still be running in 2028.",
-   "This page is updated by hand after every World Championships. The next one is in Beijing in 2027.",
+   "This page moves only after a World Championships. The next one is in Beijing in September 2027.",
    "Only the men's race is counted for now."
   ],
   "r_src": "Results from Wikipedia, based on World Athletics.",
@@ -1111,6 +1086,9 @@
    "MEDLEY": "medley"
   },
   "w_h1": "{w}: who is on course for a medal",
-  "w_sub": "The top 16 on the model's form rating, one per country. World is the place on the official IJF ranking. This is not the official Los Angeles entry list. That is set only in 2028."
+  "w_sub": "The top 16 on the model's form rating, one per country. World is the place on the official IJF ranking. This is not the official Los Angeles entry list. That is set only in 2028.",
+  "col_og": "Olympics",
+  "col_wch": "Worlds",
+  "col_ech": "Europe"
  }
 }

@@ -36,20 +36,32 @@ def same(a, b):
 def rd(f): return list(csv.DictReader(open(os.path.join(HERE, 'data', f), encoding='utf8')))
 
 
+def tidy(n): return ' '.join(w if any(c.islower() for c in w[1:]) and w[0].isupper() else '-'.join(x.capitalize() for x in w.split('-')) for w in n.split())
+
+
+def feed():
+    """The results that sailing/fetch.py keeps from World Sailing, names in one style: (year, date, kind, gender, place, nation, name)."""
+    p = os.path.join(HERE, 'data', 'ws_results.csv')
+    return [(int(r['date'][:4]), r['date'], r['kind'], r['gender'], int(r['rank']), r['nation'], ALIAS.get(tidy(r['name']), tidy(r['name']))) for r in (rd('ws_results.csv') if os.path.exists(p) else [])]
+
+
 def load():
-    """All results: (year, kind, gender, place, key, nation, name). Israelis in 2022, 2025, 2026 come from the Israeli table."""
+    """All results: (year, kind, gender, place, key, nation, name). From 2025 on they come from World Sailing. The Israeli table
+    fills 2022 and anyone the feed leaves out."""
     R = []
     for f in ('worlds_windsurf_M', 'worlds_windsurf_W', 'olympics'):
         for r in rd(f + '.csv'):
             if r['rank'].strip().isdigit():
                 R.append((int(r['year']), 'og' if r['event'] == 'olympics' else 'wch', r['gender'], int(r['rank']), key(r['name']), r['nation'], r['name']))
     have = {(r[0], r[2]) for r in R if r[1] == 'wch'}
+    R += [(y, k, g, p, key(n), nat, n) for y, _, k, g, p, nat, n in feed() if k in ('wch', 'og') and (y, g) not in have and y > 2024]
+    fed = {(r[0], r[2], r[4]) for r in R if r[1] == 'wch' and r[0] > 2024}
     for r in rd('isr_worlds.csv'):
         y = int(r['year'])
         # 2021 had two Worlds: RS:X (the Olympic board then) is in the full tables, iQFOiL (the new board) is only here
         if y >= 2008 and r['position'].strip().isdigit() and ((y, r['gender']) not in have or (y == 2021 and r['class'] == 'iQFOiL')):
             n = ALIAS.get(r['athlete'].strip(), r['athlete'].strip())
-            R.append((y, 'wch', r['gender'], int(r['position']), key(n), 'ISR', n))
+            if (y, r['gender'], key(n)) not in fed: R.append((y, 'wch', r['gender'], int(r['position']), key(n), 'ISR', n))
     return R
 
 

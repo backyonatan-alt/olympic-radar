@@ -596,10 +596,12 @@ def groups_table(T, k, groups, none=None):
 
 def marathon(L):
     P = Page(L, 'marathon/'); T = P.T; last = M['last']
-    who = odds_rows(P, [(esc(P.name(s)), f'{P.place(s["res"][k])}, {esc(fev(P, dict(last, y=k[3:], d=k[3:], kind=k[:3])))}', s['medal'])
-                        for s in M['people'] for k in [min((x for x in s['res'] if x[:3] == 'wch'), key=lambda x: s['res'][x])]], 0.2)
-    cols = ['og2021', 'wch2022', 'wch2023', 'og2024', 'wch2025']
-    head = ''.join(f'<th class="num">{c}<br>{k[-4:]}</th>' for c, k in zip(T['r_cols'], cols))
+    def best(s):       # the best place at a Worlds, or at the Olympics for someone who ran no Worlds
+        k = min(s['res'], key=lambda x: (x[:3] != 'wch', s['res'][x]))
+        return f'{P.place(s["res"][k])}, {esc(fev(P, dict(kind="wch", d=k[3:], city=""))) if k[:3] == "wch" else T["col_og"] + " " + k[-4:]}'
+    who = odds_rows(P, [(esc(P.name(s)), best(s), s['medal']) for s in M['people']], 0.2)
+    cols = M['cols']
+    head = ''.join(f'<th class="num">{T["col_" + k[:-4]]}<br>{k[-4:]}</th>' for k in cols)
     cell = lambda v: f'<b class="md">{v}</b>' if v and v <= 3 else v or ''
     res = ''.join(f'<tr><td>{esc(P.name(s))}</td>' + ''.join(f'<td class="num">{cell(s["res"].get(k))}</td>' for k in cols) + '</tr>' for s in M['people'])
     body = f'''{banner(P, nx(M['now']['exp']), T['exp_lab'], T['one_lab'].format(p=pct(M['now']['one'])), T['r_h1'], T['updated'].format(ev=esc(fev(P, last)), d=P.date(last['d'])), 'run')}
@@ -664,7 +666,7 @@ def sailing(L):
     a, b = [s for s in W['sailors'] if s['g'] == 'W'][:2]
     tie = f'<p class="gap">{T["s_tie"].format(a=esc(P.name(a)), b=esc(P.name(b)), p=pct(a["medal"]))}</p>' if a['medal'] - b['medal'] < NECK else ''
     lab = lambda i, t: T['after_paris'] if i == 0 else fev(P, t)
-    chart = P.chart(dict(label=T['s_trend_label'], x1=W['as_of'], y=yaxis(0, 0.8, 0.2, 'pct'),
+    chart = P.chart(dict(label=T['s_trend_label'], x1=W['as_of'], y=yaxis(0, 0.8 if max(t['w'] for t in W['trend']) <= .8 else 1.0, 0.2, 'pct'),
                          s=[dict(p=[[t['d'], t['w'], lab(i, t)] for i, t in enumerate(W['trend'])], smooth=True),
                             dict(p=[[t['d'], t['m'], lab(i, t)] for i, t in enumerate(W['trend'])], smooth=True, c='ref', name=T['s_m'])],
                          ann=[dict(i=0, text=T['after_paris'], anchor='start', dx=-2)] + [dict(i=i, text='') for i in range(1, len(W['trend']) - 1)]))
@@ -674,8 +676,8 @@ def sailing(L):
         t = T['s_top'].format(b=g['hi']) if not g['lo'] else T['s_rest'].format(a=g['lo']) if g['hi'] > 99 else T['s_mid'].format(a=g['lo'], b=g['hi'])
         hist += (f'<tr><td>{t}</td><td class="num">{g["n"]}</td><td class="num"><span class="mini"><i style="width:{g["medals"] / g["n"] * 100:.0f}%"></i></span>'
                  f'{g["medals"]} <small>({pct(g["medals"] / g["n"])})</small></td></tr>')
-    cols = ['og2024', 'ech2025', 'wch2025', 'ech2026', 'wch2026']
-    head = ''.join(f'<th class="num">{c}<br>{k[-4:]}</th>' for c, k in zip(T['s_cols'], cols))
+    cols = W['cols']
+    head = ''.join(f'<th class="num">{T["col_" + k[:-4]]}<br>{k[-4:]}</th>' for k in cols)
     def cell(v): return f'<b class="md">{v}</b>' if v and v <= 3 else v or ''
     res = ''.join(f'<tr><td>{esc(P.name(s))}</td>' + ''.join(f'<td class="num">{cell(s["res"].get(k))}</td>' for k in cols) + '</tr>'
                   for g in 'WM' for s in W['sailors'] if s['g'] == g and any(k in s['res'] for k in cols))

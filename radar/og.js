@@ -34,7 +34,7 @@ function radar(L,k,h,big,lab,sub,arts,names){const T=S[L],[c,t]=COL[k];return `<
 <style>body{margin:0;width:1200px;height:630px;background:${t};color:#14181f;font-family:Heebo,sans-serif;overflow:hidden;position:relative}
 .top{position:absolute;top:44px;inset-inline-start:64px;display:flex;align-items:center;gap:14px;font:700 30px "IBM Plex Sans Hebrew","IBM Plex Sans",sans-serif}
 .top i{width:16px;height:16px;border-radius:50%;background:${c}}.top span{color:#5b6270;font:400 24px Heebo;margin-inline-start:10px}
-h1{position:absolute;top:104px;inset-inline:64px;font:700 ${h.length>48?50:56}px/1.14 "IBM Plex Sans Hebrew","IBM Plex Sans",sans-serif;margin:0;text-wrap:balance}
+h1{position:absolute;top:104px;inset-inline:64px;font:700 ${!names||h.length>48?50:56}px/1.14 "IBM Plex Sans Hebrew","IBM Plex Sans",sans-serif;margin:0;text-wrap:balance}
 .n{position:absolute;bottom:${names?150:62}px;inset-inline-start:64px}.b{font:800 ${names&&h.length>48?140:170}px/.8 Heebo;color:${c};letter-spacing:-.03em;direction:ltr;text-align:${L==='he'?'right':'left'}}
 .s{margin-top:30px}.s b{display:block;font-size:36px;font-weight:800;line-height:1.2}.s span{font-size:27px;color:#5b6270}
 .a{position:absolute;bottom:${names?112:40}px;inset-inline-end:48px;display:flex;flex-wrap:wrap;justify-content:center;width:${arts.length>5?620:arts.length>3?570:'auto'}${arts.length>3?'px':''}}.a svg{width:${[460,330,218,190,190,152,152][arts.length-1]}px;display:block}
@@ -45,13 +45,13 @@ ${names?`<div class="c">${names.map(([n,m,k])=>`<span>${n}<b style="color:${COL[
 (async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1200,height:630}});let n=0;
 async function shot(html,file){await p.setContent(html,{waitUntil:'networkidle'});await p.evaluate(()=>document.fonts.ready);
   fs.mkdirSync(path.dirname(file),{recursive:true});await p.screenshot({path:file});n++}
-for(const L of ['he','en']){const T=S[L],pre=L==='he'?'':'en/';
+for(const L of ['he','en']){const T=S[L],pre=L==='he'?'':'en/',best=(x,n)=>T.best.replace('{name}',n||(L==='he'?x.he:x.en)).replace('{p}',pct(x.medal));
   const names=D.judoka.filter(j=>j.no1).map(j=>[L==='he'?j.he:j.en,j.medal,'judo']).concat(F?[[T.f_name,F.me.medal,'floor']]:[],G?[[T.rg_name,G.me.medal,'rg']]:[],K?[[T.k_name,K.me.medal,'keirin']]:[],W?['W','M'].map(g=>{const [a,b]=W.sailors.filter(s=>s.g===g),n=s=>L==='he'?s.he:s.en;return [b&&a.medal-b.medal<.05?T.cand_or.replace('{a}',n(a)).replace('{b}',n(b)):n(a),a.medal,'sail']}):[]).sort((a,b)=>b[1]-a[1]).slice(0,3);
   await shot(radar(L,'main',T.h1,TOT.exp.toFixed(1),T.exp_lab,T.one_lab.replace('{p}',pct(TOT.one)),['judo',F&&'floor',G&&'rg',W&&'sail',K&&'keirin',A&&'swim',M&&'run'].filter(Boolean),names),path.join(OUT,pre,'preview.png'));
-  await shot(radar(L,'judo',T.jd_h1,D.now.exp.toFixed(1),T.jd_exp_lab,T.one_lab.replace('{p}',pct(D.now.one)),['judo']),path.join(OUT,pre,'judo','preview.png'));
-  if(F)await shot(radar(L,'floor',T.f_h1,pct(F.me.medal),T.f_lab,T.f_sub.replace('{g}',pct(F.me.gold)).replace('{f}',pct(F.me.final)),['floor']),path.join(OUT,pre,'floor','preview.png'));
-  if(W)await shot(radar(L,'sail',T.s_h1,W.now.exp.toFixed(1),T.s_lab,T.one_lab.replace('{p}',pct(W.now.one)),['sail']),path.join(OUT,pre,'sailing','preview.png'));
-  for(const [X,k,t,dir] of [[G,'rg','rg','rhythmic'],[K,'keirin','k','cycling']])if(X)await shot(radar(L,k,T[t+'_h1'],pct(X.me.medal),T[t+'_lab'],T[t+'_sub'].replace('{g}',pct(X.me.gold)).replace('{f}',pct(X.me.final)),[k]),path.join(OUT,pre,dir,'preview.png'));
-  for(const [X,k,t,dir] of [[A,'swim','w','swimming'],[M,'run','r','marathon']])if(X)await shot(radar(L,k,T[t+'_h1'],pct(X.now.one),T[t+'_lab'],T[t+'_sub'].replace('{n}',X.n_now),[k]),path.join(OUT,pre,dir,'preview.png'));
+  await shot(radar(L,'judo',T.jd_h1,pct(D.now.one),T.one_big,best(D.judoka[0]),['judo']),path.join(OUT,pre,'judo','preview.png'));
+  if(F)await shot(radar(L,'floor',T.f_h1,pct(F.now.one),T.one_big,best(F.me,T.f_name),['floor']),path.join(OUT,pre,'floor','preview.png'));
+  if(W)await shot(radar(L,'sail',T.s_h1,pct(W.now.one),T.one_big,T.sp_sail_sub.replace('{w}',pct(W.w)).replace('{m}',pct(W.m)),['sail']),path.join(OUT,pre,'sailing','preview.png'));
+  for(const [X,k,t,dir] of [[G,'rg','rg','rhythmic'],[K,'keirin','k','cycling']])if(X)await shot(radar(L,k,T[t+'_h1'],pct(X.me.medal),T.one_big,t==='k'?best(X.me,T.k_name):T[t+'_sub'].replace('{g}',pct(X.me.gold)).replace('{f}',pct(X.me.final)),[k]),path.join(OUT,pre,dir,'preview.png'));
+  for(const [X,k,t,dir] of [[A,'swim','sw','swimming'],[M,'run','r','marathon']])if(X)await shot(radar(L,k,T[t+'_h1'],pct(X.now.one),T.one_big,best(X.people[0]),[k]),path.join(OUT,pre,dir,'preview.png'));
   for(const j of D.judoka)await shot(page(L,wname(T,L,j.w)+' · '+(j.wrl?T.rank.replace('{n}',j.wrl):T.unranked),L==='he'?j.he:j.en,pct(j.medal),T.j_medal,T.j_gold.replace('{p}',pct(j.gold)),Math.min(100,j.medal*100)),path.join(OUT,pre,'j',j.slug,'preview.png'))}
 console.log('share images:',n);await b.close()})()

@@ -7,7 +7,7 @@ import html, json, os, re, sys, time, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = 'https://globalkeirin.com'
-UA = {'User-Agent': 'olympic-radar-data/1.0 (+https://radar.yonatanback.com)'}
+UA = {'User-Agent': 'olympic-radar-data/1.0 (+https://israelolympicsradar.yonatanback.com)'}
 MEN = 329                                     # the site's id for men's races
 OUT = os.path.join(HERE, 'races.json')
 

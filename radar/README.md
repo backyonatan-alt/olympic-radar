@@ -1,7 +1,7 @@
-# Olympic Radar (רדאר אולימפי)
+# Israel Olympics Radar (הרדאר האולימפי של ישראל)
 
-A live forecast site for Israel's judo medals at Los Angeles 2028. Its own site on its own subdomain
-(radar.yonatanback.com), not a page of Data Stories. Hebrew at the root, English under `en/`.
+A live forecast site for Israel's medals at Los Angeles 2028, in seven sports. Its own site on its own subdomain
+(israelolympicsradar.yonatanback.com), not a page of Data Stories. Hebrew at the root, English under `en/`.
 
 **The live copy is the repo `backyonatan-alt/olympic-radar`** (`judo/` and `radar/` at its root, plus the nightly
 job in `.github/workflows/update.yml`). This folder is where it was built. Change the site there, and copy
@@ -67,3 +67,8 @@ and Chinese Taipei. On phones the weight cards drop the word "leader" so flag an
 `how_many()` in `build.py`: the chance of 0, 1, 2... medals from every medal chance on the radar, each on its own (no link between
 athletes). It is left out if the chances do not add up to the main number. The goal of 8 medals is from the Olympic Committee's strategic
 plan (one.co.il/Article/469941.html). The Paris figures (Lanir 5%, Paltchik 15%, 19 months before) are in `judo/REPORT.md`.
+
+## Name and address
+
+Called Olympic Radar at radar.yonatanback.com until 22 Dec 2026. Yonatan renamed it. The old address forwards to the same
+page on the new one, through a redirect rule in Cloudflare. Keep that rule: old links were shared.

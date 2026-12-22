@@ -7,7 +7,7 @@ import csv, datetime, html, json, os, re, sys, time, urllib.error, urllib.parse,
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT, RACES = os.path.join(HERE, 'results.csv'), os.path.join(HERE, 'races.csv')
-UA = {'User-Agent': 'olympic-radar-data/1.0 (https://radar.yonatanback.com) python-urllib'}
+UA = {'User-Agent': 'olympic-radar-data/1.0 (https://israelolympicsradar.yonatanback.com) python-urllib'}
 
 
 def page(title):

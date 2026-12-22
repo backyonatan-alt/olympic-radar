@@ -1,7 +1,7 @@
-# Olympic Radar (רדאר אולימפי)
+# Israel Olympics Radar (הרדאר האולימפי של ישראל)
 
-A live forecast of Israel's judo medals at Los Angeles 2028. Hebrew at the root, English under `/en/`.
-Site: https://radar.yonatanback.com
+A live forecast of Israel's medals at Los Angeles 2028, in seven sports. Hebrew at the root, English under `/en/`.
+Site: https://israelolympicsradar.yonatanback.com. The first address, radar.yonatanback.com, forwards here (Cloudflare redirect rule).
 
 - `judo/` is the engine: every senior IJF fight since 2012 (`raw/`), an Elo rating per judoka per weight,
   a simulation of the Olympic draw, a backtest on Tokyo and Paris. See `judo/README.md` and `judo/METHOD.md`.

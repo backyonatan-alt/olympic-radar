@@ -119,3 +119,16 @@ footer a{color:var(--blue)}
  .hide-s{display:none}
 }
 .fl{width:20px;height:15px;border-radius:2px;border:1px solid #b9c0cb;box-sizing:content-box;vertical-align:-3px;margin-inline:0 9px}
+/* main radar: one tile per sport */
+.sp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
+.sp a{border:1px solid var(--grid);border-radius:14px;padding:14px 15px;text-decoration:none;min-width:0;display:flex;flex-direction:column;gap:2px}
+.sp a:hover{border-color:var(--blue)}
+.sp b{font-size:16px}
+.sp .n{font:800 40px/1 Heebo,sans-serif;color:var(--blue);direction:ltr;text-align:start;margin:6px 0 4px}
+html[dir=rtl] .sp .n{text-align:right}
+.sp small{color:var(--sub);font-size:13px;line-height:1.4}
+.sp i{font-style:normal;color:var(--blue);font-weight:700;font-size:14px;margin-top:6px}
+.sc small.dt{display:block;color:var(--sub);font-size:12.5px}
+.lim{padding-inline-start:20px;color:var(--sub);font-size:15px}
+section h3{font-size:16px;margin:18px 0 4px}
+@media (max-width:480px){.sp .n{font-size:34px}}

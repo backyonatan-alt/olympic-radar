@@ -10,6 +10,8 @@ python3 judo/tidy.py
 python3 judo/odds.py
 python3 radar/radar_data.py
 python3 judo/audit.py        # stops here if our copy differs from the IJF's own fight lists
+python3 floor/fetch.py       # new floor scores from the FIG
+python3 floor/floor_data.py
 python3 radar/build.py $1
 NODE_PATH=$(npm root -g) node radar/og.js
 NODE_PATH=$(npm root -g) node radar/check.js

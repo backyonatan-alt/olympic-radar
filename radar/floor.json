@@ -1,0 +1,709 @@
+{
+ "as_of": "2026-12-22",
+ "last_event": {
+  "id": "17247",
+  "d": "2026-10-17",
+  "title": "54th Artistic Gymnastics World Championships",
+  "city": "Rotterdam",
+  "kind": "wch"
+ },
+ "events": {
+  "17041": {
+   "id": "17041",
+   "d": "2024-07-26",
+   "title": "Games of the XXXIII Olympiad",
+   "city": "Paris",
+   "kind": "og"
+  },
+  "17506": {
+   "id": "17506",
+   "d": "2024-10-04",
+   "title": "FIG World Challenge Cup 2024",
+   "city": "Szombathely",
+   "kind": "wcc"
+  },
+  "17869": {
+   "id": "17869",
+   "d": "2025-02-20",
+   "title": "FIG Apparatus World Cup 2025",
+   "city": "Cottbus",
+   "kind": "awc"
+  },
+  "17868": {
+   "id": "17868",
+   "d": "2025-03-06",
+   "title": "FIG Apparatus World Cup 2025",
+   "city": "Baku",
+   "kind": "awc"
+  },
+  "17842": {
+   "id": "17842",
+   "d": "2025-03-20",
+   "title": "FIG Apparatus World Cup 2025",
+   "city": "Antalya",
+   "kind": "awc"
+  },
+  "17867": {
+   "id": "17867",
+   "d": "2025-04-10",
+   "title": "FIG Apparatus World Cup 2025",
+   "city": "Osijek",
+   "kind": "awc"
+  },
+  "17843": {
+   "id": "17843",
+   "d": "2025-04-16",
+   "title": "FIG Apparatus World Cup 2025",
+   "city": "Doha",
+   "kind": "awc"
+  },
+  "17864": {
+   "id": "17864",
+   "d": "2025-04-25",
+   "title": "FIG Apparatus World Cup 2025",
+   "city": "Cairo",
+   "kind": "awc"
+  },
+  "17859": {
+   "id": "17859",
+   "d": "2025-05-08",
+   "title": "FIG World Challenge Cup 2025",
+   "city": "Varna",
+   "kind": "wcc"
+  },
+  "17865": {
+   "id": "17865",
+   "d": "2025-05-15",
+   "title": "FIG World Challenge Cup 2025",
+   "city": "Koper",
+   "kind": "wcc"
+  },
+  "17861": {
+   "id": "17861",
+   "d": "2025-05-26",
+   "title": "11th Senior European Championships",
+   "city": "Leipzig",
+   "kind": "ech"
+  },
+  "18097": {
+   "id": "18097",
+   "d": "2025-06-04",
+   "title": "56th Šalamunov memorial 2025",
+   "city": "Maribor",
+   "kind": "other"
+  },
+  "17845": {
+   "id": "17845",
+   "d": "2025-06-05",
+   "title": "12th Senior Asian Championships",
+   "city": "Jecheon",
+   "kind": "asc"
+  },
+  "18070": {
+   "id": "18070",
+   "d": "2025-06-12",
+   "title": "2025 Senior Pan American Championships",
+   "city": "Panama City",
+   "kind": "pac"
+  },
+  "17844": {
+   "id": "17844",
+   "d": "2025-06-18",
+   "title": "FIG World Challenge Cup 2025",
+   "city": "Tashkent",
+   "kind": "wcc"
+  },
+  "17746": {
+   "id": "17746",
+   "d": "2025-07-16",
+   "title": "32nd Summer FISU World University Games",
+   "city": "Rhine-Ruhr",
+   "kind": "uni"
+  },
+  "17873": {
+   "id": "17873",
+   "d": "2025-09-13",
+   "title": "FIG World Challenge Cup 2025",
+   "city": "Paris",
+   "kind": "wcc"
+  },
+  "18223": {
+   "id": "18223",
+   "d": "2025-09-18",
+   "title": "Pharaoh’s Cup 2025",
+   "city": "Cairo",
+   "kind": "other"
+  },
+  "17866": {
+   "id": "17866",
+   "d": "2025-09-26",
+   "title": "FIG World Challenge Cup 2025",
+   "city": "Szombathely",
+   "kind": "wcc"
+  },
+  "17810": {
+   "id": "17810",
+   "d": "2025-10-19",
+   "title": "53rd FIG Artistic Gymnastics World Championships",
+   "city": "Jakarta",
+   "kind": "wch"
+  },
+  "18421": {
+   "id": "18421",
+   "d": "2025-11-07",
+   "title": "Senior South American Championship",
+   "city": "Medelliin",
+   "kind": "sac"
+  },
+  "17934": {
+   "id": "17934",
+   "d": "2026-02-19",
+   "title": "FIG Apparatus World Cup 2026",
+   "city": "Cottbus",
+   "kind": "awc"
+  },
+  "17935": {
+   "id": "17935",
+   "d": "2026-03-05",
+   "title": "FIG Apparatus World Cup 2026",
+   "city": "Baku",
+   "kind": "awc"
+  },
+  "17936": {
+   "id": "17936",
+   "d": "2026-03-12",
+   "title": "FIG Apparatus World Cup 2026",
+   "city": "Antalya",
+   "kind": "awc"
+  },
+  "17939": {
+   "id": "17939",
+   "d": "2026-04-03",
+   "title": "FIG Apparatus World Cup 2026",
+   "city": "Cairo",
+   "kind": "awc"
+  },
+  "17937": {
+   "id": "17937",
+   "d": "2026-04-09",
+   "title": "FIG Apparatus World Cup 2026",
+   "city": "Osijek",
+   "kind": "awc"
+  },
+  "18377": {
+   "id": "18377",
+   "d": "2026-04-21",
+   "title": "19th Senior African Artistic Championships",
+   "city": "Yaounde",
+   "kind": "afc"
+  },
+  "18226": {
+   "id": "18226",
+   "d": "2026-05-07",
+   "title": "FIG World Challenge Cup 2026",
+   "city": "Varna",
+   "kind": "wcc"
+  },
+  "18291": {
+   "id": "18291",
+   "d": "2026-05-21",
+   "title": "FIG World Challenge Cup 2026",
+   "city": "Tashkent",
+   "kind": "wcc"
+  },
+  "18293": {
+   "id": "18293",
+   "d": "2026-05-28",
+   "title": "FIG World Challenge Cup 2026",
+   "city": "Koper",
+   "kind": "wcc"
+  },
+  "18533": {
+   "id": "18533",
+   "d": "2026-06-17",
+   "title": "2026 Senior Pan American Championships",
+   "city": "Rio De Janeiro",
+   "kind": "pac"
+  },
+  "18565": {
+   "id": "18565",
+   "d": "2026-06-18",
+   "title": "Senior Asian Championships 2026",
+   "city": "Zunyi",
+   "kind": "asc"
+  },
+  "18708": {
+   "id": "18708",
+   "d": "2026-09-13",
+   "title": "XIII Juegos Suramericanos - Santa Fe 2026",
+   "city": "Rosario Santa Fe",
+   "kind": "sag"
+  },
+  "18241": {
+   "id": "18241",
+   "d": "2026-09-18",
+   "title": "FIG World Challenge Cup 2026",
+   "city": "Szombathely",
+   "kind": "wcc"
+  },
+  "18608": {
+   "id": "18608",
+   "d": "2026-09-21",
+   "title": "20th Asian Games Aichi-Nagoya 2026",
+   "city": "Nagoya",
+   "kind": "asg"
+  },
+  "18305": {
+   "id": "18305",
+   "d": "2026-09-26",
+   "title": "FIG World Challenge Cup 2026",
+   "city": "Paris",
+   "kind": "wcc"
+  },
+  "17247": {
+   "id": "17247",
+   "d": "2026-10-17",
+   "title": "54th Artistic Gymnastics World Championships",
+   "city": "Rotterdam",
+   "kind": "wch"
+  }
+ },
+ "now": {
+  "exp": 0.3661,
+  "one": 0.3586
+ },
+ "me": {
+  "gid": "37118",
+  "name": "Artem DOLGOPYAT",
+  "nat": "ISR",
+  "medal": 0.3442,
+  "final": 0.5382,
+  "gold": 0.1293,
+  "score": 14.15,
+  "n": 24,
+  "place": 2
+ },
+ "board": [
+  {
+   "gid": "62012",
+   "name": "Jake JARMAN",
+   "nat": "GBR",
+   "medal": 0.3699,
+   "final": 0.5572,
+   "gold": 0.1418,
+   "score": 14.19,
+   "n": 10
+  },
+  {
+   "gid": "37118",
+   "name": "Artem DOLGOPYAT",
+   "nat": "ISR",
+   "medal": 0.3442,
+   "final": 0.5382,
+   "gold": 0.1293,
+   "score": 14.15,
+   "n": 24,
+   "place": 2
+  },
+  {
+   "gid": "41146",
+   "name": "Carlos Edriel YULO",
+   "nat": "PHI",
+   "medal": 0.3303,
+   "final": 0.5367,
+   "gold": 0.1452,
+   "score": 14.16,
+   "n": 17
+  },
+  {
+   "gid": "68655",
+   "name": "Shoma TSUKIYAMA",
+   "nat": "JPN",
+   "medal": 0.2291,
+   "final": 0.4261,
+   "gold": 0.0739,
+   "score": 14.02,
+   "n": 4
+  },
+  {
+   "gid": "106507",
+   "name": "Arsenii DUKHNO",
+   "nat": "RUS",
+   "medal": 0.1759,
+   "final": 0.3765,
+   "gold": 0.06,
+   "score": 13.93,
+   "n": 4
+  },
+  {
+   "gid": "76676",
+   "name": "Luke WHITEHOUSE",
+   "nat": "GBR",
+   "medal": 0.1624,
+   "final": 0.3484,
+   "gold": 0.0568,
+   "score": 13.9,
+   "n": 14
+  },
+  {
+   "gid": "41065",
+   "name": "Milad KARIMI",
+   "nat": "KAZ",
+   "medal": 0.1254,
+   "final": 0.3269,
+   "gold": 0.0611,
+   "score": 13.66,
+   "n": 30
+  },
+  {
+   "gid": "73376",
+   "name": "Sunghyun RYU",
+   "nat": "KOR",
+   "medal": 0.1163,
+   "final": 0.2888,
+   "gold": 0.0262,
+   "score": 13.86,
+   "n": 13
+  },
+  {
+   "gid": "89229",
+   "name": "Harry HEPWORTH",
+   "nat": "GBR",
+   "medal": 0.1117,
+   "final": 0.2782,
+   "gold": 0.0304,
+   "score": 13.82,
+   "n": 13
+  },
+  {
+   "gid": "77881",
+   "name": "Frederick RICHARD",
+   "nat": "USA",
+   "medal": 0.1109,
+   "final": 0.2997,
+   "gold": 0.0388,
+   "score": 13.76,
+   "n": 5
+  },
+  {
+   "gid": "54796",
+   "name": "Yahor SHARAMKOU",
+   "nat": "BLR",
+   "medal": 0.0973,
+   "final": 0.28,
+   "gold": 0.0351,
+   "score": 13.7,
+   "n": 22
+  },
+  {
+   "gid": "58869",
+   "name": "Ryosuke DOI",
+   "nat": "JPN",
+   "medal": 0.0796,
+   "final": 0.2386,
+   "gold": 0.0211,
+   "score": 13.71,
+   "n": 2
+  }
+ ],
+ "trend": [
+  {
+   "d": "2024-07-30",
+   "e": "17041",
+   "medal": 0.2739,
+   "exp": 0.2739
+  },
+  {
+   "d": "2024-10-08",
+   "e": "17506",
+   "medal": 0.283,
+   "exp": 0.283
+  },
+  {
+   "d": "2025-02-24",
+   "e": "17869",
+   "medal": 0.2878,
+   "exp": 0.2878
+  },
+  {
+   "d": "2025-03-10",
+   "e": "17868",
+   "medal": 0.2886,
+   "exp": 0.2886
+  },
+  {
+   "d": "2025-03-24",
+   "e": "17842",
+   "medal": 0.2816,
+   "exp": 0.2816
+  },
+  {
+   "d": "2025-04-14",
+   "e": "17867",
+   "medal": 0.3078,
+   "exp": 0.3078
+  },
+  {
+   "d": "2025-04-20",
+   "e": "17843",
+   "medal": 0.3038,
+   "exp": 0.3038
+  },
+  {
+   "d": "2025-04-29",
+   "e": "17864",
+   "medal": 0.305,
+   "exp": 0.305
+  },
+  {
+   "d": "2025-05-12",
+   "e": "17859",
+   "medal": 0.3021,
+   "exp": 0.3021
+  },
+  {
+   "d": "2025-05-19",
+   "e": "17865",
+   "medal": 0.3079,
+   "exp": 0.3079
+  },
+  {
+   "d": "2025-05-30",
+   "e": "17861",
+   "medal": 0.2586,
+   "exp": 0.2586
+  },
+  {
+   "d": "2025-06-08",
+   "e": "18097",
+   "medal": 0.2539,
+   "exp": 0.2539
+  },
+  {
+   "d": "2025-06-09",
+   "e": "17845",
+   "medal": 0.2577,
+   "exp": 0.2577
+  },
+  {
+   "d": "2025-06-16",
+   "e": "18070",
+   "medal": 0.2464,
+   "exp": 0.2464
+  },
+  {
+   "d": "2025-06-22",
+   "e": "17844",
+   "medal": 0.245,
+   "exp": 0.245
+  },
+  {
+   "d": "2025-07-20",
+   "e": "17746",
+   "medal": 0.2323,
+   "exp": 0.2323
+  },
+  {
+   "d": "2025-09-17",
+   "e": "17873",
+   "medal": 0.2554,
+   "exp": 0.2554
+  },
+  {
+   "d": "2025-09-22",
+   "e": "18223",
+   "medal": 0.3051,
+   "exp": 0.3051
+  },
+  {
+   "d": "2025-09-30",
+   "e": "17866",
+   "medal": 0.3005,
+   "exp": 0.3005
+  },
+  {
+   "d": "2025-10-23",
+   "e": "17810",
+   "medal": 0.2996,
+   "exp": 0.2996
+  },
+  {
+   "d": "2025-11-11",
+   "e": "18421",
+   "medal": 0.2995,
+   "exp": 0.2995
+  },
+  {
+   "d": "2026-02-23",
+   "e": "17934",
+   "medal": 0.3859,
+   "exp": 0.4073
+  },
+  {
+   "d": "2026-03-09",
+   "e": "17935",
+   "medal": 0.366,
+   "exp": 0.3832
+  },
+  {
+   "d": "2026-03-16",
+   "e": "17936",
+   "medal": 0.3736,
+   "exp": 0.3906
+  },
+  {
+   "d": "2026-04-07",
+   "e": "17939",
+   "medal": 0.3481,
+   "exp": 0.3646
+  },
+  {
+   "d": "2026-04-13",
+   "e": "17937",
+   "medal": 0.3689,
+   "exp": 0.4241
+  },
+  {
+   "d": "2026-04-25",
+   "e": "18377",
+   "medal": 0.3691,
+   "exp": 0.4217
+  },
+  {
+   "d": "2026-05-11",
+   "e": "18226",
+   "medal": 0.3691,
+   "exp": 0.4234
+  },
+  {
+   "d": "2026-05-25",
+   "e": "18291",
+   "medal": 0.3704,
+   "exp": 0.4239
+  },
+  {
+   "d": "2026-06-01",
+   "e": "18293",
+   "medal": 0.3771,
+   "exp": 0.4094
+  },
+  {
+   "d": "2026-06-21",
+   "e": "18533",
+   "medal": 0.3335,
+   "exp": 0.3658
+  },
+  {
+   "d": "2026-06-22",
+   "e": "18565",
+   "medal": 0.3295,
+   "exp": 0.3583
+  },
+  {
+   "d": "2026-09-17",
+   "e": "18708",
+   "medal": 0.3335,
+   "exp": 0.3606
+  },
+  {
+   "d": "2026-09-22",
+   "e": "18241",
+   "medal": 0.313,
+   "exp": 0.3386
+  },
+  {
+   "d": "2026-09-25",
+   "e": "18608",
+   "medal": 0.3137,
+   "exp": 0.3392
+  },
+  {
+   "d": "2026-09-30",
+   "e": "18305",
+   "medal": 0.3355,
+   "exp": 0.3544
+  },
+  {
+   "d": "2026-10-21",
+   "e": "17247",
+   "medal": 0.3414,
+   "exp": 0.3626
+  }
+ ],
+ "scores": [
+  {
+   "e": "17041",
+   "d": "2024-07-26",
+   "q": 14.466,
+   "qr": 7,
+   "f": 14.966,
+   "fr": 2
+  },
+  {
+   "e": "17867",
+   "d": "2025-04-10",
+   "q": 14.166,
+   "qr": 1,
+   "f": 14.133,
+   "fr": 1
+  },
+  {
+   "e": "17861",
+   "d": "2025-05-26",
+   "q": 14.4,
+   "qr": 2,
+   "f": 12.633,
+   "fr": 7
+  },
+  {
+   "e": "17873",
+   "d": "2025-09-13",
+   "q": 14.433,
+   "qr": 1,
+   "f": 14.466,
+   "fr": 1
+  },
+  {
+   "e": "17866",
+   "d": "2025-09-26",
+   "q": 14.5,
+   "qr": 1,
+   "f": 13.2,
+   "fr": 3
+  },
+  {
+   "e": "17934",
+   "d": "2026-02-19",
+   "q": 14.566,
+   "qr": 1,
+   "f": 14.5,
+   "fr": 1
+  },
+  {
+   "e": "17937",
+   "d": "2026-04-09",
+   "q": 14.133,
+   "qr": 4,
+   "f": 14.5,
+   "fr": 1
+  },
+  {
+   "e": "18305",
+   "d": "2026-09-26",
+   "q": 14.066,
+   "qr": 1,
+   "f": 14.5,
+   "fr": 1
+  },
+  {
+   "e": "17247",
+   "d": "2026-10-17",
+   "q": 14.3,
+   "qr": 3,
+   "f": 14.466,
+   "fr": 3
+  }
+ ],
+ "n_scores": 8273,
+ "n_events": 161
+}

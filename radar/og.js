@@ -6,10 +6,10 @@ const OUT=path.join(__dirname,'out'),pct=x=>Math.round(x*100)+'%';
 const FP=path.join(__dirname,'floor.json'),F=fs.existsSync(FP)?JSON.parse(fs.readFileSync(FP)):null;
 // the main radar's number: every sport added up
 const WP=path.join(__dirname,'sail.json'),W=fs.existsSync(WP)?JSON.parse(fs.readFileSync(WP)):null;
-const J=f=>{const q=path.join(__dirname,f);return fs.existsSync(q)?JSON.parse(fs.readFileSync(q)):null},G=J('rhythmic.json'),K=J('keirin.json'),A=J('swim.json'),M=J('marathon.json'),N=J('team.json');
+const J=f=>{const q=path.join(__dirname,f);return fs.existsSync(q)?JSON.parse(fs.readFileSync(q)):null},G=J('rhythmic.json'),K=J('keirin.json'),A=J('swim.json'),M=J('marathon.json'),X4=[['bv','beach','beach-volleyball','beach.json'],['lx','lax','lacrosse','lacrosse.json'],['hj','high','high-jump','highjump.json'],['jp','horse','show-jumping','jumping.json']].map(a=>[...a.slice(0,3),J(a[3])]).filter(a=>a[3]),N=J('team.json');
 // the mixed team counts inside judo
 if(N){D.now.one=1-(1-D.now.one)*(1-N.now.one);D.now.exp+=N.now.exp}
-const TOT=[D,F,G,W,K,A,M].filter(Boolean).reduce((a,s)=>({exp:a.exp+s.now.exp,one:1-(1-a.one)*(1-s.now.one)}),{exp:0,one:0});
+const TOT=[D,F,G,W,K,A,M,...X4.map(a=>a[3])].filter(Boolean).reduce((a,s)=>({exp:a.exp+s.now.exp,one:1-(1-a.one)*(1-s.now.one)}),{exp:0,one:0});
 function wname(T,L,w){const men=['-60','-66','-73','-81','-90','-100','+100'].includes(w);
   const t=T[w[0]==='+'?'over':'upto'].replace('{n}',w.slice(1)),g=T[men?'men':'women'];return L==='he'?g+', '+t:g+' '+t}
 function page(L,kick,h,big,lab,sub,fill){const T=S[L];return `<!doctype html><html lang="${L}" dir="${L==='he'?'rtl':'ltr'}"><head><meta charset="utf-8">
@@ -27,17 +27,17 @@ h1{font:700 ${h.length>44?50:58}px/1.15 "IBM Plex Sans Hebrew","IBM Plex Sans",s
 ${kick?`<div class="k">${kick}</div>`:''}<h1>${h}</h1><div class="h"><div class="b">${big}</div><div class="s"><b>${lab}</b><span>${sub}</span></div></div>
 ${fill==null?'':`<div class="m"><i style="width:${fill}%"></i></div>`}</div></body></html>`}
 const art=k=>fs.readFileSync(path.join(__dirname,'art',k+'.svg'),'utf8');
-const COL={main:['#1d5fb4','#edf3fa'],judo:['#1b7a4b','#e8f3ec'],floor:['#c2560c','#fbeee4'],sail:['#7a3fb0','#f2ebf9'],rg:['#b3246b','#fbeaf2'],keirin:['#8a6400','#f7f0dc'],swim:['#0b7487','#e4f3f6'],run:['#47566b','#eceff4']};
+const COL={main:['#1d5fb4','#edf3fa'],judo:['#1b7a4b','#e8f3ec'],floor:['#c2560c','#fbeee4'],sail:['#7a3fb0','#f2ebf9'],rg:['#b3246b','#fbeaf2'],keirin:['#8a6400','#f7f0dc'],swim:['#0b7487','#e4f3f6'],run:['#47566b','#eceff4'],beach:['#c03a3a','#fbecea'],lax:['#4a46b8','#eeeefa'],high:['#5e7212','#f1f4e0'],horse:['#7b4a2d','#f6eee8']};
 // A radar's own image: the question, the number and the picture of its sport. The main one shows every sport and the top names.
 function radar(L,k,h,big,lab,sub,arts,names){const T=S[L],[c,t]=COL[k];return `<!doctype html><html lang="${L}" dir="${L==='he'?'rtl':'ltr'}"><head><meta charset="utf-8">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;700;800&family=IBM+Plex+Sans+Hebrew:wght@700&family=IBM+Plex+Sans:wght@700&display=swap">
 <style>body{margin:0;width:1200px;height:630px;background:${t};color:#14181f;font-family:Heebo,sans-serif;overflow:hidden;position:relative}
 .top{position:absolute;top:44px;inset-inline-start:64px;display:flex;align-items:center;gap:14px;font:700 30px "IBM Plex Sans Hebrew","IBM Plex Sans",sans-serif}
 .top i{width:16px;height:16px;border-radius:50%;background:${c}}.top span{color:#5b6270;font:400 24px Heebo;margin-inline-start:10px}
-h1{position:absolute;top:104px;inset-inline:64px;font:700 ${!names||h.length>48?50:56}px/1.14 "IBM Plex Sans Hebrew","IBM Plex Sans",sans-serif;margin:0;text-wrap:balance}
-.n{position:absolute;bottom:${names?150:62}px;inset-inline-start:64px}.b{font:800 ${names&&h.length>48?140:170}px/.8 Heebo;color:${c};letter-spacing:-.03em;direction:ltr;text-align:${L==='he'?'right':'left'}}
+h1{position:absolute;top:104px;inset-inline:64px;font:700 ${!names||h.length>44?50:56}px/1.14 "IBM Plex Sans Hebrew","IBM Plex Sans",sans-serif;margin:0;text-wrap:balance}
+.n{position:absolute;bottom:${names?150:62}px;inset-inline-start:64px}.b{font:800 ${names&&h.length>44?140:170}px/.8 Heebo;color:${c};letter-spacing:-.03em;direction:ltr;text-align:${L==='he'?'right':'left'}}
 .s{margin-top:30px}.s b{display:block;font-size:36px;font-weight:800;line-height:1.2}.s span{font-size:27px;color:#5b6270}
-.a{position:absolute;bottom:${names?112:40}px;inset-inline-end:48px;display:flex;flex-wrap:wrap;justify-content:center;width:${arts.length>5?620:arts.length>3?570:'auto'}${arts.length>3?'px':''}}.a svg{width:${[460,330,218,190,190,152,152][arts.length-1]}px;display:block}
+.a{position:absolute;bottom:${names?112:40}px;inset-inline-end:48px;display:flex;flex-wrap:wrap;justify-content:center;width:${arts.length>7?560:arts.length>5?620:arts.length>3?570:'auto'}${arts.length>3?'px':''}}.a svg{width:${([460,330,218,190,190,152,152][arts.length-1]||(arts.length>9?128:148))}px;display:block}
 .c{position:absolute;bottom:0;left:0;right:0;height:88px;background:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 64px;font-size:27px;font-weight:700}
 .c b{font-weight:800;margin-inline-start:12px}</style></head><body><div class="top"><i></i>${T.brand}<span>${T.ctx_home}</span></div><h1>${h}</h1>
 <div class="n"><div class="b">${big}</div><div class="s"><b>${lab}</b><span>${sub}</span></div></div><div class="a">${arts.map(art).join('')}</div>
@@ -47,8 +47,8 @@ async function shot(html,file){await p.setContent(html,{waitUntil:'networkidle'}
   fs.mkdirSync(path.dirname(file),{recursive:true});await p.screenshot({path:file});n++}
 for(const L of ['he','en']){const T=S[L],pre=L==='he'?'':'en/';
   const names=D.judoka.filter(j=>j.no1).map(j=>[L==='he'?j.he:j.en,j.medal,'judo']).concat(F?[[T.f_name,F.me.medal,'floor']]:[],G?[[T.rg_name,G.me.medal,'rg']]:[],K?[[T.k_name,K.me.medal,'keirin']]:[],W?['W','M'].map(g=>{const [a,b]=W.sailors.filter(s=>s.g===g),n=s=>L==='he'?s.he:s.en;return [b&&a.medal-b.medal<.05?T.cand_or.replace('{a}',n(a)).replace('{b}',n(b)):n(a),a.medal,'sail']}):[]).sort((a,b)=>b[1]-a[1]).slice(0,3);
-  await shot(radar(L,'main',T.h1,TOT.exp.toFixed(1),T.exp_lab,T.one_lab.replace('{p}',pct(TOT.one)),['judo',F&&'floor',G&&'rg',W&&'sail',K&&'keirin',A&&'swim',M&&'run'].filter(Boolean),names),path.join(OUT,pre,'preview.png'));
-  for(const [X,k,t,dir] of [[D,'judo','jd','judo'],[F,'floor','f','floor'],[W,'sail','s','sailing'],[G,'rg','rg','rhythmic'],[K,'keirin','k','cycling'],[A,'swim','sw','swimming'],[M,'run','r','marathon']])
+  await shot(radar(L,'main',T.h1,TOT.exp.toFixed(1),T.exp_lab,T.one_lab.replace('{p}',pct(TOT.one)),['judo',F&&'floor',G&&'rg',W&&'sail',K&&'keirin',A&&'swim',M&&'run',...X4.map(a=>a[1])].filter(Boolean),names),path.join(OUT,pre,'preview.png'));
+  for(const [X,k,t,dir] of [[D,'judo','jd','judo'],[F,'floor','f','floor'],[W,'sail','s','sailing'],[G,'rg','rg','rhythmic'],[K,'keirin','k','cycling'],[A,'swim','sw','swimming'],[M,'run','r','marathon'],...X4.map(([t,k,dir,X])=>[X,k,t,dir])])
     if(X)await shot(radar(L,k,T[t+'_h1'],X.now.exp.toFixed(X.now.exp<.095?2:1),T.exp_lab,T.one_lab.replace('{p}',pct(X.now.one)),[k]),path.join(OUT,pre,dir,'preview.png'));
   for(const j of D.judoka)await shot(page(L,wname(T,L,j.w)+' · '+(j.wrl?T.rank.replace('{n}',j.wrl):T.unranked),L==='he'?j.he:j.en,pct(j.medal),T.j_medal,T.j_gold.replace('{p}',pct(j.gold)),Math.min(100,j.medal*100)),path.join(OUT,pre,'j',j.slug,'preview.png'))}
 console.log('share images:',n);await b.close()})()

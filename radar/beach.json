@@ -1,0 +1,826 @@
+{
+ "as_of": "2026-12-23",
+ "last_event": {
+  "d": "2026-12-13",
+  "label": {
+   "he": "סבב העילית איטפמה 2026",
+   "en": "Itapema Elite 2026"
+  }
+ },
+ "people": [
+  {
+   "he": "אלעזר וקוזמיצוב",
+   "en": "Elazar and Cuzmiciov",
+   "medal": 0.0774
+  }
+ ],
+ "news": {
+  "d": "2026-12-13",
+  "label": {
+   "he": "סבב העילית איטפמה 2026",
+   "en": "Itapema Elite 2026"
+  },
+  "res": {
+   "he": "ארד",
+   "en": "Bronze"
+  },
+  "m0": 0.0302,
+  "m1": 0.0838
+ },
+ "now": {
+  "exp": 0.0774,
+  "one": 0.0774
+ },
+ "me": {
+  "name": "Elazar/Cuzmiciov",
+  "nat": "ISR",
+  "me": true,
+  "place": 11,
+  "los": 0.8719,
+  "medal": 0.0774,
+  "gold": 0.0185,
+  "label": {
+   "he": "אלעזר וקוזמיצוב",
+   "en": "Elazar and Cuzmiciov"
+  }
+ },
+ "board": [
+  {
+   "name": "Mol/Sørum",
+   "nat": "NOR",
+   "me": false,
+   "place": 1,
+   "los": 0.9998,
+   "medal": 0.4618,
+   "gold": 0.2368
+  },
+  {
+   "name": "Hölting Nilsson/Andersson",
+   "nat": "SWE",
+   "me": false,
+   "place": 2,
+   "los": 0.9992,
+   "medal": 0.3684,
+   "gold": 0.1617
+  },
+  {
+   "name": "Åhman/Hellvig",
+   "nat": "SWE",
+   "me": false,
+   "place": 3,
+   "los": 0.9973,
+   "medal": 0.2921,
+   "gold": 0.1087
+  },
+  {
+   "name": "Cherif/Ahmed",
+   "nat": "QAT",
+   "me": false,
+   "place": 4,
+   "los": 0.9973,
+   "medal": 0.2898,
+   "gold": 0.1115
+  },
+  {
+   "name": "Plavins/Fokerots",
+   "nat": "LAT",
+   "me": false,
+   "place": 5,
+   "los": 0.9847,
+   "medal": 0.1877,
+   "gold": 0.0593
+  },
+  {
+   "name": "Rotar/Gauthier-Rat",
+   "nat": "FRA",
+   "me": false,
+   "place": 6,
+   "los": 0.9693,
+   "medal": 0.1817,
+   "gold": 0.0557
+  },
+  {
+   "name": "van de Velde/de Groot",
+   "nat": "NED",
+   "me": false,
+   "place": 7,
+   "los": 0.9392,
+   "medal": 0.128,
+   "gold": 0.0353
+  },
+  {
+   "name": "Andre/Renato",
+   "nat": "BRA",
+   "me": false,
+   "place": 8,
+   "los": 0.8569,
+   "medal": 0.0947,
+   "gold": 0.0245
+  },
+  {
+   "name": "Perusic/Sedlak",
+   "nat": "CZE",
+   "me": false,
+   "place": 9,
+   "los": 0.8714,
+   "medal": 0.0852,
+   "gold": 0.0207
+  },
+  {
+   "name": "Daubas/Aye",
+   "nat": "FRA",
+   "me": false,
+   "place": 10,
+   "los": 0.842,
+   "medal": 0.0849,
+   "gold": 0.02
+  },
+  {
+   "name": "Elazar/Cuzmiciov",
+   "nat": "ISR",
+   "me": true,
+   "place": 11,
+   "los": 0.8719,
+   "medal": 0.0774,
+   "gold": 0.0185,
+   "label": {
+    "he": "אלעזר וקוזמיצוב",
+    "en": "Elazar and Cuzmiciov"
+   }
+  },
+  {
+   "name": "Boermans/Brouwer",
+   "nat": "NED",
+   "me": false,
+   "place": 12,
+   "los": 0.8226,
+   "medal": 0.0706,
+   "gold": 0.0151
+  }
+ ],
+ "trend": [
+  {
+   "d": "2024-08-10",
+   "label": {
+    "he": "אולימפיאדת פריז",
+    "en": "Paris Olympics"
+   },
+   "e": null,
+   "medal": 0.0,
+   "exp": 0.0
+  },
+  {
+   "d": "2024-08-31",
+   "label": {
+    "he": "פיוצ׳רס ורשה 2024",
+    "en": "Warsaw Futures 2024"
+   },
+   "e": "7735",
+   "medal": 0.0,
+   "exp": 0.0
+  },
+  {
+   "d": "2025-03-19",
+   "label": {
+    "he": "צ׳לנג׳ יוקטן 2025",
+    "en": "Yucatan Challenge 2025"
+   },
+   "e": "8219",
+   "medal": 0.0008,
+   "exp": 0.0008
+  },
+  {
+   "d": "2025-04-11",
+   "label": {
+    "he": "פיוצ׳רס סונגקלה 2025",
+    "en": "Songkhla Futures 2025"
+   },
+   "e": "8198",
+   "medal": 0.0037,
+   "exp": 0.0037
+  },
+  {
+   "d": "2025-05-04",
+   "label": {
+    "he": "פיוצ׳רס נובאלי 2025",
+    "en": "Nuvali Futures 2025"
+   },
+   "e": "8268",
+   "medal": 0.003,
+   "exp": 0.003
+  },
+  {
+   "d": "2025-05-17",
+   "label": {
+    "he": "צ׳לנג׳ שיאמן 2025",
+    "en": "Xiamen Challenge 2025"
+   },
+   "e": "8224",
+   "medal": 0.0057,
+   "exp": 0.0057
+  },
+  {
+   "d": "2025-06-08",
+   "label": {
+    "he": "פיוצ׳רס קרקוב 2025",
+    "en": "Krakow Futures 2025"
+   },
+   "e": "8262",
+   "medal": 0.0067,
+   "exp": 0.0067
+  },
+  {
+   "d": "2025-06-28",
+   "label": {
+    "he": "צ׳לנג׳ ורמיה-מזוריה 2025",
+    "en": "Warmia Mazury Challenge 2025"
+   },
+   "e": "8227",
+   "medal": 0.0092,
+   "exp": 0.0092
+  },
+  {
+   "d": "2025-08-01",
+   "label": {
+    "he": "אליפות אירופה 2025",
+    "en": "European Championships 2025"
+   },
+   "e": "8478",
+   "medal": 0.016,
+   "exp": 0.016
+  },
+  {
+   "d": "2025-08-09",
+   "label": {
+    "he": "צ׳לנג׳ באדן 2025",
+    "en": "Baden Challenge 2025"
+   },
+   "e": "8370",
+   "medal": 0.0123,
+   "exp": 0.0123
+  },
+  {
+   "d": "2025-08-27",
+   "label": {
+    "he": "סבב העילית המבורג 2025",
+    "en": "Hamburg Elite 2025"
+   },
+   "e": "8239",
+   "medal": 0.007,
+   "exp": 0.007
+  },
+  {
+   "d": "2025-09-17",
+   "label": {
+    "he": "סבב העילית ז׳ואאו פסואה 2025",
+    "en": "João Pessoa Elite 2025"
+   },
+   "e": "8242",
+   "medal": 0.0057,
+   "exp": 0.0057
+  },
+  {
+   "d": "2025-09-25",
+   "label": {
+    "he": "סבב העילית ריו דה ז׳ניירו 2025",
+    "en": "Rio de Janeiro Elite 2025"
+   },
+   "e": "8244",
+   "medal": 0.0047,
+   "exp": 0.0047
+  },
+  {
+   "d": "2025-10-03",
+   "label": {
+    "he": "צ׳לנג׳ ורקרוס 2025",
+    "en": "Veracruz Challenge 2025"
+   },
+   "e": "8220",
+   "medal": 0.0065,
+   "exp": 0.0065
+  },
+  {
+   "d": "2025-10-18",
+   "label": {
+    "he": "צ׳לנג׳ נובאלי 2025",
+    "en": "Nuvali Challenge 2025"
+   },
+   "e": "8228",
+   "medal": 0.0035,
+   "exp": 0.0035
+  },
+  {
+   "d": "2026-03-08",
+   "label": {
+    "he": "צ׳לנג׳ בהובנשוואר 2026",
+    "en": "Bhubaneswar Challenge 2026"
+   },
+   "e": "8960",
+   "medal": 0.0032,
+   "exp": 0.0032
+  },
+  {
+   "d": "2026-03-20",
+   "label": {
+    "he": "צ׳לנג׳ טלשקלה 2026",
+    "en": "Tlaxcala Challenge 2026"
+   },
+   "e": "8964",
+   "medal": 0.003,
+   "exp": 0.003
+  },
+  {
+   "d": "2026-03-29",
+   "label": {
+    "he": "צ׳לנג׳ נאיארית 2026",
+    "en": "Nayarit Challenge 2026"
+   },
+   "e": "8966",
+   "medal": 0.0067,
+   "exp": 0.0067
+  },
+  {
+   "d": "2026-05-17",
+   "label": {
+    "he": "צ׳לנג׳ שיאמן 2026",
+    "en": "Xiamen Challenge 2026"
+   },
+   "e": "8972",
+   "medal": 0.0195,
+   "exp": 0.0195
+  },
+  {
+   "d": "2026-05-23",
+   "label": {
+    "he": "צ׳לנג׳ נובאלי 2026",
+    "en": "Nuvali Challenge 2026"
+   },
+   "e": "9060",
+   "medal": 0.0235,
+   "exp": 0.0235
+  },
+  {
+   "d": "2026-07-04",
+   "label": {
+    "he": "סבב העילית גשטאד 2026",
+    "en": "Gstaad Elite 2026"
+   },
+   "e": "8978",
+   "medal": 0.0315,
+   "exp": 0.0315
+  },
+  {
+   "d": "2026-07-17",
+   "label": {
+    "he": "גביע האומות האירופי 2026",
+    "en": "European Nations Cup 2026"
+   },
+   "e": "8930",
+   "medal": 0.0403,
+   "exp": 0.0403
+  },
+  {
+   "d": "2026-08-01",
+   "label": {
+    "he": "סבב העילית ריו דה ז׳ניירו 2026",
+    "en": "Rio de Janeiro Elite 2026"
+   },
+   "e": "9058",
+   "medal": 0.0215,
+   "exp": 0.0215
+  },
+  {
+   "d": "2026-08-14",
+   "label": {
+    "he": "אליפות אירופה 2026",
+    "en": "European Championships 2026"
+   },
+   "e": "8938",
+   "medal": 0.0302,
+   "exp": 0.0302
+  },
+  {
+   "d": "2026-12-13",
+   "label": {
+    "he": "סבב העילית איטפמה 2026",
+    "en": "Itapema Elite 2026"
+   },
+   "e": "9582",
+   "medal": 0.0838,
+   "exp": 0.0838
+  }
+ ],
+ "results": [
+  {
+   "name": "BPT Futures Warsaw",
+   "type": "fut",
+   "d": "2024-08-31",
+   "w": 2,
+   "l": 1,
+   "stage": "qf",
+   "label": {
+    "he": "פיוצ׳רס ורשה 2024",
+    "en": "Warsaw Futures 2024"
+   }
+  },
+  {
+   "name": "BPT Challenge Yucatan",
+   "type": "chal",
+   "d": "2025-03-19",
+   "w": 1,
+   "l": 1,
+   "stage": "pool",
+   "label": {
+    "he": "צ׳לנג׳ יוקטן 2025",
+    "en": "Yucatan Challenge 2025"
+   }
+  },
+  {
+   "name": "BPT Futures Songkhla",
+   "type": "fut",
+   "d": "2025-04-11",
+   "w": 5,
+   "l": 0,
+   "stage": "gold",
+   "label": {
+    "he": "פיוצ׳רס סונגקלה 2025",
+    "en": "Songkhla Futures 2025"
+   }
+  },
+  {
+   "name": "BPT Futures Nuvali",
+   "type": "fut",
+   "d": "2025-05-04",
+   "w": 4,
+   "l": 1,
+   "stage": "silver",
+   "label": {
+    "he": "פיוצ׳רס נובאלי 2025",
+    "en": "Nuvali Futures 2025"
+   }
+  },
+  {
+   "name": "BPT Challenge Xiamen",
+   "type": "chal",
+   "d": "2025-05-17",
+   "w": 5,
+   "l": 2,
+   "stage": "qf",
+   "label": {
+    "he": "צ׳לנג׳ שיאמן 2025",
+    "en": "Xiamen Challenge 2025"
+   }
+  },
+  {
+   "name": "BPT Futures Krakow",
+   "type": "fut",
+   "d": "2025-06-08",
+   "w": 5,
+   "l": 1,
+   "stage": "gold",
+   "label": {
+    "he": "פיוצ׳רס קרקוב 2025",
+    "en": "Krakow Futures 2025"
+   }
+  },
+  {
+   "name": "BPT Challenge Warmia Mazury",
+   "type": "chal",
+   "d": "2025-06-28",
+   "w": 4,
+   "l": 1,
+   "stage": "qf",
+   "label": {
+    "he": "צ׳לנג׳ ורמיה-מזוריה 2025",
+    "en": "Warmia Mazury Challenge 2025"
+   }
+  },
+  {
+   "name": "CEV EuroBeachVolley 2025 - Dusseldorf",
+   "type": "ech",
+   "d": "2025-08-01",
+   "w": 2,
+   "l": 2,
+   "stage": "r16",
+   "label": {
+    "he": "אליפות אירופה 2025",
+    "en": "European Championships 2025"
+   }
+  },
+  {
+   "name": "BPT Challenge Baden",
+   "type": "chal",
+   "d": "2025-08-09",
+   "w": 2,
+   "l": 2,
+   "stage": "r16",
+   "label": {
+    "he": "צ׳לנג׳ באדן 2025",
+    "en": "Baden Challenge 2025"
+   }
+  },
+  {
+   "name": "BPT Elite Hamburg",
+   "type": "elite",
+   "d": "2025-08-27",
+   "w": 0,
+   "l": 1,
+   "stage": "pool",
+   "label": {
+    "he": "סבב העילית המבורג 2025",
+    "en": "Hamburg Elite 2025"
+   }
+  },
+  {
+   "name": "BPT Elite João Pessoa",
+   "type": "elite",
+   "d": "2025-09-17",
+   "w": 0,
+   "l": 1,
+   "stage": "pool",
+   "label": {
+    "he": "סבב העילית ז׳ואאו פסואה 2025",
+    "en": "João Pessoa Elite 2025"
+   }
+  },
+  {
+   "name": "BPT Elite Rio de Janeiro",
+   "type": "elite",
+   "d": "2025-09-25",
+   "w": 1,
+   "l": 2,
+   "stage": "pool",
+   "label": {
+    "he": "סבב העילית ריו דה ז׳ניירו 2025",
+    "en": "Rio de Janeiro Elite 2025"
+   }
+  },
+  {
+   "name": "BPT Challenge Veracruz, Mexico",
+   "type": "chal",
+   "d": "2025-10-03",
+   "w": 1,
+   "l": 1,
+   "stage": "r24",
+   "label": {
+    "he": "צ׳לנג׳ ורקרוס 2025",
+    "en": "Veracruz Challenge 2025"
+   }
+  },
+  {
+   "name": "BPT Challenge Nuvali",
+   "type": "chal",
+   "d": "2025-10-18",
+   "w": 2,
+   "l": 1,
+   "stage": "r16",
+   "label": {
+    "he": "צ׳לנג׳ נובאלי 2025",
+    "en": "Nuvali Challenge 2025"
+   }
+  },
+  {
+   "name": "BPT Challenge Bhubaneswar",
+   "type": "chal",
+   "d": "2026-03-08",
+   "w": 4,
+   "l": 2,
+   "stage": "bronze",
+   "label": {
+    "he": "צ׳לנג׳ בהובנשוואר 2026",
+    "en": "Bhubaneswar Challenge 2026"
+   }
+  },
+  {
+   "name": "BPT Challenge Tlaxcala",
+   "type": "chal",
+   "d": "2026-03-20",
+   "w": 1,
+   "l": 2,
+   "stage": "r24",
+   "label": {
+    "he": "צ׳לנג׳ טלשקלה 2026",
+    "en": "Tlaxcala Challenge 2026"
+   }
+  },
+  {
+   "name": "BPT Challenge Nayarit",
+   "type": "chal",
+   "d": "2026-03-29",
+   "w": 5,
+   "l": 1,
+   "stage": "bronze",
+   "label": {
+    "he": "צ׳לנג׳ נאיארית 2026",
+    "en": "Nayarit Challenge 2026"
+   }
+  },
+  {
+   "name": "BPT Challenge Xiamen",
+   "type": "chal",
+   "d": "2026-05-17",
+   "w": 6,
+   "l": 0,
+   "stage": "gold",
+   "label": {
+    "he": "צ׳לנג׳ שיאמן 2026",
+    "en": "Xiamen Challenge 2026"
+   }
+  },
+  {
+   "name": "BPT Challenge Nuvali",
+   "type": "chal",
+   "d": "2026-05-23",
+   "w": 3,
+   "l": 1,
+   "stage": "qf",
+   "label": {
+    "he": "צ׳לנג׳ נובאלי 2026",
+    "en": "Nuvali Challenge 2026"
+   }
+  },
+  {
+   "name": "BPT Elite Gstaad",
+   "type": "elite",
+   "d": "2026-07-04",
+   "w": 3,
+   "l": 3,
+   "stage": "qf",
+   "label": {
+    "he": "סבב העילית גשטאד 2026",
+    "en": "Gstaad Elite 2026"
+   }
+  },
+  {
+   "name": "CEV Beach Volley Nations Cup 2026 - MEN",
+   "type": "nat",
+   "d": "2026-07-17",
+   "w": 2,
+   "l": 1,
+   "stage": "pool",
+   "label": {
+    "he": "גביע האומות האירופי 2026",
+    "en": "European Nations Cup 2026"
+   }
+  },
+  {
+   "name": "BPT Elite Rio de Janeiro",
+   "type": "elite",
+   "d": "2026-08-01",
+   "w": 2,
+   "l": 3,
+   "stage": "r16",
+   "label": {
+    "he": "סבב העילית ריו דה ז׳ניירו 2026",
+    "en": "Rio de Janeiro Elite 2026"
+   }
+  },
+  {
+   "name": "CEV EuroBeachVolley 2026 - Stare Jablonki M",
+   "type": "ech",
+   "d": "2026-08-14",
+   "w": 2,
+   "l": 2,
+   "stage": "r16",
+   "label": {
+    "he": "אליפות אירופה 2026",
+    "en": "European Championships 2026"
+   }
+  },
+  {
+   "name": "Beach Elite Itapema",
+   "type": "elite",
+   "d": "2026-12-13",
+   "w": 5,
+   "l": 1,
+   "stage": "bronze",
+   "label": {
+    "he": "סבב העילית איטפמה 2026",
+    "en": "Itapema Elite 2026"
+   }
+  }
+ ],
+ "events": {
+  "7735": {
+   "name": "BPT Futures Warsaw",
+   "type": "fut",
+   "d": "2024-08-31"
+  },
+  "8219": {
+   "name": "BPT Challenge Yucatan",
+   "type": "chal",
+   "d": "2025-03-19"
+  },
+  "8198": {
+   "name": "BPT Futures Songkhla",
+   "type": "fut",
+   "d": "2025-04-11"
+  },
+  "8268": {
+   "name": "BPT Futures Nuvali",
+   "type": "fut",
+   "d": "2025-05-04"
+  },
+  "8224": {
+   "name": "BPT Challenge Xiamen",
+   "type": "chal",
+   "d": "2025-05-17"
+  },
+  "8262": {
+   "name": "BPT Futures Krakow",
+   "type": "fut",
+   "d": "2025-06-08"
+  },
+  "8227": {
+   "name": "BPT Challenge Warmia Mazury",
+   "type": "chal",
+   "d": "2025-06-28"
+  },
+  "8478": {
+   "name": "CEV EuroBeachVolley 2025 - Dusseldorf",
+   "type": "ech",
+   "d": "2025-08-01"
+  },
+  "8370": {
+   "name": "BPT Challenge Baden",
+   "type": "chal",
+   "d": "2025-08-09"
+  },
+  "8239": {
+   "name": "BPT Elite Hamburg",
+   "type": "elite",
+   "d": "2025-08-27"
+  },
+  "8242": {
+   "name": "BPT Elite João Pessoa",
+   "type": "elite",
+   "d": "2025-09-17"
+  },
+  "8244": {
+   "name": "BPT Elite Rio de Janeiro",
+   "type": "elite",
+   "d": "2025-09-25"
+  },
+  "8220": {
+   "name": "BPT Challenge Veracruz, Mexico",
+   "type": "chal",
+   "d": "2025-10-03"
+  },
+  "8228": {
+   "name": "BPT Challenge Nuvali",
+   "type": "chal",
+   "d": "2025-10-18"
+  },
+  "8960": {
+   "name": "BPT Challenge Bhubaneswar",
+   "type": "chal",
+   "d": "2026-03-08"
+  },
+  "8964": {
+   "name": "BPT Challenge Tlaxcala",
+   "type": "chal",
+   "d": "2026-03-20"
+  },
+  "8966": {
+   "name": "BPT Challenge Nayarit",
+   "type": "chal",
+   "d": "2026-03-29"
+  },
+  "8972": {
+   "name": "BPT Challenge Xiamen",
+   "type": "chal",
+   "d": "2026-05-17"
+  },
+  "9060": {
+   "name": "BPT Challenge Nuvali",
+   "type": "chal",
+   "d": "2026-05-23"
+  },
+  "8978": {
+   "name": "BPT Elite Gstaad",
+   "type": "elite",
+   "d": "2026-07-04"
+  },
+  "8930": {
+   "name": "CEV Beach Volley Nations Cup 2026 - MEN",
+   "type": "nat",
+   "d": "2026-07-17"
+  },
+  "9058": {
+   "name": "BPT Elite Rio de Janeiro",
+   "type": "elite",
+   "d": "2026-08-01"
+  },
+  "8938": {
+   "name": "CEV EuroBeachVolley 2026 - Stare Jablonki M",
+   "type": "ech",
+   "d": "2026-08-14"
+  },
+  "9582": {
+   "name": "Beach Elite Itapema",
+   "type": "elite",
+   "d": "2026-12-13"
+  }
+ },
+ "n": 60894
+}

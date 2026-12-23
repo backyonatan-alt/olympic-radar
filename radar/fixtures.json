@@ -41,7 +41,7 @@
    "rank": "Grand Slam",
    "tier": "GS",
    "city": "Paris",
-   "entries": 158,
+   "entries": 159,
    "isr": []
   },
   {
@@ -635,6 +635,92 @@
    "title": "World Sailing Championships - Fortaleza"
   }
  ],
+ "beach": [
+  {
+   "id": "9586",
+   "start": "2027-03-25",
+   "d": "2027-03-28",
+   "kind": "elite",
+   "city": "",
+   "title": "Beach Elite Joao Pessoa",
+   "label": {
+    "he": "סבב העילית ז׳ואאו פסואה 2027",
+    "en": "Joao Pessoa Elite 2027"
+   }
+  },
+  {
+   "id": "9588",
+   "start": "2027-04-22",
+   "d": "2027-04-25",
+   "kind": "elite",
+   "city": "",
+   "title": "Beach Elite Saquarema",
+   "label": {
+    "he": "סבב העילית סאקוארמה 2027",
+    "en": "Saquarema Elite 2027"
+   }
+  },
+  {
+   "id": "9590",
+   "start": "2027-05-27",
+   "d": "2027-05-30",
+   "kind": "elite",
+   "city": "",
+   "title": "Beach Elite Ostrava",
+   "label": {
+    "he": "סבב העילית אוסטרבה 2027",
+    "en": "Ostrava Elite 2027"
+   }
+  },
+  {
+   "id": "9646",
+   "start": "2027-06-10",
+   "d": "2027-06-13",
+   "kind": "elite",
+   "city": "",
+   "title": "Beach Elite Europe",
+   "label": {
+    "he": "סבב העילית באירופה 2027",
+    "en": "Europe Elite 2027"
+   }
+  },
+  {
+   "id": "9637",
+   "start": "2027-06-30",
+   "d": "2027-07-04",
+   "kind": "ech",
+   "city": "",
+   "title": "CEV EuroBeachVolley 2027 Gstaad",
+   "label": {
+    "he": "אליפות אירופה 2027",
+    "en": "European Championships 2027"
+   }
+  },
+  {
+   "id": "9647",
+   "start": "2027-08-05",
+   "d": "2027-08-08",
+   "kind": "elite",
+   "city": "",
+   "title": "Beach Elite Hamburg",
+   "label": {
+    "he": "סבב העילית המבורג 2027",
+    "en": "Hamburg Elite 2027"
+   }
+  },
+  {
+   "id": "9559",
+   "start": "2027-08-13",
+   "d": "2027-08-22",
+   "kind": "wch",
+   "city": "",
+   "title": "FIVB Beach Volleyball World Championships",
+   "label": {
+    "he": "אליפות העולם 2027",
+    "en": "World Championships 2027"
+   }
+  }
+ ],
  "cycling": [
   {
    "id": "ech2027-02-10",
@@ -686,6 +772,26 @@
    "d": "2027-09-19",
    "kind": "wch",
    "city": "Beijing",
+   "title": ""
+  }
+ ],
+ "highjump": [
+  {
+   "id": "wch2027-09-10",
+   "start": "2027-09-10",
+   "d": "2027-09-19",
+   "kind": "wch",
+   "city": "Beijing",
+   "title": ""
+  }
+ ],
+ "lacrosse": [
+  {
+   "id": "wch2027-10-04",
+   "start": "2027-10-04",
+   "d": "2027-10-10",
+   "kind": "wch",
+   "city": "Colorado Springs",
    "title": ""
   }
  ]

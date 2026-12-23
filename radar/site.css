@@ -127,6 +127,10 @@ footer a{color:var(--blue)}
 .s-rg{--blue:#b3246b;--bar:#e6a3c5;--tint:#fbeaf2}
 .s-swim{--blue:#0b7487;--bar:#8cc8d3;--tint:#e4f3f6}
 .s-run{--blue:#47566b;--bar:#b6c1d0;--tint:#eceff4}
+.s-beach{--blue:#c03a3a;--bar:#ecb5b0;--tint:#fbecea}
+.s-lax{--blue:#4a46b8;--bar:#bcbbe8;--tint:#eeeefa}
+.s-high{--blue:#5e7212;--bar:#c5d08f;--tint:#f1f4e0}
+.s-horse{--blue:#7b4a2d;--bar:#d3b49f;--tint:#f6eee8}
 .s-keirin{--blue:#8a6400;--bar:#d9c07a;--tint:#f7f0dc}
 /* sport tabs, on every page */
 .top{border-bottom:0}
@@ -143,6 +147,10 @@ footer a{color:var(--blue)}
 .tabs .t-rg[aria-current]{color:#b3246b;border-color:#b3246b}
 .tabs .t-swim[aria-current]{color:#0b7487;border-color:#0b7487}
 .tabs .t-run[aria-current]{color:#47566b;border-color:#47566b}
+.tabs .t-beach[aria-current]{color:#c03a3a;border-color:#c03a3a}
+.tabs .t-lax[aria-current]{color:#4a46b8;border-color:#4a46b8}
+.tabs .t-high[aria-current]{color:#5e7212;border-color:#5e7212}
+.tabs .t-horse[aria-current]{color:#7b4a2d;border-color:#7b4a2d}
 .tabs .t-keirin[aria-current]{color:#8a6400;border-color:#8a6400}
 .ic{width:21px;height:21px;flex:none;display:block}
 .subnav{background:var(--tint)}
@@ -161,8 +169,8 @@ footer a{color:var(--blue)}
 .s-main .ban .hero{display:block}
 .s-main .ban .num{display:flex;align-items:flex-end;gap:16px;padding-bottom:6px}
 .s-main .ban .bigsub{margin-top:0}
-.s-main .ban .art{justify-content:space-between}
-.s-main .ban .art img{width:13.8%}
+.s-main .ban .art{flex-wrap:wrap;justify-content:center;gap:6px 1.2%}
+.s-main .ban .art img{width:15%}
 .dot{width:36px;height:36px;border-radius:50%;background:var(--tint);color:var(--blue);display:flex;align-items:center;justify-content:center;flex:none}
 /* what's new, first thing under the number */
 .new{margin-top:16px;background:#fff;border:1px solid var(--grid);padding:16px 18px 6px}
@@ -230,3 +238,5 @@ section h3{font-size:16px;margin:18px 0 4px}
 .cols .on i{background:var(--blue)}
 .axis{color:var(--sub);font-size:13.5px;text-align:center;margin:4px 0 0}
 @media(max-width:480px){.top .ctx{display:none}.top .lang{margin-inline-start:auto}}
+
+@media(min-width:481px){.tabs .wrap{display:grid;grid-template-columns:repeat(6,1fr)}.tabs a{justify-content:center;padding:7px 5px 6px}}

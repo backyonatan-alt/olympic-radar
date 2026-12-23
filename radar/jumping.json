@@ -1,0 +1,391 @@
+{
+ "as_of": "2026-12-23",
+ "last_event": {
+  "d": "2026-10-25",
+  "label": {
+   "he": "Washington Int. Horse Show",
+   "en": "Washington Int. Horse Show"
+  }
+ },
+ "now": {
+  "exp": 0.0998,
+  "one": 0.0976
+ },
+ "people": [
+  {
+   "name": "Daniel Bluman",
+   "he": "דניאל בלומן",
+   "nat": "ISR",
+   "me": true,
+   "place": 16,
+   "lr": 9,
+   "final": 0.6268,
+   "medal": 0.0665,
+   "gold": 0.0206,
+   "en": "Daniel Bluman",
+   "sub": {
+    "he": "מקום 9 בדירוג העולמי",
+    "en": "No. 9 in the world ranking"
+   }
+  },
+  {
+   "name": "Mark Bluman",
+   "he": "Mark Bluman",
+   "nat": "ISR",
+   "me": true,
+   "place": 30,
+   "lr": 14,
+   "final": 0.5147,
+   "medal": 0.0333,
+   "gold": 0.0095,
+   "en": "Mark Bluman",
+   "sub": {
+    "he": "מקום 14 בדירוג העולמי",
+    "en": "No. 14 in the world ranking"
+   }
+  }
+ ],
+ "board": [
+  {
+   "name": "Kent Farrington",
+   "he": "",
+   "nat": "USA",
+   "me": false,
+   "place": 1,
+   "lr": 2,
+   "final": 0.8249,
+   "medal": 0.2213,
+   "gold": 0.0886
+  },
+  {
+   "name": "Richard Vogel",
+   "he": "",
+   "nat": "GER",
+   "me": false,
+   "place": 2,
+   "lr": 1,
+   "final": 0.8277,
+   "medal": 0.2187,
+   "gold": 0.0867
+  },
+  {
+   "name": "McLain Ward",
+   "he": "",
+   "nat": "USA",
+   "me": false,
+   "place": 3,
+   "lr": 5,
+   "final": 0.7716,
+   "medal": 0.1595,
+   "gold": 0.0598
+  },
+  {
+   "name": "Steve Guerdat",
+   "he": "",
+   "nat": "SUI",
+   "me": false,
+   "place": 4,
+   "lr": 4,
+   "final": 0.7606,
+   "medal": 0.1517,
+   "gold": 0.0554
+  },
+  {
+   "name": "Sophie Hinners",
+   "he": "",
+   "nat": "GER",
+   "me": false,
+   "place": 5,
+   "lr": 11,
+   "final": 0.7559,
+   "medal": 0.1398,
+   "gold": 0.0489
+  },
+  {
+   "name": "Shane Sweetnam",
+   "he": "",
+   "nat": "IRL",
+   "me": false,
+   "place": 6,
+   "lr": 3,
+   "final": 0.7489,
+   "medal": 0.139,
+   "gold": 0.0494
+  },
+  {
+   "name": "Ben Maher",
+   "he": "",
+   "nat": "GBR",
+   "me": false,
+   "place": 7,
+   "lr": 7,
+   "final": 0.7302,
+   "medal": 0.1263,
+   "gold": 0.0455
+  },
+  {
+   "name": "Simon Delestre",
+   "he": "",
+   "nat": "FRA",
+   "me": false,
+   "place": 8,
+   "lr": 20,
+   "final": 0.7213,
+   "medal": 0.1178,
+   "gold": 0.0421
+  },
+  {
+   "name": "Julien Epaillard",
+   "he": "",
+   "nat": "FRA",
+   "me": false,
+   "place": 9,
+   "lr": 13,
+   "final": 0.7151,
+   "medal": 0.1132,
+   "gold": 0.0391
+  },
+  {
+   "name": "Scott Brash",
+   "he": "",
+   "nat": "GBR",
+   "me": false,
+   "place": 10,
+   "lr": 6,
+   "final": 0.7167,
+   "medal": 0.113,
+   "gold": 0.0382
+  },
+  {
+   "name": "Daniel Deusser",
+   "he": "",
+   "nat": "GER",
+   "me": false,
+   "place": 11,
+   "lr": 9,
+   "final": 0.6991,
+   "medal": 0.1053,
+   "gold": 0.0359
+  },
+  {
+   "name": "Martin Fuchs",
+   "he": "",
+   "nat": "SUI",
+   "me": false,
+   "place": 12,
+   "lr": 15,
+   "final": 0.6941,
+   "medal": 0.0988,
+   "gold": 0.0331
+  },
+  {
+   "name": "Daniel Bluman",
+   "he": "דניאל בלומן",
+   "nat": "ISR",
+   "me": true,
+   "place": 16,
+   "lr": 9,
+   "final": 0.6268,
+   "medal": 0.0665,
+   "gold": 0.0206,
+   "label": {
+    "he": "דניאל בלומן",
+    "en": "Daniel Bluman"
+   }
+  },
+  {
+   "name": "Mark Bluman",
+   "he": "",
+   "nat": "ISR",
+   "me": true,
+   "place": 30,
+   "lr": 14,
+   "final": 0.5147,
+   "medal": 0.0333,
+   "gold": 0.0095,
+   "label": {
+    "he": "Mark Bluman",
+    "en": "Mark Bluman"
+   }
+  }
+ ],
+ "trend": [
+  {
+   "d": "2024-08-07",
+   "exp": 0.0343,
+   "medal": 0.0283,
+   "label": {
+    "he": "8/2024",
+    "en": "Aug 2024"
+   }
+  },
+  {
+   "d": "2024-10-01",
+   "exp": 0.0317,
+   "medal": 0.0263,
+   "label": {
+    "he": "10/2024",
+    "en": "Oct 2024"
+   }
+  },
+  {
+   "d": "2025-01-01",
+   "exp": 0.042,
+   "medal": 0.0367,
+   "label": {
+    "he": "1/2025",
+    "en": "Jan 2025"
+   }
+  },
+  {
+   "d": "2025-04-01",
+   "exp": 0.0303,
+   "medal": 0.0303,
+   "label": {
+    "he": "4/2025",
+    "en": "Apr 2025"
+   }
+  },
+  {
+   "d": "2025-07-01",
+   "exp": 0.0278,
+   "medal": 0.0278,
+   "label": {
+    "he": "7/2025",
+    "en": "Jul 2025"
+   }
+  },
+  {
+   "d": "2025-10-01",
+   "exp": 0.0477,
+   "medal": 0.0477,
+   "label": {
+    "he": "10/2025",
+    "en": "Oct 2025"
+   }
+  },
+  {
+   "d": "2026-01-01",
+   "exp": 0.051,
+   "medal": 0.0455,
+   "label": {
+    "he": "1/2026",
+    "en": "Jan 2026"
+   }
+  },
+  {
+   "d": "2026-04-01",
+   "exp": 0.047,
+   "medal": 0.047,
+   "label": {
+    "he": "4/2026",
+    "en": "Apr 2026"
+   }
+  },
+  {
+   "d": "2026-07-01",
+   "exp": 0.0485,
+   "medal": 0.0413,
+   "label": {
+    "he": "7/2026",
+    "en": "Jul 2026"
+   }
+  },
+  {
+   "d": "2026-10-01",
+   "exp": 0.08,
+   "medal": 0.0545,
+   "label": {
+    "he": "10/2026",
+    "en": "Oct 2026"
+   }
+  },
+  {
+   "d": "2026-12-23",
+   "exp": 0.0998,
+   "medal": 0.0665,
+   "label": {
+    "he": "12/2026",
+    "en": "Dec 2026"
+   }
+  }
+ ],
+ "results": [
+  {
+   "d": "2026-08-23",
+   "ev": "FEI World Championships Aachen",
+   "place": 43,
+   "n": 145,
+   "horse": "Corbie V.V.",
+   "lr": 6,
+   "gp": true
+  },
+  {
+   "d": "2026-08-30",
+   "ev": "The Hampton Classic Horse Show",
+   "place": 25,
+   "n": 39,
+   "horse": "Hummer Z",
+   "lr": 6,
+   "gp": true
+  },
+  {
+   "d": "2026-08-30",
+   "ev": "The Hampton Classic Horse Show",
+   "place": 5,
+   "n": 35,
+   "horse": "Hummer Z",
+   "lr": 6,
+   "gp": false
+  },
+  {
+   "d": "2026-08-30",
+   "ev": "The Hampton Classic Horse Show",
+   "place": 22,
+   "n": 31,
+   "horse": "Malina",
+   "lr": 6,
+   "gp": true
+  },
+  {
+   "d": "2026-09-20",
+   "ev": "Traverse City Fall International",
+   "place": 18,
+   "n": 37,
+   "horse": "Malina",
+   "lr": 13,
+   "gp": true
+  },
+  {
+   "d": "2026-09-20",
+   "ev": "Traverse City Fall International",
+   "place": 1,
+   "n": 25,
+   "horse": "Gemma W",
+   "lr": 13,
+   "gp": false
+  },
+  {
+   "d": "2026-09-20",
+   "ev": "Traverse City Fall International",
+   "place": 26,
+   "n": 39,
+   "horse": "Malina",
+   "lr": 13,
+   "gp": true
+  },
+  {
+   "d": "2026-10-25",
+   "ev": "Washington Int. Horse Show",
+   "place": 16,
+   "n": 22,
+   "horse": "Gemma W",
+   "lr": 9,
+   "gp": true
+  }
+ ],
+ "lr": 9,
+ "n": 64128,
+ "classes": 1643,
+ "riders": 60
+}

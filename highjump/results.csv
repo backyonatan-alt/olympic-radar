@@ -1,0 +1,481 @@
+year,kind,place,name,nation,height,final
+2008,og,1,Andrey Silnov,Russia,2.36,1
+2008,og,2,Germaine Mason,Great Britain,2.34,1
+2008,og,3,Yaroslav Rybakov,Russia,2.34,1
+2008,og,4,Stefan Holm,Sweden,2.32,1
+2008,og,5,Raúl Spank,Germany,2.32,1
+2008,og,6,Jaroslav Bába,Czech Republic,2.29,1
+2008,og,7,Tomáš Janků,Czech Republic,2.29,1
+2008,og,8,Tom Parsons,Great Britain,2.25,1
+2008,og,9,Martyn Bernard,Great Britain,2.25,1
+2008,og,10,Jessé de Lima,Brazil,2.2,1
+2008,og,11,Filippo Campioli,Italy,2.2,1
+2008,og,12,Rožle Prezelj,Slovenia,2.2,1
+2008,og,13,Andra Manson,United States,2.25,0
+2008,og,14,Andrea Bettinelli,Italy,2.25,0
+2008,og,15,Mickael Hanany,France,2.25,0
+2008,og,16,Vyacheslav Voronin,Russia,2.25,0
+2008,og,17,Dragutin Topić,Serbia,2.25,0
+2008,og,18,Kyriakos Ioannou,Cyprus,2.25,0
+2008,og,19,Michael Mason,Canada,2.25,0
+2008,og,20,Jesse Williams,United States,2.25,0
+2008,og,21,Dmytro Demyanyuk,Ukraine,2.2,0
+2008,og,22,Niki Palli,Israel,2.2,0
+2008,og,23,Donald Thomas,Bahamas,2.2,0
+2008,og,24,Michał Bieniek,Poland,2.2,0
+2008,og,25,Majed Aldin Gazal,Syria,2.2,0
+2008,og,26,Dusty Jonas,United States,2.2,0
+2008,og,27,Linus Thörnblad,Sweden,2.2,0
+2008,og,28,James Grayman,Antigua and Barbuda,2.2,0
+2008,og,29,Javier Bermejo,Spain,2.2,0
+2008,og,30,Kabelo Kgosiemang,Botswana,2.2,0
+2008,og,31,Alessandro Talotti,Italy,2.2,0
+2008,og,32,Lee Hup Wei,Malaysia,2.2,0
+2008,og,33,Peter Horák,Slovakia,2.15,0
+2008,og,34,Yuriy Krymarenko,Ukraine,2.15,0
+2008,og,35,Gerardo Martínez,Mexico,2.15,0
+2008,og,36,Naoyuki Daigo,Japan,2.15,0
+2008,og,37,Konstadínos Baniótis,Greece,2.1,0
+2008,og,38,Sergey Zasimovich,Kazakhstan,2.1,0
+2008,og,39,Oleksandr Nartov,Ukraine,2.1,0
+2008,og,40,Huang Haiqiang,China,,0
+2009,wc,1,Yaroslav Rybakov,Russia,2.32,1
+2009,wc,2,Kyriakos Ioannou,Cyprus,2.32,1
+2009,wc,3,Sylwester Bednarek,Poland,2.32,1
+2009,wc,4,Raúl Spank,Germany,2.32,1
+2009,wc,5,Jaroslav Bába,Czech Republic,2.23,1
+2009,wc,5,Mickaël Hanany,France,2.23,1
+2009,wc,5,Martijn Nuyens,Netherlands,2.23,1
+2009,wc,5,Linus Thörnblad,Sweden,2.23,1
+2009,wc,9,Andra Manson,United States,2.23,1
+2009,wc,10,Ivan Ukhov,Russia,2.23,1
+2009,wc,11,Giulio Ciotti,Italy,2.23,1
+2009,wc,11,Keith Moffatt,United States,2.23,1
+2009,wc,13,Kabelo Kgosiemang,Botswana,2.18,1
+2009,wc,14,Jessé de Lima,Brazil,2.27,0
+2009,wc,15,Donald Thomas,Bahamas,2.27,0
+2009,wc,16,Konstadínos Baniótis,Greece,2.24,0
+2009,wc,17,Trevor Barry,Bahamas,2.24,0
+2009,wc,18,Andrey Tereshin,Russia,2.24,0
+2009,wc,19,Yuriy Krymarenko,Ukraine,2.24,0
+2009,wc,20,Oskari Frösén,Finland,2.24,0
+2009,wc,21,Tora Harris,United States,2.24,0
+2009,wc,22,Javier Bermejo,Spain,2.2,0
+2009,wc,23,Naoyuki Daigo,Japan,2.2,0
+2009,wc,24,Viktor Shapoval,Ukraine,2.2,0
+2009,wc,25,Andriy Protsenko,Ukraine,2.2,0
+2009,wc,26,Grzegorz Sposób,Poland,2.2,0
+2009,wc,27,Peter Horák,Slovakia,2.2,0
+2009,wc,28,Artsiom Zaitsau,Belarus,2.15,0
+2009,wc,29,Majed Aldin Gazal,Syria,2.15,0
+2009,wc,30,Dragutin Topić,Serbia,2.15,0
+2009,wc,31,Sergey Zasimovich,Kazakhstan,,0
+2011,wc,1,Jesse Williams,United States,2.35,1
+2011,wc,2,Aleksey Dmitrik,Russia,2.35,1
+2011,wc,3,Trevor Barry,Bahamas,2.32,1
+2011,wc,4,Jaroslav Bába,Czech Republic,2.32,1
+2011,wc,5,Dimitrios Chondrokoukis,Greece,2.32,1
+2011,wc,5,Ivan Ukhov,Russia,2.32,1
+2011,wc,7,Mutaz Essa Barshim,Qatar,2.32,1
+2011,wc,8,Aleksandr Shustov,Russia,2.29,1
+2011,wc,9,Raúl Spank,Germany,2.29,1
+2011,wc,10,Zhang Guowei,China,2.25,1
+2011,wc,11,Donald Thomas,Bahamas,2.2,1
+2011,wc,12,Darvin Edwards,Saint Lucia,2.2,1
+2011,wc,12,Dmytro Dem'yanyuk,Ukraine,2.2,1
+2011,wc,14,Erik Kynard,United States,2.28,0
+2011,wc,15,Eike Onnen,Germany,2.28,0
+2011,wc,16,Konstadinos Baniotis,Greece,2.28,0
+2011,wc,17,Bohdan Bondarenko,Ukraine,2.28,0
+2011,wc,18,Viktor Ninov,Bulgaria,2.28,0
+2011,wc,19,Tom Parsons,Great Britain & N.I.,2.25,0
+2011,wc,20,Raivydas Stanys,Lithuania,2.25,0
+2011,wc,21,Rožle Prezelj,Slovenia,2.25,0
+2011,wc,22,Silvano Chesani,Italy,2.25,0
+2011,wc,23,Majdeddin Ghazal,Syria,2.21,0
+2011,wc,24,Diego Ferrín,Ecuador,2.21,0
+2011,wc,25,Kabelo Kgosiemang,Botswana,2.21,0
+2011,wc,26,Edgar Rivera,Mexico,2.21,0
+2011,wc,27,Andriy Protsenko,Ukraine,2.21,0
+2011,wc,28,Víctor Moya,Cuba,2.21,0
+2011,wc,29,Martyn Bernard,Great Britain & N.I.,2.21,0
+2011,wc,30,Dusty Jonas,United States,2.16,0
+2011,wc,31,Osku Torro,Finland,2.16,0
+2011,wc,32,Dmitry Kroyter,Israel,2.16,0
+2011,wc,33,Yun Ye-hwan,South Korea,,0
+2011,wc,34,Kyriakos Ioannou,Cyprus,,0
+2012,og,1,Erik Kynard,United States,2.33,1
+2012,og,2,Derek Drouin,Canada,2.29,1
+2012,og,2,Robert Grabarz,Great Britain,2.29,1
+2012,og,2,Mutaz Essa Barshim,Qatar,2.29,1
+2012,og,5,Jamie Nieto,United States,2.29,1
+2012,og,6,Bohdan Bondarenko,Ukraine,2.29,1
+2012,og,7,Michael Mason,Canada,2.29,1
+2012,og,8,Wanner Miller,Colombia,2.25,1
+2012,og,9,Jesse Williams,United States,2.25,1
+2012,og,10,Andriy Protsenko,Ukraine,2.25,1
+2012,og,11,Andrey Silnov,Russia,2.25,1
+2012,og,12,Kyriakos Ioannou,Cyprus,2.2,1
+2012,og,13,Mickael Hanany,France,2.2,1
+2012,og,14,Ivan Ukhov,Russia,2.38,1
+2012,og,15,Aleksandr Shustov,Russia,2.26,0
+2012,og,16,Trevor Barry,Bahamas,2.21,0
+2012,og,17,Guilherme Cobbo,Brazil,2.21,0
+2012,og,18,Dmytro Dem'yanyuk,Ukraine,2.21,0
+2012,og,19,Osku Torro,Finland,2.21,0
+2012,og,20,Víctor Moya,Cuba,2.21,0
+2012,og,21,Jaroslav Bába,Czech Republic,2.21,0
+2012,og,22,Diego Ferrín,Ecuador,2.21,0
+2012,og,23,Gianmarco Tamberi,Italy,2.21,0
+2012,og,24,Zhang Guowei,China,2.21,0
+2012,og,25,Konstadínos Baniótis,Greece,2.21,0
+2012,og,26,Rožle Prezelj,Slovenia,2.21,0
+2012,og,27,Raivydas Stanys,Lithuania,2.16,0
+2012,og,28,Majed Aldin Ghazal,Syria,2.16,0
+2012,og,29,Viktor Ninov,Bulgaria,2.16,0
+2012,og,30,Michal Kabelka,Slovakia,2.16,0
+2012,og,31,Malaysia,xx o,2.16,0
+2012,og,32,Donald Thomas,Bahamas,2.16,0
+2012,og,33,Andrei Churyla,Belarus,,0
+2012,og,34,Saint Lucia,xxx,,0
+2012,og,35,Dragutin Topić,Serbia,,0
+2013,wc,1,Bohdan Bondarenko,Ukraine,2.41,1
+2013,wc,2,Mutaz Essa Barshim,Qatar,2.38,1
+2013,wc,3,Derek Drouin,Canada,2.38,1
+2013,wc,4,Erik Kynard,United States,2.32,1
+2013,wc,5,Donald Thomas,Bahamas,2.32,1
+2013,wc,6,Robert Grabarz,Great Britain & N.I.,2.29,1
+2013,wc,7,Zhang Guowei,China,2.29,1
+2013,wc,8,Kabelo Kgosiemang,Botswana,2.25,1
+2013,wc,8,Ryan Ingraham,Bahamas,2.25,1
+2013,wc,8,Konstadinos Baniotis,Greece,2.25,1
+2013,wc,11,Ivan Ukhov,Russia,2.35,1
+2013,wc,12,Aleksandr Shustov,Russia,2.32,1
+2013,wc,13,Adónios Mástoras,Greece,2.26,0
+2013,wc,14,Mickaël Hanany,France,2.26,0
+2013,wc,15,Jaroslav Bába,Czech Republic,2.26,0
+2013,wc,16,Mihai Donisan,Romania,2.26,0
+2013,wc,17,Dusty Jonas,United States,2.26,0
+2013,wc,18,Silvano Chesani,Italy,2.26,0
+2013,wc,19,Yuriy Krymarenko,Ukraine,2.22,0
+2013,wc,20,Wang Yu,China,2.22,0
+2013,wc,21,Majed Al-Din Ghazal,Syria,2.22,0
+2013,wc,22,Edgar Rivera,Mexico,2.22,0
+2013,wc,23,Jesse Williams,United States,2.22,0
+2013,wc,24,Andriy Protsenko,Ukraine,2.22,0
+2013,wc,25,Rožle Prezelj,Slovenia,2.17,0
+2013,wc,26,Michael Mason,Canada,2.17,0
+2013,wc,27,Douwe Amels,Netherlands,2.17,0
+2013,wc,28,Diego Ferrín,Ecuador,2.17,0
+2013,wc,29,Ali Mohd Younes Idriss,Sudan,2.17,0
+2013,wc,30,Aleksey Dmitrik,Russia,2.17,0
+2013,wc,31,Szymon Kiecana,Poland,2.17,0
+2013,wc,32,Brandon Starc,Australia,2.17,0
+2013,wc,33,Bi Xiaoliang,China,,0
+2013,wc,34,Keith Moffatt,United States,,0
+2015,wc,1,Derek Drouin,Canada,2.34,1
+2015,wc,2,Bohdan Bondarenko,Ukraine,2.33,1
+2015,wc,3,Zhang Guowei,China,2.33,1
+2015,wc,4,Mutaz Essa Barshim,Qatar,2.33,1
+2015,wc,5,Daniil Tsyplakov,Russia,2.29,1
+2015,wc,6,Donald Thomas,Bahamas,2.29,1
+2015,wc,7,Jaroslav Bába,Czech Republic,2.29,1
+2015,wc,8,Erik Kynard,United States,2.25,1
+2015,wc,9,Gianmarco Tamberi,Italy,2.25,1
+2015,wc,10,Trevor Barry,Bahamas,2.25,1
+2015,wc,11,Dimitrios Chondrokoukis,Cyprus,2.25,1
+2015,wc,12,Brandon Starc,Australia,2.25,1
+2015,wc,13,Eike Onnen,Germany,2.25,1
+2015,wc,14,Konstadinos Baniotis,Greece,2.2,1
+2015,wc,15,Majd Eddin Ghazal,Syria,2.29,0
+2015,wc,16,JaCorian Duffield,United States,2.29,0
+2015,wc,17,Andriy Protsenko,Ukraine,2.29,0
+2015,wc,18,Michael Mason,Canada,2.26,0
+2015,wc,19,Robert Grabarz,Great Britain & N.I.,2.26,0
+2015,wc,20,Wang Yu,China,2.26,0
+2015,wc,21,Joel Baden,Australia,2.26,0
+2015,wc,22,Jesse Williams,United States,2.26,0
+2015,wc,23,Mihai Donisan,Romania,2.26,0
+2015,wc,24,Ivan Ukhov,Russia,2.26,0
+2015,wc,25,Ryan Ingraham,Bahamas,2.26,0
+2015,wc,26,Naoto Tobe,Japan,2.26,0
+2015,wc,27,Dmytro Yakovenko,Ukraine,2.26,0
+2015,wc,28,Mateusz Przybylko,Germany,2.22,0
+2015,wc,29,Kabelo Kgosiemang,Botswana,2.22,0
+2015,wc,30,Takashi Eto,Japan,2.22,0
+2015,wc,31,Yuriy Krymarenko,Ukraine,2.22,0
+2015,wc,32,Hsiang Chun-Hsien,Chinese Taipei,2.22,0
+2015,wc,33,Dmitry Kroyter,Israel,2.22,0
+2015,wc,34,Sylwester Bednarek,Poland,2.22,0
+2015,wc,35,Yuji Hiramatsu,Japan,2.17,0
+2015,wc,36,Ali Mohd Younes Idriss,Sudan,2.17,0
+2015,wc,37,Eugenio Rossi,San Marino,2.17,0
+2015,wc,38,Matúš Bubeník,Slovakia,2.17,0
+2015,wc,39,Talles Frederico Silva,Brazil,2.17,0
+2015,wc,40,Raivydas Stanys,Lithuania,,0
+2015,wc,41,Marco Fassinotti,Italy,,0
+2016,og,1,Derek Drouin,Canada,2.38,1
+2016,og,2,Mutaz Essa Barshim,Qatar,2.36,1
+2016,og,3,Bohdan Bondarenko,Ukraine,2.33,1
+2016,og,4,Robert Grabarz,Great Britain,2.33,1
+2016,og,5,Andriy Protsenko,Ukraine,2.33,1
+2016,og,6,Erik Kynard,United States,2.33,1
+2016,og,7,Majd Eddin Ghazal,Syria,2.29,1
+2016,og,8,Kyriakos Ioannou,Cyprus,2.29,1
+2016,og,9,Donald Thomas,Bahamas,2.29,1
+2016,og,10,Tihomir Ivanov,Bulgaria,2.29,1
+2016,og,11,Trevor Barry,Bahamas,2.25,1
+2016,og,12,Dimitrios Chondrokoukis,Cyprus,2.25,1
+2016,og,13,Luis Castro,Puerto Rico,2.25,1
+2016,og,14,Jaroslav Bába,Czech Republic,2.2,1
+2016,og,15,Brandon Starc,Australia,2.2,1
+2016,og,16,Chris Baker,Great Britain,2.26,0
+2016,og,17,Ricky Robertson,United States,2.26,0
+2016,og,18,Michael Mason,Canada,2.26,0
+2016,og,19,Nauraj Singh Randhawa,Malaysia,2.26,0
+2016,og,20,Dmytro Yakovenko,Ukraine,2.26,0
+2016,og,21,Bradley Adkins,United States,2.26,0
+2016,og,22,Woo Sang-hyeok,South Korea,2.26,0
+2016,og,23,David Adley Smith II,Puerto Rico,2.26,0
+2016,og,24,Eike Onnen,Germany,2.26,0
+2016,og,25,Wojciech Theiner,Poland,2.22,0
+2016,og,26,Jamal Wilson,Bahamas,2.22,0
+2016,og,27,Zhang Guowei,China,2.22,0
+2016,og,28,Mateusz Przybylko,Germany,2.22,0
+2016,og,29,Arturo Chávez,Peru,2.22,0
+2016,og,30,Sylwester Bednarek,Poland,2.22,0
+2016,og,31,Andrei Churyla,Belarus,2.22,0
+2016,og,32,Wang Yu,China,2.22,0
+2016,og,33,Silvano Chesani,Italy,2.22,0
+2016,og,34,Konstadinos Baniotis,Greece,2.22,0
+2016,og,35,Matúš Bubeník,Slovakia,2.17,0
+2016,og,36,Takashi Eto,Japan,2.17,0
+2016,og,37,Chinese Taipei,o,2.17,0
+2016,og,38,Edgar Rivera,Mexico,2.17,0
+2016,og,39,San Marino,o,2.17,0
+2016,og,40,Brazil,o,2.17,0
+2016,og,41,Joel Baden,Australia,2.17,0
+2016,og,42,Israel,x o,2.17,0
+2016,og,43,Dzmitry Nabokau,Belarus,2.17,0
+2016,og,44,Yun Seung-hyun,South Korea,2.17,0
+2017,wc,1,Mutaz Essa Barshim,Qatar,2.35,1
+2017,wc,2,Danil Lysenko,Authorised Neutral Athletes,2.32,1
+2017,wc,3,Majd Eddin Ghazal,Syria,2.29,1
+2017,wc,4,Edgar Rivera,Mexico,2.29,1
+2017,wc,5,Mateusz Przybylko,Germany,2.29,1
+2017,wc,6,Robbie Grabarz,Great Britain & N.I.,2.25,1
+2017,wc,6,Ilya Ivanyuk,Authorised Neutral Athletes,2.25,1
+2017,wc,8,Bryan McBride,United States,2.25,1
+2017,wc,9,Bohdan Bondarenko,Ukraine,2.25,1
+2017,wc,10,Eike Onnen,Germany,2.2,1
+2017,wc,11,Tihomir Ivanov,Bulgaria,,1
+2017,wc,12,Wang Yu,China,,1
+2017,wc,13,Andriy Protsenko,Ukraine,2.29,0
+2017,wc,14,Michael Mason,Canada,2.26,0
+2017,wc,15,Takashi Eto,Japan,2.22,0
+2017,wc,16,Jeron Robinson,United States,2.17,0
+2017,wc,17,Gianmarco Tamberi,Italy,,0
+2017,wc,18,Talles Frederico Silva,Brazil,,0
+2017,wc,19,Ricky Robertson,United States,,0
+2017,wc,20,Fernando Ferreira,Brazil,,0
+2017,wc,21,Eure Yáñez,Venezuela,,0
+2017,wc,22,Sylwester Bednarek,Poland,,0
+2017,wc,23,Malaysia,o,,0
+2017,wc,24,Donald Thomas,Bahamas,,0
+2017,wc,25,Zhang Guowei,China,,0
+2017,wc,26,Woo Sang-hyeok,South Korea,,0
+2017,wc,27,Erik Kynard,United States,,0
+2019,wc,1,Mutaz Essa Barshim,Qatar,2.37,1
+2019,wc,2,Mikhail Akimenko,Authorised Neutral Athletes,2.35,1
+2019,wc,3,Ilya Ivanyuk,Authorised Neutral Athletes,2.35,1
+2019,wc,4,Maksim Nedasekau,Belarus,2.33,1
+2019,wc,5,Luis Zayas,Cuba,2.3,1
+2019,wc,6,Brandon Starc,Australia,2.3,1
+2019,wc,7,Michael Mason,Canada,2.3,1
+2019,wc,8,Lee Hup Wei,Malaysia,2.27,1
+2019,wc,8,Gianmarco Tamberi,Italy,2.27,1
+2019,wc,10,Wang Yu,China,2.24,1
+2019,wc,11,Jeron Robinson,United States,2.24,1
+2019,wc,12,Luis Castro,Puerto Rico,2.19,1
+2019,wc,13,Shelby McEwen,United States,2.26,0
+2019,wc,14,Naoto Tobe,Japan,2.26,0
+2019,wc,15,Andriy Protsenko,Ukraine,2.26,0
+2019,wc,16,Tihomir Ivanov,Bulgaria,2.26,0
+2019,wc,17,Stefano Sottile,Italy,2.26,0
+2019,wc,18,Dzmitry Nabokau,Belarus,2.26,0
+2019,wc,19,Douwe Amels,Netherlands,2.22,0
+2019,wc,20,Donald Thomas,Bahamas,2.22,0
+2019,wc,21,Adrijus Glebauskas,Lithuania,2.22,0
+2019,wc,22,Ryo Sato,Japan,2.22,0
+2019,wc,23,Django Lovett,Canada,2.22,0
+2019,wc,24,Hamish Kerr,New Zealand,2.22,0
+2019,wc,25,Takashi Eto,Japan,2.17,0
+2019,wc,26,Joel Baden,Australia,2.17,0
+2019,wc,27,Keenon Laine,United States,2.17,0
+2019,wc,28,Majdeddin Ghazal,Syria,2.17,0
+2019,wc,29,Mathew Sawe,Kenya,2.17,0
+2019,wc,30,Mateusz Przybylko,Germany,2.17,0
+2019,wc,31,Bohdan Bondarenko,Ukraine,,0
+2021,og,1,Mutaz Essa Barshim,Qatar,2.37,1
+2021,og,2,Gianmarco Tamberi,Italy,2.37,1
+2021,og,3,Maksim Nedasekau,Belarus,2.37,1
+2021,og,4,Woo Sang-hyeok,South Korea,2.35,1
+2021,og,5,Brandon Starc,Australia,2.35,1
+2021,og,6,Mikhail Akimenko,ROC,2.33,1
+2021,og,7,JuVaughn Harrison,United States,2.33,1
+2021,og,8,Django Lovett,Canada,2.3,1
+2021,og,9,Ilya Ivanyuk,ROC,2.3,1
+2021,og,10,Hamish Kerr,New Zealand,2.3,1
+2021,og,11,Tom Gale,Great Britain,2.27,1
+2021,og,12,Shelby McEwen,United States,2.27,1
+2021,og,13,Naoto Tobe,Japan,2.24,1
+2021,og,14,Michael Mason,Canada,2.25,0
+2021,og,15,Dzmitry Nabokau,Belarus,2.25,0
+2021,og,16,Andriy Protsenko,Ukraine,2.25,0
+2021,og,17,Takashi Eto,Japan,2.21,0
+2021,og,18,Wang Yu,China,2.21,0
+2021,og,19,Majd Eddin Ghazal,Syria,2.21,0
+2021,og,20,Edgar Rivera,Mexico,2.21,0
+2021,og,21,Fernando Ferreira,Brazil,2.21,0
+2021,og,22,Thiago Moura,Brazil,2.21,0
+2021,og,23,Loïc Gasch,Switzerland,2.21,0
+2021,og,24,Mateusz Przybylko,Germany,2.21,0
+2021,og,25,Donald Thomas,Bahamas,2.21,0
+2021,og,26,Adrijus Glebauskas,Lithuania,2.17,0
+2021,og,27,Tihomir Ivanov,Bulgaria,2.17,0
+2021,og,28,Stefano Sottile,Italy,2.17,0
+2021,og,29,Luis Zayas,Cuba,2.17,0
+2021,og,30,Mathew Sawe,Kenya,2.17,0
+2021,og,31,Darryl Sullivan,United States,2.17,0
+2021,og,32,Jamal Wilson,Bahamas,2.17,0
+2021,og,33,Lee Hup Wei,Malaysia,,0
+2022,wc,1,Mutaz Essa Barshim,Qatar,2.37,1
+2022,wc,2,Woo Sang-hyeok,South Korea,2.35,1
+2022,wc,3,Andriy Protsenko,Ukraine,2.33,1
+2022,wc,4,Gianmarco Tamberi,Italy,2.33,1
+2022,wc,5,Shelby McEwen,United States,2.3,1
+2022,wc,6,Django Lovett,Canada,2.27,1
+2022,wc,6,Luis Enrique Zayas,Cuba,2.27,1
+2022,wc,8,Tomohiro Shinno,Japan,2.27,1
+2022,wc,9,JuVaughn Harrison,United States,2.27,1
+2022,wc,10,Joel Baden,Australia,2.27,1
+2022,wc,11,Yonathan Kapitolnik,Israel,2.24,1
+2022,wc,12,Mateusz Przybylko,Germany,2.24,1
+2022,wc,13,Edgar Rivera,Mexico,2.19,1
+2022,wc,14,Hamish Kerr,New Zealand,2.25,0
+2022,wc,15,Oleh Doroshchuk,Ukraine,2.25,0
+2022,wc,16,Marco Fassinotti,Italy,2.25,0
+2022,wc,17,Thomas Carmoy,Belgium,2.25,0
+2022,wc,18,Thiago Moura,Brazil,2.25,0
+2022,wc,19,Tobias Potye,Germany,2.21,0
+2022,wc,20,Ryoichi Akamatsu,Japan,2.21,0
+2022,wc,21,Carlos Layoy,Argentina,2.21,0
+2022,wc,22,Loïc Gasch,Switzerland,2.21,0
+2022,wc,23,Donald Thomas,Bahamas,2.21,0
+2022,wc,24,Joel Clarke-Khan,Great Britain,2.21,0
+2022,wc,25,Darius Carbin,United States,2.17,0
+2022,wc,26,Yual Reath,Australia,2.17,0
+2022,wc,27,Nauraj Singh Randhawa,Malaysia,,0
+2022,wc,28,Norbert Kobielski,Poland,,0
+2023,wc,1,Gianmarco Tamberi,Italy,2.36,1
+2023,wc,2,JuVaughn Harrison,United States,2.36,1
+2023,wc,3,Mutaz Essa Barshim,Qatar,2.33,1
+2023,wc,4,Luis Enrique Zayas,Cuba,2.33,1
+2023,wc,5,Tobias Potye,Germany,2.33,1
+2023,wc,6,Woo Sang-hyeok,South Korea,2.29,1
+2023,wc,7,Shelby McEwen,United States,2.29,1
+2023,wc,8,Ryoichi Akamatsu,Japan,2.25,1
+2023,wc,8,Brandon Starc,Australia,2.25,1
+2023,wc,10,Norbert Kobielski,Poland,2.25,1
+2023,wc,11,Andrii Protsenko,Ukraine,2.25,1
+2023,wc,12,Marco Fassinotti,Italy,2.2,1
+2023,wc,13,Oleh Doroshchuk,Ukraine,2.2,1
+2023,wc,14,Edgar Rivera,Mexico,2.25,0
+2023,wc,15,Thomas Carmoy,Belgium,2.25,0
+2023,wc,16,Fernando Ferreira,Brazil,2.25,0
+2023,wc,17,Donald Thomas,Bahamas,2.25,0
+2023,wc,18,Naoto Hasegawa,Japan,2.25,0
+2023,wc,19,Hamish Kerr,New Zealand,2.22,0
+2023,wc,20,Douwe Amels,Netherlands,2.22,0
+2023,wc,21,Sarvesh Anil Kushare,India,2.22,0
+2023,wc,22,Romaine Beckford,Jamaica,2.22,0
+2023,wc,23,Alperen Acet,Turkey,2.22,0
+2023,wc,24,Slavko Stević,Serbia,2.22,0
+2023,wc,25,Luis Castro,Puerto Rico,2.22,0
+2023,wc,26,Stefano Sottile,Italy,2.22,0
+2023,wc,27,Django Lovett,Canada,2.22,0
+2023,wc,28,Dmytro Nikitin,Ukraine,2.18,0
+2023,wc,29,Erik Portillo,Mexico,2.18,0
+2023,wc,30,Tihomir Ivanov,Bulgaria,2.18,0
+2023,wc,31,Tomohiro Shinno,Japan,2.18,0
+2023,wc,32,Gergely Török,Hungary,2.14,0
+2023,wc,33,Hichem Bouhanoun,Algeria,2.14,0
+2023,wc,34,Joel Baden,Australia,2.14,0
+2023,wc,35,Vernon Turner,United States,2.14,0
+2023,wc,36,Carlos Layoy,Argentina,,0
+2024,og,1,Hamish Kerr,New Zealand,2.36,1
+2024,og,2,Shelby McEwen,United States,2.36,1
+2024,og,3,Mutaz Essa Barshim,Qatar,2.34,1
+2024,og,4,Stefano Sottile,Italy,2.34,1
+2024,og,5,Ryoichi Akamatsu,Japan,2.31,1
+2024,og,6,Oleh Doroshchuk,Ukraine,2.31,1
+2024,og,7,Woo Sang-hyeok,South Korea,2.27,1
+2024,og,8,Tihomir Ivanov,Bulgaria,2.27,1
+2024,og,9,Jan Štefela,Czech Republic,2.22,1
+2024,og,10,Romaine Beckford,Jamaica,2.22,1
+2024,og,11,Gianmarco Tamberi,Italy,2.22,1
+2024,og,12,Brian Raats,South Africa,2.17,1
+2024,og,13,Brandon Starc,Australia,2.24,0
+2024,og,14,Luis Zayas,Cuba,2.24,0
+2024,og,15,Luis Castro,Puerto Rico,2.2,0
+2024,og,16,Fernando Ferreira,Brazil,2.2,0
+2024,og,17,Erick Portillo,Mexico,2.2,0
+2024,og,18,Edgar Rivera,Mexico,2.2,0
+2024,og,19,Thomas Carmoy,Belgium,2.2,0
+2024,og,20,JuVaughn Harrison,United States,2.2,0
+2024,og,21,Wang Zhen,China,2.2,0
+2024,og,22,Alperen Acet,Turkey,2.2,0
+2024,og,23,Yual Reath,Australia,2.2,0
+2024,og,24,Tomohiro Shinno,Japan,2.2,0
+2024,og,25,Sarvesh Kushare,India,2.15,0
+2024,og,26,Vladyslav Lavskyy,Ukraine,2.15,0
+2024,og,27,Joel Baden,Australia,2.15,0
+2024,og,28,Vernon Turner,United States,2.15,0
+2024,og,29,Donald Thomas,Bahamas,,0
+2024,og,30,Tobias Potye,Germany,,0
+2024,og,31,Andriy Protsenko,Ukraine,,0
+2025,wc,1,Hamish Kerr,New Zealand,2.36,1
+2025,wc,2,Woo Sang-hyeok,South Korea,2.34,1
+2025,wc,3,Jan Štefela,Czech Republic,2.31,1
+2025,wc,4,Oleh Doroshchuk,Ukraine,2.31,1
+2025,wc,5,JuVaughn Harrison,United States,2.28,1
+2025,wc,6,Sarvesh Kushare,India,2.28,1
+2025,wc,6,Tyus Wilson,United States,2.28,1
+2025,wc,8,Matteo Sioli,Italy,2.24,1
+2025,wc,8,Ryoichi Akamatsu,Japan,2.24,1
+2025,wc,10,Yuto Seko,Japan,2.2,1
+2025,wc,11,Yual Reath,Australia,2.2,1
+2025,wc,11,Thomas Carmoy,Belgium,2.2,1
+2025,wc,13,Romaine Beckford,Jamaica,,1
+2025,wc,14,Fu Chao-hsuan,Chinese Taipei,2.21,0
+2025,wc,15,Yonathan Kapitolnik,Israel,2.21,0
+2025,wc,16,Tomohiro Shinno,Japan,2.21,0
+2025,wc,17,Erick Portillo,Mexico,2.21,0
+2025,wc,18,Shelby Mcewen,United States,2.21,0
+2025,wc,19,Donald Thomas,Bahamas,2.21,0
+2025,wc,20,Edgar Rivera,Mexico,2.21,0
+2025,wc,21,Dmytro Nikitin,Ukraine,2.21,0
+2025,wc,22,Manuel Lando,Italy,2.16,0
+2025,wc,23,Stefano Sottile,Italy,2.16,0
+2025,wc,24,Vadym Kravchuk,Ukraine,2.16,0
+2025,wc,25,Brandon Starc,Australia,2.16,0
+2025,wc,26,Roman Anastasios,Australia,2.16,0
+2025,wc,27,Juozas Baikštys,Lithuania,2.16,0
+2025,wc,28,Tihomir Ivanov,Bulgaria,2.16,0
+2025,wc,29,Tobias Potye,Germany,2.16,0
+2025,wc,30,Raymond Richards,Jamaica,2.16,0
+2025,wc,31,Gianmarco Tamberi,Italy,2.16,0
+2025,wc,32,Mateusz Kołodziejski,Poland,2.16,0
+2025,wc,33,Thiago Moura,Brazil,2.16,0
+2025,wc,34,Luis Castro Rivera,Puerto Rico,,0
+2025,wc,35,Brian Raats,South Africa,,0

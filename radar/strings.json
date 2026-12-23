@@ -4,7 +4,7 @@
   "ctx": "ג׳ודו · לוס אנג׳לס 2028",
   "other": "English",
   "title_home": "הרדאר האולימפי של ישראל: כמה מדליות ישראל תביא מלוס אנג׳לס?",
-  "desc_home": "תחזית חיה למדליות של ישראל בלוס אנג׳לס 2028 בשבעה ענפים, מג׳ודו והתעמלות ועד גלישת רוח ומרתון. מתעדכנת אחרי כל תחרות, עם הסיכוי של כל ספורטאי.",
+  "desc_home": "תחזית חיה למדליות של ישראל בלוס אנג׳לס 2028 ב-11 ענפים, מג׳ודו והתעמלות ועד גלישת רוח ולקרוס. מתעדכנת אחרי כל תחרות, עם הסיכוי של כל ספורטאי.",
   "updated": "עודכן אחרי {ev} · {d}",
   "h1": "כמה מדליות ישראל תביא מלוס אנג׳לס?",
   "exp_lab": "מדליות צפויות",
@@ -28,7 +28,7 @@
   "share": "שתפו בוואטסאפ",
   "share_q": "אהבתם את התחזית?",
   "share_s": "שלחו אותה למי שעוקב אחרי הג׳ודו",
-  "share_home": "הרדאר האולימפי של ישראל: בדרך ל-{v} מדליות בלוס אנג׳לס 2028, בשבעה ענפים. סיכוי של {p} למדליה אחת לפחות.",
+  "share_home": "הרדאר האולימפי של ישראל: בדרך ל-{v} מדליות בלוס אנג׳לס 2028, ב-11 ענפים. סיכוי של {p} למדליה אחת לפחות.",
   "share_j": "{name}: {p} סיכוי למדליה בלוס אנג׳לס 2028. התחזית החיה ברדאר האולימפי של ישראל.",
   "share_jq": "עוקבים אחרי {name}?",
   "events_h": "התחרויות האחרונות",
@@ -44,7 +44,7 @@
   "lead": "בראש",
   "how_h": "איך זה עובד",
   "how_more": "להסבר המלא ולבדיקה מול טוקיו ופריז",
-  "footer": "הרדאר האולימפי של ישראל הוא פרויקט עצמאי מבית <a href=\"https://yonatanback.com/he/?utm_source=radar&utm_medium=footer\">Data Stories</a>. אין לו קשר לוועד האולימפי, לאיגודי הענפים או להתאחדויות העולמיות. תוצאות הג׳ודו מאתר ה-IJF, תוצאות ההתעמלות מאתר ה-FIG, תוצאות גלישת הרוח מאתר World Sailing, תוצאות השחייה מאתר World Aquatics, תוצאות המרתון של World Athletics דרך ויקיפדיה ותוצאות האופניים מאתר <a href=\"https://globalkeirin.com\">Global Keirin</a>. התחזית היא מודל, לא הבטחה.",
+  "footer": "הרדאר האולימפי של ישראל הוא פרויקט עצמאי מבית <a href=\"https://yonatanback.com/he/?utm_source=radar&utm_medium=footer\">Data Stories</a>. אין לו קשר לוועד האולימפי, לאיגודי הענפים או להתאחדויות העולמיות. תוצאות הג׳ודו מאתר ה-IJF, תוצאות ההתעמלות מאתר ה-FIG, תוצאות גלישת הרוח מאתר World Sailing, תוצאות השחייה מאתר World Aquatics, תוצאות המרתון והקפיצה לגובה של World Athletics דרך ויקיפדיה, תוצאות כדורעף החופים מאתר ה-FIVB, תוצאות הלקרוס מאתר World Lacrosse, תוצאות קפיצות הראווה מאתר Longines Timing ותוצאות האופניים מאתר <a href=\"https://globalkeirin.com\">Global Keirin</a>. התחזית היא מודל, לא הבטחה.",
   "men": "גברים",
   "women": "נשים",
   "upto": "עד {n} ק״ג",
@@ -314,11 +314,11 @@
   "m_how_keirin": "איך זה עובד באופניים",
   "rg_name": "הנבחרת באמנותית",
   "rg_h1": "כמה מדליות בהתעמלות אמנותית ישראל תביא מלוס אנג׳לס?",
-  "rg_lede": "חמש מתעמלות, שני תרגילים, ציון אחד לשניהם. בפריז ישראל זכתה בכסף. המודל לוקח כל ציון קבוצתי של בוגרות בתחרויות של התאחדות ההתעמלות העולמית מאז 2013, ומחשב כמה כל מדינה חזקה ועד כמה היא משתנה מתחרות לתחרות. אחר כך הוא משחק את התחרות הקבוצתית של לוס אנג׳לס 40 אלף פעם: מוקדמות, גמר של שמונה, פודיום.",
-  "rg_trend_h": "הסיכוי של ישראל למדליה, תחרות אחרי תחרות",
+  "rg_lede": "יש שתי תחרויות: הנבחרת, שזכתה בכסף בפריז, והיחידות, עם דניאלה מוניץ ומיטל סומקין. המספר למעלה סופר את שתיהן. המודל לוקח כל ציון קבוצתי של בוגרות בתחרויות של התאחדות ההתעמלות העולמית מאז 2013, ומחשב כמה כל מדינה חזקה ועד כמה היא משתנה מתחרות לתחרות. אחר כך הוא משחק את התחרות הקבוצתית של לוס אנג׳לס 40 אלף פעם: מוקדמות, גמר של שמונה, פודיום.",
+  "rg_trend_h": "הסיכוי של הנבחרת למדליה, תחרות אחרי תחרות",
   "rg_trend_sub": "אחרי כל תחרות קבוצתית בעולם, גם כשישראל לא התחרתה",
   "rg_trend_label": "הסיכוי של הנבחרת הקבוצתית של ישראל למדליה מאז פריז",
-  "rg_board_h": "מי מתחרה על הפודיום",
+  "rg_board_h": "מי מתחרה על הפודיום בנבחרות",
   "rg_board_sub": "14 הנבחרות החזקות היום, כמספר הנבחרות באולימפיאדה. ״עולם״ הוא המקום בקרב רב בפרנקפורט, אוגוסט 2026.",
   "rg_scores_h": "הציונים של ישראל מאז פריז",
   "rg_scores_sub": "קרב רב קבוצתי בכל תחרות, שני התרגילים יחד. אחרי פריז נכנס ספר חוקים חדש, ולכן הציונים נמוכים יותר.",
@@ -388,7 +388,7 @@
    ]
   ],
   "k_limits": [
-   "המקור מתחיל באוגוסט 2024, ולכן אי אפשר היה לבדוק את המודל על אולימפיאדה קודמת. בענפים האחרים זה נבדק.",
+   "המקור מתחיל באוגוסט 2024, ולכן אי אפשר היה לבדוק את המודל על אולימפיאדה קודמת. ברוב הענפים האחרים זה נבדק.",
    "נספר רק הקיירין. יעקובלב מתחרה גם בספרינט.",
    "המודל מניח שיעקובלב יעפיל לאולימפיאדה.",
    "כמה מרוצים טובים או רעים מזיזים את המספר שלו הרבה."
@@ -472,12 +472,16 @@
     "לכל מי שסיים מרתון בארבע האולימפיאדות האחרונות חושב הכושר שהיה לו באותו מרחק מהמשחקים. מזה יוצא הסיכוי למדליה."
    ],
    [
+    "לא כולם מסיימים",
+    "בארבע האולימפיאדות האחרונות אחד מכל שישה רצים פרש באמצע. לכן הסיכוי של כל אחד מוכפל ב-83%."
+   ],
+   [
     "מבחן",
     "המודל נבדק על לונדון, ריו, טוקיו ופריז, כל פעם בלי לראות את אותה אולימפיאדה. הוא היה קצת יותר טוב מסיכוי שווה לכולם, לא יותר מזה. מרתון קשה לחזות."
    ]
   ],
   "r_limits": [
-   "זו התחזית הכי פחות בטוחה ברדאר. קחו אותה כסדר גודל.",
+   "זו אחת התחזיות הכי פחות בטוחות ברדאר. קחו אותה כסדר גודל.",
    "הרבה מהרצים הטובים של קניה ואתיופיה מדלגים על אליפויות העולם, ולכן המודל יודע עליהם מעט.",
    "אליפויות אירופה ומרתוני ערים לא נספרים. ב-2026 ישראל זכתה בזהב הקבוצתי בבירמינגהם.",
    "המודל לא מכיר גילים, ולא יודע מי עוד ירוץ ב-2028.",
@@ -543,24 +547,202 @@
   "nx_1": "מחר",
   "nx_in": "בעוד {n} ימים",
   "trend_h": "מ-{a} מדליות ל-{b}: הדרך ללוס אנג׳לס עד עכשיו",
-  "trend_note": "באופני מסלול יש מספיק תוצאות רק מאוקטובר 2025. בגרף הראשי, לפני כן, הענף נספר לפי הערך הראשון שלו.",
+  "trend_note": "באופני מסלול יש מספיק תוצאות רק מאוקטובר 2025, ובלקרוס רק מנובמבר 2026. בגרף הראשי, לפני כן, כל אחד מהם נספר לפי הערך הראשון שלו.",
   "hm_h": "הכי סביר: {n} מדליות",
   "hm_h1": "הכי סביר: מדליה אחת",
   "hm_h5": "הכי סביר: 5 מדליות או יותר",
   "hm_sub": "הסיכוי לכל מספר של מדליות ישראליות בלוס אנג׳לס",
   "hm_axis": "מספר המדליות",
   "hm_under": "פחות מ-1%",
-  "hm_goal": "הוועד האולימפי שם יעד של {n} מדליות בלוס אנג׳לס. לפי הרדאר, הסיכוי ל-{n} או יותר בשבעת הענפים שהוא מכסה הוא {p}. אבל הפתעות קורות: 19 חודשים לפני פריז המודל נתן לענבר לניר 5% ולפיטר פלצ׳יק 15%, ושניהם לקחו מדליה.",
+  "hm_goal": "הוועד האולימפי שם יעד של {n} מדליות בלוס אנג׳לס. לפי הרדאר, הסיכוי ל-{n} או יותר ב-11 הענפים שהוא מכסה הוא {p}. אבל הפתעות קורות: 19 חודשים לפני פריז המודל נתן לענבר לניר 5% ולפיטר פלצ׳יק 15%, ושניהם לקחו מדליה.",
   "nx_h": "התחרויות הבאות",
   "nx_who": "לעקוב אחרי: {names}",
-  "nx_ent": "רשומים: {names}"
+  "nx_ent": "רשומים: {names}",
+  "nav_beach": "חופים",
+  "sp_beach": "כדורעף חופים",
+  "sp_beach_sub": "{name} {p}",
+  "m_how_beach": "איך זה עובד בכדורעף חופים",
+  "bv_h1": "כמה מדליות בכדורעף חופים ישראל תביא מלוס אנג׳לס?",
+  "nav_lax": "לקרוס",
+  "sp_lax": "לקרוס",
+  "sp_lax_sub": "{name} {p}",
+  "m_how_lax": "איך זה עובד בלקרוס",
+  "lx_h1": "כמה מדליות בלקרוס ישראל תביא מלוס אנג׳לס?",
+  "nav_high": "גובה",
+  "sp_high": "קפיצה לגובה",
+  "sp_high_sub": "{name} {p}",
+  "m_how_high": "איך זה עובד בקפיצה לגובה",
+  "hj_h1": "כמה מדליות בקפיצה לגובה ישראל תביא מלוס אנג׳לס?",
+  "nav_horse": "סוסים",
+  "sp_horse": "קפיצות ראווה",
+  "sp_horse_sub": "{name} {p}",
+  "m_how_horse": "איך זה עובד בקפיצות ראווה",
+  "jp_h1": "כמה מדליות בקפיצות ראווה ישראל תביא מלוס אנג׳לס?",
+  "c_opp_t": "יריבה",
+  "c_gymf": "מתעמלת",
+  "bv_name": "אלעזר וקוזמיצוב",
+  "bv_lede": "איילון אלעזר וקווין קוזמיצוב הם הזוג שעשה את הקפיצה הגדולה של 2026: ניצחון בטורניר בשיאמן במאי, ומדליית ארד בסבב הבכיר באיטפמה, ברזיל, בדצמבר. המודל לוקח יותר מ-60 אלף משחקים של גברים מאז 2009, נותן דירוג לכל שחקן, ומשחק את הטורניר של לוס אנג׳לס 40 אלף פעם.",
+  "bv_board_h": "מי מתחרה על הפודיום",
+  "bv_board_sub": "12 הזוגות עם הסיכוי הגבוה ביותר. ״יעפילו״ הוא הסיכוי להיות באולימפיאדה: 24 זוגות, עד שניים מכל מדינה.",
+  "bv_c_who": "זוג",
+  "bv_c_3": "יעפילו",
+  "bv_c_wl": "נצ׳-הפ׳",
+  "bv_trend_h": "כמעט אפס, ואז 2026",
+  "bv_trend_sub": "הסיכוי של אלעזר וקוזמיצוב למדליה אחרי כל טורניר שלהם",
+  "bv_res_h": "הטורנירים האחרונים שלהם",
+  "bv_res_sub": "עד איפה הם הגיעו, וכמה משחקים ניצחו והפסידו",
+  "bs_pool": "שלב הבתים",
+  "bs_r24": "סיבוב ראשון",
+  "bs_r16": "שמינית גמר",
+  "bs_qf": "רבע גמר",
+  "bs_fourth": "מקום 4",
+  "bs_bronze": "ארד",
+  "bs_silver": "כסף",
+  "bs_gold": "זהב",
+  "bv_share": "הרדאר האולימפי של ישראל: לאלעזר וקוזמיצוב יש {p} סיכוי למדליה בכדורעף חופים בלוס אנג׳לס 2028.",
+  "bv_share_q": "עוקבים אחרי הזוג?",
+  "bv_share_s": "שלחו את זה למי שאוהב כדורעף",
+  "bv_steps": [
+   [
+    "דירוג לכל שחקן",
+    "כמו בשחמט: ניצחון על זוג חזק מעלה הרבה, על זוג חלש מעט. הדירוג הוא של השחקן, ולכן הוא עובר איתו כשהוא מחליף שותף."
+   ],
+   [
+    "משחקים את לוס אנג׳לס 40 אלף פעם",
+    "24 זוגות, בתים, ואז נוקאאוט. הדירוגים זזים קצת בכל פעם, כי נשארו 19 חודשים ומישהו ישתפר."
+   ],
+   [
+    "נבדק על העבר",
+    "על לונדון, טוקיו ופריז, 19 חודשים מראש: טוב יותר מסיכוי שווה לכולם. במקור שלנו חסרים המשחקים של ריו."
+   ]
+  ],
+  "bv_limits": [
+   "כמעט כל הסיכוי נבנה בשנה אחת. כמה טורנירים חלשים יורידו אותו מהר.",
+   "המודל מניח שהזוגות של היום יישארו יחד עד 2028.",
+   "הדרך לאולימפיאדה מפושטת: המודל שולח את הזוגות החזקים, ולא מחשב את נקודות הדירוג.",
+   "נספר רק הטורניר של הגברים."
+  ],
+  "bv_src": "תוצאות המשחקים מאתר התאחדות הכדורעף העולמית (FIVB).",
+  "lx_name": "נבחרת הלקרוס",
+  "lx_lede": "לקרוס חוזר לאולימפיאדה בגרסה קצרה, שש שחקניות בכל קבוצה, עם שש נבחרות בלבד. נבחרת הנשים של ישראל היא אלופת אירופה בגרסה הזו, אחרי 11-10 על בריטניה בגמר בנובמבר, ובאותו קיץ זכתה בארד באליפות העולם במשחק המלא. עכשיו צריך להעפיל.",
+  "lx_board_h": "שש נבחרות, שלוש מדליות",
+  "lx_board_sub": "הנבחרות עם הסיכוי הגבוה ביותר. ״יעפילו״ הוא הסיכוי להיות באולימפיאדה. ארצות הברית שם כמארחת.",
+  "lx_c_res": "תוצאה",
+  "lx_res_h": "המשחקים של ישראל ב-2026",
+  "lx_res_sub": "אליפות העולם שוחקה 10 על 10, אליפות אירופה בגרסה האולימפית",
+  "lx_trend_h": "הסיכוי למדליה",
+  "lx_trend_sub": "אחרי כל אליפות",
+  "lx_share": "הרדאר האולימפי של ישראל: לנבחרת הנשים בלקרוס יש {p} סיכוי למדליה בלוס אנג׳לס 2028.",
+  "lx_share_q": "הכרתם את הנבחרת הזו?",
+  "lx_share_s": "שלחו את זה למי שיופתע",
+  "lx_steps": [
+   [
+    "חוזק לכל נבחרת",
+    "מ-176 משחקים בין נבחרות ב-2025 וב-2026, לפי חלקה של כל נבחרת בשערים. משחק במגרש המלא שווה חצי ממשחק בגרסה האולימפית."
+   ],
+   [
+    "הדרך ללוס אנג׳לס",
+    "ארבעה מקומות באליפות העולם באוקטובר 2027, עד שלושה ליבשת, ואז טורניר העפלה אחרון ב-2028."
+   ],
+   [
+    "משחקים את לוס אנג׳לס 40 אלף פעם",
+    "כל נבחרת נגד כל נבחרת, שתי הראשונות לגמר, השלישית והרביעית על הארד."
+   ]
+  ],
+  "lx_limits": [
+   "אי אפשר היה לבדוק את המודל על אולימפיאדה קודמת, כי הגרסה הזו עוד לא הייתה באולימפיאדה.",
+   "הנבחרות מיבשות שונות כמעט לא נפגשות. ההשוואה ביניהן נשענת על מעט משחקים.",
+   "אנגליה, סקוטלנד וויילס משחקות באולימפיאדה כבריטניה. המודל משתמש בתוצאות של אנגליה.",
+   "נבחרת ההאודנושוני, מהחזקות בעולם, לא נספרת: היא לא מוכרת כמדינה באולימפיאדה.",
+   "העמוד זז רק אחרי אליפות. הבאה היא אליפות העולם באוקטובר 2027."
+  ],
+  "lx_src": "התוצאות מאתר World Lacrosse ומוויקיפדיה.",
+  "hj_name": "יונתן קפיטולניק",
+  "hj_lede": "יונתן קפיטולניק קפץ 2.31 מטר, סיים במקום ה-11 בעולם בגיל 19, וחזר מפציעה שעלתה לו ב-2023. באוגוסט הוא היה חמישי באליפות אירופה. המודל לוקח את המקומות באליפויות העולם ובאולימפיאדות, ובודק מה קרה לקופצים עם כושר דומה באולימפיאדות הקודמות.",
+  "hj_board_h": "מה קרה לקופצים עם כושר דומה",
+  "hj_board_sub": "כל מי שקפץ באולימפיאדה מ-2012 עד 2024, לפי המקום הממוצע שלו באליפויות הגדולות באותו מרחק זמן מהאולימפיאדה. קפיטולניק: 14.",
+  "hj_c_n": "קופצים",
+  "hj_none": "לא קפצו באליפות גדולה בשנים שלפני",
+  "hj_c_h": "גובה",
+  "hj_res_h": "האליפויות שלו מאז 2024",
+  "hj_res_sub": "הגובה במטרים והמקום",
+  "hj_trend_h": "הסיכוי למדליה",
+  "hj_trend_sub": "אחרי כל אליפות גדולה",
+  "hj_share": "הרדאר האולימפי של ישראל: ליונתן קפיטולניק יש {p} סיכוי למדליה בקפיצה לגובה בלוס אנג׳לס 2028.",
+  "hj_share_q": "עוקבים אחרי קפיטולניק?",
+  "hj_share_s": "שלחו את זה למי שאוהב אתלטיקה",
+  "hj_steps": [
+   [
+    "כושר לכל קופץ",
+    "ממוצע של המקומות באליפויות העולם ובאולימפיאדות בארבע השנים האחרונות. תוצאה חדשה שווה יותר מתוצאה ישנה."
+   ],
+   [
+    "השוואה לעבר",
+    "לכל מי שקפץ בארבע האולימפיאדות האחרונות חושב הכושר שהיה לו באותו מרחק מהמשחקים. מזה יוצא הסיכוי למדליה."
+   ],
+   [
+    "מבחן",
+    "המודל נבדק על לונדון, ריו, טוקיו ופריז, כל פעם בלי לראות את אותה אולימפיאדה. הוא היה קצת יותר טוב מסיכוי שווה לכולם."
+   ]
+  ],
+  "hj_limits": [
+   "אליפויות אירופה, אליפויות העולם באולמות והגבהים עצמם לא נכנסים לחישוב. לכן המקום החמישי באוגוסט לא הזיז את המספר.",
+   "המודל לא מכיר גילים. קפיטולניק בן 24, וזה כנראה לטובתו.",
+   "המודל מניח שהוא יעפיל לאולימפיאדה.",
+   "העמוד זז רק אחרי אליפות עולם. הבאה היא בבייג׳ינג בספטמבר 2027."
+  ],
+  "hj_src": "התוצאות מוויקיפדיה, לפי World Athletics.",
+  "jp_name": "דניאל בלומן",
+  "jp_lede": "דניאל בלומן הוא מספר 9 בעולם. בענף הזה אותו אדם יכול לזכות היום ולהפיל שני מכשולים מחר, אז גם לטובים ביותר אין יותר מ-20 ומשהו אחוז. באליפות העולם באוגוסט הוא סיים במקום ה-43. המודל לוקח 1,643 תחרויות ברמה הבכירה, משלב את הדירוג העולמי, ומשחק את גמר היחידים 40 אלף פעם.",
+  "jp_who_h": "מי יכול לעשות את זה",
+  "jp_who_sub": "הסיכוי של כל אחד למדליה אישית",
+  "jp_board_h": "מי מתחרה על הפודיום",
+  "jp_board_sub": "12 הרוכבים והרוכבות עם הסיכוי הגבוה ביותר, והישראלים. ״עולמי״ הוא הדירוג העולמי הרשמי.",
+  "jp_c_who": "רוכב",
+  "jp_c_3": "עולמי",
+  "jp_c_n": "מתחרים",
+  "jp_trend_h": "הסיכוי של דניאל בלומן למדליה",
+  "jp_trend_sub": "נקודה אחרי פריז ובתחילת כל רבעון",
+  "jp_res_h": "התחרויות הגדולות של דניאל בלומן ב-2026",
+  "jp_res_sub": "רק תחרויות שמופיעות במקור שלנו. הוא רכב בעוד תחרויות בארצות הברית.",
+  "jp_share": "הרדאר האולימפי של ישראל: לישראל יש {p} סיכוי למדליה אישית בקפיצות ראווה בלוס אנג׳לס 2028.",
+  "jp_share_q": "עוקבים אחרי בלומן?",
+  "jp_share_s": "שלחו את זה למי שאוהב סוסים",
+  "jp_steps": [
+   [
+    "חוזק לכל רוכב",
+    "לפי המקום שלו מול כל מי שרכב באותה תחרות. תוצאה חדשה שווה יותר מישנה. לזה מצטרף הדירוג העולמי הרשמי."
+   ],
+   [
+    "משחקים את לוס אנג׳לס 40 אלף פעם",
+    "60 רוכבים, עד שלושה מכל מדינה, מוקדמות וגמר. המזל גדול, כמו במציאות."
+   ],
+   [
+    "נבדק על העבר",
+    "על פריז ועל האליפויות הגדולות של 2019 עד 2026. רוכבים שקיבלו יותר מ-5% היו אמורים לזכות יחד ב-8 מדליות, וזכו ב-8. אבל המודל היה רק קצת יותר טוב מסיכוי שווה לכולם."
+   ]
+  ],
+  "jp_limits": [
+   "נספרת רק התחרות האישית. לתחרות הקבוצתית אין כאן עדיין מודל.",
+   "המודל מכיר את הרוכב, לא את הסוס. סוס טוב שנפצע או נמכר משנה הכול.",
+   "חסרות במקור רוב התחרויות של 2016 עד 2018 ו-2020 עד 2021.",
+   "המודל מניח שישראל תעפיל עם נבחרת, ולכן עם יותר מרוכב אחד."
+  ],
+  "jp_src": "התוצאות והדירוג מאתר Longines Timing (הנתונים של Hippodata).",
+  "rs_h": "תחרות היחידות: מוניץ וסומקין",
+  "rs_sub": "הסיכוי של כל אחת למדליה בקרב רב אישי",
+  "rs_line": "{f} להגיע לגמר · מקום {n} באליפות העולם 2026",
+  "rs_board_h": "מי מתחרה על הפודיום ביחידות",
+  "rs_board_sub": "עשר המתעמלות עם הסיכוי הגבוה ביותר, והישראליות. ״עולם״ הוא המקום באליפות העולם, אוגוסט 2026.",
+  "rs_how": "אותה שיטה כמו בנבחרת, עם מתעמלת במקום מדינה: 24 מתעמלות, עד שתיים ממדינה, וגמר של עשר. נבדק על כל אליפויות העולם והאולימפיאדות מאז 2015: 26 מתעמלות קיבלו 50% ומעלה 19 חודשים מראש, ו-65% מהן זכו במדליה.",
+  "lx_c_team": "נבחרת"
  },
  "en": {
   "brand": "Israel Olympics Radar",
   "ctx": "Judo · Los Angeles 2028",
   "other": "עברית",
   "title_home": "Israel Olympics Radar: how many medals will Israel win in Los Angeles?",
-  "desc_home": "A live forecast of Israel's medals at Los Angeles 2028 in seven sports, from judo and gymnastics to windsurfing and the marathon. It updates after every competition, with odds for every athlete.",
+  "desc_home": "A live forecast of Israel's medals at Los Angeles 2028 in 11 sports, from judo and gymnastics to windsurfing and lacrosse. It updates after every competition, with odds for every athlete.",
   "updated": "Updated after {ev} · {d}",
   "h1": "How many medals will Israel win in Los Angeles?",
   "exp_lab": "expected medals",
@@ -584,7 +766,7 @@
   "share": "Share on WhatsApp",
   "share_q": "Liked the forecast?",
   "share_s": "Send it to someone who follows judo",
-  "share_home": "Israel Olympics Radar: on course for {v} medals at Los Angeles 2028, in seven sports. {p} chance of at least one.",
+  "share_home": "Israel Olympics Radar: on course for {v} medals at Los Angeles 2028, in 11 sports. {p} chance of at least one.",
   "share_j": "{name}: {p} chance of a medal at Los Angeles 2028. The live forecast is on Israel Olympics Radar.",
   "share_jq": "Following {name}?",
   "events_h": "Latest competitions",
@@ -600,7 +782,7 @@
   "lead": "Leader",
   "how_h": "How it works",
   "how_more": "The full method, and the test against Tokyo and Paris",
-  "footer": "Israel Olympics Radar is an independent project from <a href=\"https://yonatanback.com/?utm_source=radar&utm_medium=footer\">Data Stories</a>. It is not affiliated with the Olympic Committee, the sports associations or the international federations. Judo results from the IJF, gymnastics results from the FIG, windsurfing results from World Sailing, swimming times from World Aquatics, marathon results from World Athletics through Wikipedia, track cycling results from <a href=\"https://globalkeirin.com\">Global Keirin</a>. The forecast is a model, not a promise.",
+  "footer": "Israel Olympics Radar is an independent project from <a href=\"https://yonatanback.com/?utm_source=radar&utm_medium=footer\">Data Stories</a>. It is not affiliated with the Olympic Committee, the sports associations or the international federations. Judo results from the IJF, gymnastics results from the FIG, windsurfing results from World Sailing, swimming times from World Aquatics, marathon and high jump results from World Athletics through Wikipedia, beach volleyball results from the FIVB, lacrosse results from World Lacrosse, show jumping results from Longines Timing, track cycling results from <a href=\"https://globalkeirin.com\">Global Keirin</a>. The forecast is a model, not a promise.",
   "men": "Men",
   "women": "Women",
   "upto": "-{n} kg",
@@ -870,11 +1052,11 @@
   "m_how_keirin": "How it works in cycling",
   "rg_name": "Israel's rhythmic group",
   "rg_h1": "How many rhythmic gymnastics medals will Israel win in Los Angeles?",
-  "rg_lede": "Five gymnasts, two routines, one score for both. Israel won silver in Paris. The model takes every senior group score at International Gymnastics Federation competitions since 2013 and works out how strong each country is and how much it swings. Then it plays the Los Angeles group event 40,000 times: qualifying, a final of eight, a podium.",
-  "rg_trend_h": "Israel's medal chance, competition by competition",
+  "rg_lede": "There are two events: the group, which won silver in Paris, and the individual, with Daniela Munits and Meital Maayan Sumkin. The number above counts both. The model takes every senior group score at International Gymnastics Federation competitions since 2013 and works out how strong each country is and how much it swings. Then it plays the Los Angeles group event 40,000 times: qualifying, a final of eight, a podium.",
+  "rg_trend_h": "The group's medal chance, competition by competition",
   "rg_trend_sub": "After every group competition in the world, also the ones Israel skipped",
   "rg_trend_label": "The Israeli group's chance of a medal since Paris",
-  "rg_board_h": "Who is in the running",
+  "rg_board_h": "Who is in the running, groups",
   "rg_board_sub": "The 14 strongest groups today, the number that go to the Olympics. \"Worlds\" is the place in the all-around in Frankfurt, August 2026.",
   "rg_scores_h": "Israel's scores since Paris",
   "rg_scores_sub": "Group all-around at every competition, both routines together. New rules came in after Paris, so scores are lower.",
@@ -944,7 +1126,7 @@
    ]
   ],
   "k_limits": [
-   "The source starts in August 2024, so the model could not be tested on an earlier Olympics. In the other sports it was.",
+   "The source starts in August 2024, so the model could not be tested on an earlier Olympics. In most other sports it was.",
    "Only the keirin is counted. Yakovlev also rides the sprint.",
    "The model assumes Yakovlev qualifies for the Games.",
    "A few good or bad races move his number a lot."
@@ -1028,12 +1210,16 @@
     "Every finisher at the last four Olympics gets the form they had at the same distance from the Games. That gives the chance of a medal."
    ],
    [
+    "Not everyone finishes",
+    "At the last four Olympics one runner in six dropped out. So everyone's chance is multiplied by 83%."
+   ],
+   [
     "The test",
     "The model was tested on London, Rio, Tokyo and Paris, each time without seeing that Games. It did a bit better than giving everyone the same chance, not more. The marathon is hard to predict."
    ]
   ],
   "r_limits": [
-   "This is the shakiest forecast on the radar. Take it as a rough size.",
+   "This is one of the least certain forecasts on the radar. Take it as a rough size.",
    "Many of the best runners from Kenya and Ethiopia skip the Worlds, so the model knows little about them.",
    "European Championships and city marathons are not counted. Israel won the team gold in Birmingham in 2026.",
    "The model does not know ages, and who will still be running in 2028.",
@@ -1099,16 +1285,194 @@
   "nx_1": "tomorrow",
   "nx_in": "in {n} days",
   "trend_h": "From {a} medals to {b}: the road to Los Angeles so far",
-  "trend_note": "Track cycling has enough results only from October 2025. Before that, the main chart counts it at its first value.",
+  "trend_note": "Track cycling has enough results only from October 2025, and lacrosse only from November 2026. Before that, the main chart counts each of them at its first value.",
   "hm_h": "The likeliest result: {n} medals",
   "hm_h1": "The likeliest result: one medal",
   "hm_h5": "The likeliest result: 5 medals or more",
   "hm_sub": "The chance of each number of Israeli medals in Los Angeles",
   "hm_axis": "Number of medals",
   "hm_under": "under 1%",
-  "hm_goal": "Israel's Olympic Committee has set a goal of {n} medals in Los Angeles. For {n} or more in the seven sports it covers, the radar's chance is {p}. But surprises happen: 19 months before Paris the model gave Inbar Lanir 5% and Peter Paltchik 15%, and both won a medal.",
+  "hm_goal": "Israel's Olympic Committee has set a goal of {n} medals in Los Angeles. For {n} or more in the 11 sports it covers, the radar's chance is {p}. But surprises happen: 19 months before Paris the model gave Inbar Lanir 5% and Peter Paltchik 15%, and both won a medal.",
   "nx_h": "Next up",
   "nx_who": "Follow: {names}",
-  "nx_ent": "Entered: {names}"
+  "nx_ent": "Entered: {names}",
+  "nav_beach": "Beach",
+  "sp_beach": "Beach volleyball",
+  "sp_beach_sub": "{name} {p}",
+  "m_how_beach": "How it works in beach volleyball",
+  "bv_h1": "How many beach volleyball medals will Israel win in Los Angeles?",
+  "nav_lax": "Lacrosse",
+  "sp_lax": "Lacrosse",
+  "sp_lax_sub": "{name} {p}",
+  "m_how_lax": "How it works in lacrosse",
+  "lx_h1": "How many lacrosse medals will Israel win in Los Angeles?",
+  "nav_high": "High jump",
+  "sp_high": "High jump",
+  "sp_high_sub": "{name} {p}",
+  "m_how_high": "How it works in high jump",
+  "hj_h1": "How many high jump medals will Israel win in Los Angeles?",
+  "nav_horse": "Riding",
+  "sp_horse": "Show jumping",
+  "sp_horse_sub": "{name} {p}",
+  "m_how_horse": "How it works in show jumping",
+  "jp_h1": "How many show jumping medals will Israel win in Los Angeles?",
+  "c_opp_t": "Opponent",
+  "c_gymf": "Gymnast",
+  "bv_name": "Elazar and Cuzmiciov",
+  "bv_lede": "Eylon Elazar and Kevin Cuzmiciov made the big jump of 2026: a win in Xiamen in May, and bronze on the top tour in Itapema, Brazil, in December. The model takes more than 60,000 men's matches since 2009, gives every player a rating, and plays the Los Angeles tournament 40,000 times.",
+  "bv_board_h": "Who is in the running",
+  "bv_board_sub": "The 12 pairs with the best odds. \"Qualify\" is the chance of being at the Olympics: 24 pairs, two per country at most.",
+  "bv_c_who": "Pair",
+  "bv_c_3": "Qualify",
+  "bv_c_wl": "W-L",
+  "bv_trend_h": "Close to zero, and then came 2026",
+  "bv_trend_sub": "Elazar and Cuzmiciov's chance of a medal after each of their tournaments",
+  "bv_res_h": "Their latest tournaments",
+  "bv_res_sub": "How far they got, and matches won and lost",
+  "bs_pool": "Group stage",
+  "bs_r24": "First knockout round",
+  "bs_r16": "Round of 16",
+  "bs_qf": "Quarter-final",
+  "bs_fourth": "4th place",
+  "bs_bronze": "Bronze",
+  "bs_silver": "Silver",
+  "bs_gold": "Gold",
+  "bv_share": "Israel Olympics Radar: Elazar and Cuzmiciov have a {p} chance of a beach volleyball medal at Los Angeles 2028.",
+  "bv_share_q": "Following the pair?",
+  "bv_share_s": "Send it to someone who loves volleyball",
+  "bv_steps": [
+   [
+    "A rating for every player",
+    "Like in chess: beating a strong pair is worth a lot, beating a weak one a little. The rating belongs to the player, so it moves with him to a new partner."
+   ],
+   [
+    "Play Los Angeles 40,000 times",
+    "24 pairs, a group stage, then knockout. The ratings move a little each time, because 19 months are left and someone will improve."
+   ],
+   [
+    "Tested on the past",
+    "On London, Tokyo and Paris, 19 months ahead: better than giving everyone the same chance. Rio is missing from our source."
+   ]
+  ],
+  "bv_limits": [
+   "Almost all of this chance was built in one year. A few weak tournaments would bring it down fast.",
+   "The model assumes today's pairs stay together until 2028.",
+   "The road to the Olympics is simplified: the model sends the strongest pairs and does not count ranking points.",
+   "Only the men's tournament is counted."
+  ],
+  "bv_src": "Match results from the International Volleyball Federation (FIVB).",
+  "lx_name": "Israel's lacrosse team",
+  "lx_lede": "Lacrosse is back at the Olympics in a short form called sixes, six players a side, with only six teams. Israel's women are European champions in it, after an 11-10 win over Great Britain in the November final, and that same summer they won bronze at the Worlds in the full game. Now they have to qualify.",
+  "lx_board_h": "Six teams, three medals",
+  "lx_board_sub": "The teams with the best odds. \"Qualify\" is the chance of being at the Olympics. The United States is in as host.",
+  "lx_c_res": "Score",
+  "lx_res_h": "Israel's games in 2026",
+  "lx_res_sub": "The Worlds were played 10-a-side, the Europeans in the Olympic format",
+  "lx_trend_h": "The chance of a medal",
+  "lx_trend_sub": "After every championship",
+  "lx_share": "Israel Olympics Radar: Israel's women's lacrosse team has a {p} chance of a medal at Los Angeles 2028.",
+  "lx_share_q": "Did you know about this team?",
+  "lx_share_s": "Send it to someone who will be surprised",
+  "lx_steps": [
+   [
+    "A strength for every team",
+    "From 176 games between national teams in 2025 and 2026, by each team's share of the goals. A game in the full version counts half as much as one in the Olympic format."
+   ],
+   [
+    "The road to Los Angeles",
+    "Four places at the Worlds in October 2027, three per continent at most, and then a last qualifier in 2028."
+   ],
+   [
+    "Play Los Angeles 40,000 times",
+    "Everyone plays everyone, the top two meet in the final, third and fourth play for bronze."
+   ]
+  ],
+  "lx_limits": [
+   "There was no past Olympics to test the model on: this format has never been played at one.",
+   "Teams from different continents rarely meet. Comparing them rests on few games.",
+   "England, Scotland and Wales play the Olympics as Great Britain. The model uses England's results.",
+   "The Haudenosaunee, one of the best teams in the world, are not counted: they are not recognized as an Olympic country.",
+   "This page moves only after a championship. The next is the Worlds in October 2027."
+  ],
+  "lx_src": "Results from World Lacrosse and Wikipedia.",
+  "hj_name": "Yonatan Kapitolnik",
+  "hj_lede": "Yonatan Kapitolnik has jumped 2.31 metres, was 11th in the world at 19, and came back from an injury that cost him 2023. In August he was fifth at the European Championships. The model takes places at World Championships and Olympics, and checks what happened to jumpers in similar form at past Games.",
+  "hj_board_h": "What happened to jumpers in similar form",
+  "hj_board_sub": "Everyone who jumped at the Olympics from 2012 to 2024, by average place at the big championships the same time before the Games. Kapitolnik: 14.",
+  "hj_c_n": "Jumpers",
+  "hj_none": "No big championship in the years before",
+  "hj_c_h": "Height",
+  "hj_res_h": "His championships since 2024",
+  "hj_res_sub": "Height in metres, and place",
+  "hj_trend_h": "The chance of a medal",
+  "hj_trend_sub": "After every big championship",
+  "hj_share": "Israel Olympics Radar: Yonatan Kapitolnik has a {p} chance of a high jump medal at Los Angeles 2028.",
+  "hj_share_q": "Following Kapitolnik?",
+  "hj_share_s": "Send it to someone who loves athletics",
+  "hj_steps": [
+   [
+    "A form number for every jumper",
+    "An average of places at World Championships and Olympics over the last four years. A new result counts more than an old one."
+   ],
+   [
+    "A look at the past",
+    "Everyone who jumped at the last four Games gets the form they had at the same distance from the Olympics. That gives the chance of a medal."
+   ],
+   [
+    "The test",
+    "The model was tested on London, Rio, Tokyo and Paris, each time without seeing that Games. It was a little better than giving everyone the same chance."
+   ]
+  ],
+  "hj_limits": [
+   "European Championships, World Indoors and the heights themselves are not in the calculation. So the fifth place in August did not move the number.",
+   "The model does not know ages. Kapitolnik is 24, which probably helps him.",
+   "The model assumes he qualifies for the Olympics.",
+   "This page moves only after a World Championships. The next is in Beijing in September 2027."
+  ],
+  "hj_src": "Results from Wikipedia, after World Athletics.",
+  "jp_name": "Daniel Bluman",
+  "jp_lede": "Daniel Bluman is number 9 in the world. In this sport the same rider can win today and knock down two fences tomorrow, so even the best are only a little over 20%. At the Worlds in August he finished 43rd. The model takes 1,643 top-level classes, adds the world ranking, and plays the individual event 40,000 times.",
+  "jp_who_h": "Who can do it",
+  "jp_who_sub": "Each one's chance of an individual medal",
+  "jp_board_h": "Who is in the running",
+  "jp_board_sub": "The 12 riders with the best odds, and the Israelis. \"World\" is the official world ranking.",
+  "jp_c_who": "Rider",
+  "jp_c_3": "World",
+  "jp_c_n": "Starters",
+  "jp_trend_h": "Daniel Bluman's chance of a medal",
+  "jp_trend_sub": "A point after Paris and at the start of every quarter",
+  "jp_res_h": "Daniel Bluman's big classes in 2026",
+  "jp_res_sub": "Only classes that are in our source. He rode more shows in the United States.",
+  "jp_share": "Israel Olympics Radar: Israel has a {p} chance of an individual show jumping medal at Los Angeles 2028.",
+  "jp_share_q": "Following Bluman?",
+  "jp_share_s": "Send it to someone who loves horses",
+  "jp_steps": [
+   [
+    "A strength for every rider",
+    "By place against everyone who rode the same class, with new results counting more than old ones. The official world ranking is added to that."
+   ],
+   [
+    "Play Los Angeles 40,000 times",
+    "60 riders, three per country at most, a qualifier and a final. Luck is large, as in real life."
+   ],
+   [
+    "Tested on the past",
+    "On Paris and the big championships from 2019 to 2026. Riders given more than 5% should have won 8 medals between them, and they won 8. But the model was only a little better than giving everyone the same chance."
+   ]
+  ],
+  "jp_limits": [
+   "Only the individual event is counted. There is no model for the team event yet.",
+   "The model knows the rider, not the horse. A good horse that gets hurt or sold changes everything.",
+   "Most classes of 2016 to 2018 and 2020 to 2021 are missing from the source.",
+   "The model assumes Israel qualifies a team, and so more than one rider."
+  ],
+  "jp_src": "Results and ranking from Longines Timing (data by Hippodata).",
+  "rs_h": "The individual event: Munits and Sumkin",
+  "rs_sub": "Each one's chance of a medal in the individual all-around",
+  "rs_line": "{f} to reach the final · No. {n} at the 2026 Worlds",
+  "rs_board_h": "Who is in the running, individual",
+  "rs_board_sub": "The ten gymnasts with the best odds, and the Israelis. \"Worlds\" is the place at the World Championships, August 2026.",
+  "rs_how": "The same method as for the group, with a gymnast in place of a country: 24 gymnasts, two per country at most, and a final of ten. Tested on every Worlds and Olympics since 2015: 26 gymnasts got 50% or more 19 months ahead, and 65% of them won a medal.",
+  "lx_c_team": "Team"
  }
 }

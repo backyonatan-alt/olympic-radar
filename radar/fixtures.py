@@ -1,16 +1,17 @@
 """The coming competitions of every sport, for the "Next up" box: writes radar/fixtures.json.
 
-Judo (with the entry lists), floor, the rhythmic group and windsurfing come from the federations' own calendars. Cycling, swimming
-and the marathon have no calendar a script can read, so theirs are typed in fixtures.csv, a source per row: add new ones there.
+Judo (with the entry lists), floor, rhythmic, windsurfing and beach volleyball come from the federations' own calendars. Cycling, swimming,
+athletics and lacrosse have no calendar a script can read, so theirs are typed in fixtures.csv, a source per row: add new ones there.
 Only competitions that the sport's model counts are kept.
 """
-import csv, datetime, importlib.util, json, os, re, time
+import csv, datetime, importlib.util, json, os, re, sys, time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 AHEAD = 60          # entry lists are read this many days before a competition
 
 
 def mod(folder, name='fetch'):
+    sys.modules.pop('model', None); sys.path.insert(0, os.path.join(HERE, '..', folder))
     s = importlib.util.spec_from_file_location(f'{folder}_{name}', os.path.join(HERE, '..', folder, name + '.py'))
     m = importlib.util.module_from_spec(s); s.loader.exec_module(m); return m
 
@@ -57,9 +58,21 @@ def windsurf(today):
         n += 1
 
 
+def beach(today):
+    B, out = mod('beach'), []
+    kinds = {'4': 'wch', '7': 'ech', '51': 'elite'}; name = {'4': ('אליפות העולם {y}', 'World Championships {y}'), '7': ('אליפות אירופה {y}', 'European Championships {y}')}
+    lab = mod('beach', 'beach_data').label
+    for t in B.tournaments(str(today), f'{today.year + 1}-12-31'):
+        k, end = kinds.get(t['Type']), t.get('EndDateMainDraw') or ''
+        if t.get('Gender') == '0' and k and end >= str(today):
+            c = t['Name'].replace(' - ', ' ').strip()
+            out.append(dict(id=t['No'], start=t['StartDateMainDraw'], d=end, kind=k, city='', title=c, label=dict(zip(('he', 'en'), (x.format(y=end[:4]) for x in name[t['Type']]))) if t['Type'] in name else lab(c, 'elite', end)))
+    return out
+
+
 def main():
     t = datetime.date.today()
-    out = dict(judo=judo(t), floor=gym(t, 'MAG', ('awc', 'wcc', 'ech', 'wch')), rhythmic=gym(t, 'RGG', ('awc', 'wcc', 'ecu', 'ech', 'wch')), windsurfing=windsurf(t))
+    out = dict(judo=judo(t), floor=gym(t, 'MAG', ('awc', 'wcc', 'ech', 'wch')), rhythmic=gym(t, 'RGG', ('awc', 'wcc', 'ecu', 'ech', 'wch')), windsurfing=windsurf(t), beach=beach(t))
     for r in csv.DictReader(open(os.path.join(HERE, 'fixtures.csv'), encoding='utf8')):
         if r['end'] >= str(t): out.setdefault(r['sport'], []).append(dict(id=r['kind'] + r['start'], start=r['start'], d=r['end'], kind=r['kind'], city=r['city'], title=''))
     for L in out.values(): L.sort(key=lambda e: (e['start'], e['id']))

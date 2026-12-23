@@ -144,9 +144,130 @@
  },
  "worlds": "17544",
  "now": {
-  "exp": 0.2869,
-  "one": 0.2869
+  "exp": 0.3871,
+  "one": 0.3568
  },
+ "solo": [
+  {
+   "en": "Daniela Munits",
+   "he": "דניאלה מוניץ",
+   "nat": "ISR",
+   "me": true,
+   "w": 7,
+   "final": 0.39,
+   "medal": 0.0686
+  },
+  {
+   "en": "Meital Maayan Sumkin",
+   "he": "מיטל סומקין",
+   "nat": "ISR",
+   "me": true,
+   "w": 17,
+   "final": 0.2608,
+   "medal": 0.0316
+  }
+ ],
+ "solo_board": [
+  {
+   "en": "Darja Varfolomeev",
+   "he": "Darja Varfolomeev",
+   "nat": "GER",
+   "me": false,
+   "w": 1,
+   "final": 0.9183,
+   "medal": 0.6055
+  },
+  {
+   "en": "Stiliana Nikolova",
+   "he": "Stiliana Nikolova",
+   "nat": "BUL",
+   "me": false,
+   "w": 2,
+   "final": 0.8501,
+   "medal": 0.4582
+  },
+  {
+   "en": "Sofia Raffaeli",
+   "he": "Sofia Raffaeli",
+   "nat": "ITA",
+   "me": false,
+   "w": 3,
+   "final": 0.7929,
+   "medal": 0.3701
+  },
+  {
+   "en": "Taisiia Onofriichuk",
+   "he": "Taisiia Onofriichuk",
+   "nat": "UKR",
+   "me": false,
+   "w": 4,
+   "final": 0.7892,
+   "medal": 0.3431
+  },
+  {
+   "en": "Takhmina Ikromova",
+   "he": "Takhmina Ikromova",
+   "nat": "UZB",
+   "me": false,
+   "w": 13,
+   "final": 0.7304,
+   "medal": 0.2768
+  },
+  {
+   "en": "Akmaral Yerekesheva",
+   "he": "Akmaral Yerekesheva",
+   "nat": "KAZ",
+   "me": false,
+   "w": 6,
+   "final": 0.5645,
+   "medal": 0.1408
+  },
+  {
+   "en": "Qi Wang",
+   "he": "Qi Wang",
+   "nat": "CHN",
+   "me": false,
+   "w": 10,
+   "final": 0.5149,
+   "medal": 0.1154
+  },
+  {
+   "en": "Zilu Wang",
+   "he": "Zilu Wang",
+   "nat": "CHN",
+   "me": false,
+   "w": 15,
+   "final": 0.4467,
+   "medal": 0.0901
+  },
+  {
+   "en": "Alina Harnasko",
+   "he": "Alina Harnasko",
+   "nat": "BLR",
+   "me": false,
+   "w": 9,
+   "final": 0.4106,
+   "medal": 0.0698
+  },
+  {
+   "en": "Daniela Munits",
+   "he": "דניאלה מוניץ",
+   "nat": "ISR",
+   "me": true,
+   "w": 7,
+   "final": 0.39,
+   "medal": 0.0686
+  },
+  {
+   "en": "Meital Maayan Sumkin",
+   "he": "מיטל סומקין",
+   "nat": "ISR",
+   "me": true,
+   "w": 17,
+   "final": 0.2608,
+   "medal": 0.0316
+  }
+ ],
  "me": {
   "nat": "ISR",
   "medal": 0.2869,
@@ -275,109 +396,109 @@
    "d": "2024-08-12",
    "e": "17041",
    "medal": 0.5693,
-   "exp": 0.5693
+   "exp": 0.912
   },
   {
    "d": "2025-04-07",
    "e": "17880",
    "medal": 0.5264,
-   "exp": 0.5264
+   "exp": 0.7769
   },
   {
    "d": "2025-04-28",
    "e": "17874",
    "medal": 0.5375,
-   "exp": 0.5375
+   "exp": 0.8231
   },
   {
    "d": "2025-05-19",
    "e": "18139",
    "medal": 0.5407,
-   "exp": 0.5407
+   "exp": 0.8135
   },
   {
    "d": "2025-06-02",
    "e": "18071",
    "medal": 0.5385,
-   "exp": 0.5385
+   "exp": 0.8111
   },
   {
    "d": "2025-07-28",
    "e": "17746",
    "medal": 0.525,
-   "exp": 0.525
+   "exp": 0.7512
   },
   {
    "d": "2025-08-25",
    "e": "17647",
    "medal": 0.526,
-   "exp": 0.526
+   "exp": 0.7354
   },
   {
    "d": "2026-03-31",
    "e": "17924",
    "medal": 0.2679,
-   "exp": 0.2679
+   "exp": 0.3801
   },
   {
    "d": "2026-04-13",
    "e": "17922",
    "medal": 0.2699,
-   "exp": 0.2699
+   "exp": 0.3966
   },
   {
    "d": "2026-04-20",
    "e": "17923",
    "medal": 0.3488,
-   "exp": 0.3488
+   "exp": 0.5028
   },
   {
    "d": "2026-05-04",
    "e": "18492",
    "medal": 0.3265,
-   "exp": 0.3265
+   "exp": 0.4661
   },
   {
    "d": "2026-05-27",
    "e": "18510",
    "medal": 0.3247,
-   "exp": 0.3247
+   "exp": 0.423
   },
   {
    "d": "2026-06-08",
    "e": "18526",
    "medal": 0.3219,
-   "exp": 0.3219
+   "exp": 0.419
   },
   {
    "d": "2026-06-22",
    "e": "18507",
    "medal": 0.3145,
-   "exp": 0.3145
+   "exp": 0.4124
   },
   {
    "d": "2026-07-05",
    "e": "18512",
    "medal": 0.311,
-   "exp": 0.311
+   "exp": 0.399
   },
   {
    "d": "2026-07-13",
    "e": "17925",
    "medal": 0.3324,
-   "exp": 0.3324
+   "exp": 0.4375
   },
   {
    "d": "2026-08-17",
    "e": "17544",
    "medal": 0.294,
-   "exp": 0.294
+   "exp": 0.3966
   },
   {
    "d": "2026-10-05",
    "e": "18608",
    "medal": 0.2918,
-   "exp": 0.2918
+   "exp": 0.3921
   }
  ],
  "scores": [

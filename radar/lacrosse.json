@@ -1,0 +1,264 @@
+{
+ "as_of": "2026-12-23",
+ "last_event": {
+  "d": "2026-11-09",
+  "label": {
+   "he": "אליפות אירופה 2026",
+   "en": "European Sixes 2026"
+  }
+ },
+ "people": [
+  {
+   "he": "נבחרת הנשים",
+   "en": "Israel's women",
+   "medal": 0.1925
+  }
+ ],
+ "news": {
+  "d": "2026-11-09",
+  "label": {
+   "he": "אליפות אירופה 2026",
+   "en": "European Sixes 2026"
+  },
+  "res": {
+   "he": "זהב",
+   "en": "Gold"
+  },
+  "m0": 0.1599,
+  "m1": 0.1925
+ },
+ "now": {
+  "exp": 0.1925,
+  "one": 0.1925
+ },
+ "me": {
+  "name": "Israel",
+  "me": true,
+  "los": 0.7493,
+  "medal": 0.1925,
+  "gold": 0.0168
+ },
+ "board": [
+  {
+   "name": "United States",
+   "me": false,
+   "los": 1.0,
+   "medal": 0.923,
+   "gold": 0.4979
+  },
+  {
+   "name": "Canada",
+   "me": false,
+   "los": 0.9936,
+   "medal": 0.8723,
+   "gold": 0.36
+  },
+  {
+   "name": "Great Britain",
+   "me": false,
+   "los": 0.9236,
+   "medal": 0.4788,
+   "gold": 0.0732
+  },
+  {
+   "name": "Australia",
+   "me": false,
+   "los": 0.8546,
+   "medal": 0.3118,
+   "gold": 0.0354
+  },
+  {
+   "name": "Israel",
+   "me": true,
+   "los": 0.7493,
+   "medal": 0.1925,
+   "gold": 0.0168
+  },
+  {
+   "name": "Japan",
+   "me": false,
+   "los": 0.7177,
+   "medal": 0.1689,
+   "gold": 0.0145
+  },
+  {
+   "name": "Puerto Rico",
+   "me": false,
+   "los": 0.3127,
+   "medal": 0.0287,
+   "gold": 0.0014
+  },
+  {
+   "name": "Czech Republic",
+   "me": false,
+   "los": 0.2073,
+   "medal": 0.0145,
+   "gold": 0.0005
+  },
+  {
+   "name": "Korea",
+   "me": false,
+   "los": 0.1179,
+   "medal": 0.006,
+   "gold": 0.0001
+  }
+ ],
+ "trend": [
+  {
+   "d": "2026-11-09",
+   "ev": "European Sixes",
+   "medal": 0.1896,
+   "exp": 0.1896,
+   "label": {
+    "he": "אליפות אירופה 2026",
+    "en": "European Sixes 2026"
+   }
+  }
+ ],
+ "results": [
+  {
+   "d": "2026-08-02",
+   "ev": "Worlds (field)",
+   "label": {
+    "he": "אליפות העולם, 10 על 10 2026",
+    "en": "Worlds, 10-a-side 2026"
+   },
+   "opp": "Philippines",
+   "us": 12,
+   "them": 6
+  },
+  {
+   "d": "2026-08-02",
+   "ev": "Worlds (field)",
+   "label": {
+    "he": "אליפות העולם, 10 על 10 2026",
+    "en": "Worlds, 10-a-side 2026"
+   },
+   "opp": "Czech Republic",
+   "us": 20,
+   "them": 8
+  },
+  {
+   "d": "2026-08-02",
+   "ev": "Worlds (field)",
+   "label": {
+    "he": "אליפות העולם, 10 על 10 2026",
+    "en": "Worlds, 10-a-side 2026"
+   },
+   "opp": "Japan",
+   "us": 11,
+   "them": 9
+  },
+  {
+   "d": "2026-08-02",
+   "ev": "Worlds (field)",
+   "label": {
+    "he": "אליפות העולם, 10 על 10 2026",
+    "en": "Worlds, 10-a-side 2026"
+   },
+   "opp": "Australia",
+   "us": 12,
+   "them": 11
+  },
+  {
+   "d": "2026-08-02",
+   "ev": "Worlds (field)",
+   "label": {
+    "he": "אליפות העולם, 10 על 10 2026",
+    "en": "Worlds, 10-a-side 2026"
+   },
+   "opp": "United States",
+   "us": 7,
+   "them": 19
+  },
+  {
+   "d": "2026-08-02",
+   "ev": "Worlds (field)",
+   "label": {
+    "he": "אליפות העולם, 10 על 10 2026",
+    "en": "Worlds, 10-a-side 2026"
+   },
+   "opp": "Haudenosaunee",
+   "us": 7,
+   "them": 4
+  },
+  {
+   "d": "2026-11-02",
+   "ev": "European Sixes",
+   "label": {
+    "he": "אליפות אירופה 2026",
+    "en": "European Sixes 2026"
+   },
+   "opp": "Portugal",
+   "us": 42,
+   "them": 3
+  },
+  {
+   "d": "2026-11-04",
+   "ev": "European Sixes",
+   "label": {
+    "he": "אליפות אירופה 2026",
+    "en": "European Sixes 2026"
+   },
+   "opp": "Latvia",
+   "us": 29,
+   "them": 3
+  },
+  {
+   "d": "2026-11-04",
+   "ev": "European Sixes",
+   "label": {
+    "he": "אליפות אירופה 2026",
+    "en": "European Sixes 2026"
+   },
+   "opp": "France",
+   "us": 32,
+   "them": 6
+  },
+  {
+   "d": "2026-11-05",
+   "ev": "European Sixes",
+   "label": {
+    "he": "אליפות אירופה 2026",
+    "en": "European Sixes 2026"
+   },
+   "opp": "Poland",
+   "us": 20,
+   "them": 5
+  },
+  {
+   "d": "2026-11-06",
+   "ev": "European Sixes",
+   "label": {
+    "he": "אליפות אירופה 2026",
+    "en": "European Sixes 2026"
+   },
+   "opp": "Netherlands",
+   "us": 22,
+   "them": 7
+  },
+  {
+   "d": "2026-11-07",
+   "ev": "European Sixes",
+   "label": {
+    "he": "אליפות אירופה 2026",
+    "en": "European Sixes 2026"
+   },
+   "opp": "Czech Republic",
+   "us": 15,
+   "them": 14
+  },
+  {
+   "d": "2026-11-09",
+   "ev": "European Sixes",
+   "label": {
+    "he": "אליפות אירופה 2026",
+    "en": "European Sixes 2026"
+   },
+   "opp": "Great Britain",
+   "us": 11,
+   "them": 10
+  }
+ ],
+ "n": 176
+}

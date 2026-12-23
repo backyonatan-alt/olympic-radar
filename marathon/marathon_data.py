@@ -7,13 +7,18 @@ STEPS = [(int(r['year']), r['date'], r['kind'], r['city']) for r in csv.DictRead
 HEB = json.load(open(os.path.join(HERE, 'names_he.json'), encoding='utf8'))
 
 
+# Finishers and starters of the last four Olympic marathons (from their Wikipedia pages). The curve is fitted on people who finished, and about
+# one in six does not, so everyone's chance is multiplied by this. Before 23 Dec 2026 it was not, and the odds read a fifth too high.
+FINISH = (85 + 140 + 76 + 71) / (105 + 155 + 106 + 81)
+
+
 def main():
     R = load(); last = STEPS[-1][0]
     names = sorted({r[4] for r in R if r[5] and r[0] >= last - 1})
     hist = []
     for y, *_ in STEPS:
         S = starters(R, 2028 - y); c = fit([s[1] for s in S], [s[3] for s in S])
-        hist.append({n: prob(c, form(R, key(n), y)[0]) for n in names})
+        hist.append({n: FINISH * prob(c, form(R, key(n), y)[0]) for n in names})
     top = sorted(names, key=lambda n: -hist[-1][n])[:3]                       # three places per country
     was = [sorted(h.values(), reverse=True)[:3] for h in hist]
     res = lambda n: {('og' if r[1] == 'og' else 'wch') + str(r[0]): r[2] for r in R if r[5] and r[0] >= 2021 and r[4] == n}

@@ -229,7 +229,7 @@ section h3{font-size:16px;margin:18px 0 4px}
  .s-main .ban .art img{width:24%}
 }
 /* how many medals: one column per number */
-.cols{direction:ltr;display:grid;grid-template-columns:repeat(6,1fr);gap:8px;align-items:end;margin:18px 0 0}
+.cols{direction:ltr;display:grid;grid-template-columns:repeat(8,1fr);gap:8px;align-items:end;margin:18px 0 0}
 .cols .c{text-align:center;font-variant-numeric:tabular-nums}
 .cols b{display:block;font-size:15px;color:var(--sub);margin-bottom:4px}
 .cols i{display:block;background:#c9d6ea;border-radius:4px 4px 0 0}

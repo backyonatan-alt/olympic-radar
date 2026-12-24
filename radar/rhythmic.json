@@ -144,8 +144,8 @@
  },
  "worlds": "17544",
  "now": {
-  "exp": 0.3871,
-  "one": 0.3568
+  "exp": 0.3872,
+  "one": 0.3569
  },
  "solo": [
   {
@@ -155,7 +155,7 @@
    "me": true,
    "w": 7,
    "final": 0.39,
-   "medal": 0.0686
+   "medal": 0.0687
   },
   {
    "en": "Meital Maayan Sumkin",
@@ -175,7 +175,7 @@
    "me": false,
    "w": 1,
    "final": 0.9183,
-   "medal": 0.6055
+   "medal": 0.6052
   },
   {
    "en": "Stiliana Nikolova",
@@ -183,8 +183,8 @@
    "nat": "BUL",
    "me": false,
    "w": 2,
-   "final": 0.8501,
-   "medal": 0.4582
+   "final": 0.85,
+   "medal": 0.4581
   },
   {
    "en": "Sofia Raffaeli",
@@ -193,7 +193,7 @@
    "me": false,
    "w": 3,
    "final": 0.7929,
-   "medal": 0.3701
+   "medal": 0.3698
   },
   {
    "en": "Taisiia Onofriichuk",
@@ -202,7 +202,7 @@
    "me": false,
    "w": 4,
    "final": 0.7892,
-   "medal": 0.3431
+   "medal": 0.3428
   },
   {
    "en": "Takhmina Ikromova",
@@ -210,8 +210,8 @@
    "nat": "UZB",
    "me": false,
    "w": 13,
-   "final": 0.7304,
-   "medal": 0.2768
+   "final": 0.7305,
+   "medal": 0.2769
   },
   {
    "en": "Akmaral Yerekesheva",
@@ -220,7 +220,7 @@
    "me": false,
    "w": 6,
    "final": 0.5645,
-   "medal": 0.1408
+   "medal": 0.1409
   },
   {
    "en": "Qi Wang",
@@ -229,7 +229,7 @@
    "me": false,
    "w": 10,
    "final": 0.5149,
-   "medal": 0.1154
+   "medal": 0.1156
   },
   {
    "en": "Zilu Wang",
@@ -237,8 +237,8 @@
    "nat": "CHN",
    "me": false,
    "w": 15,
-   "final": 0.4467,
-   "medal": 0.0901
+   "final": 0.4468,
+   "medal": 0.0902
   },
   {
    "en": "Alina Harnasko",
@@ -247,7 +247,7 @@
    "me": false,
    "w": 9,
    "final": 0.4106,
-   "medal": 0.0698
+   "medal": 0.0699
   },
   {
    "en": "Daniela Munits",
@@ -256,7 +256,7 @@
    "me": true,
    "w": 7,
    "final": 0.39,
-   "medal": 0.0686
+   "medal": 0.0687
   },
   {
    "en": "Meital Maayan Sumkin",

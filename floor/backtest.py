@@ -3,6 +3,7 @@ using only scores from before the event (the day before, and 19 months before fo
 Brier score on 'won a floor medal' against simple baselines."""
 import collections, datetime, statistics as st, sys
 CAL = []
+from age import project
 from model import load, Rater, simulate
 
 R = load()
@@ -22,7 +23,7 @@ def run(h=800, pn=1.0, sdn=2.0, lead=1, only=None, show=False, drift=0.0):
         if len(field) < 20: continue
         medal = {r['gid'] for r in rows if r['round'] == 'final' and r['rank'] and int(r['rank']) <= 3}
         day = d - datetime.timedelta(days=lead)
-        rat = rt.at(day, before_event=ev)
+        rat = project(rt.at(day, before_event=ev), day, d)
         p = simulate(field, rat, sims=4000, pm=rt.pm, sd0=rt.sd0, drift=drift)
         flat = 3 / len(field)
         for g, _ in field:
@@ -35,4 +36,4 @@ def run(h=800, pn=1.0, sdn=2.0, lead=1, only=None, show=False, drift=0.0):
     return {k: v / N for k, v in tot.items()}, N
 
 if __name__ == '__main__':
-    print(run(show=True))
+    print(run(show=True)); print('19 months before', run(lead=579, show=True))

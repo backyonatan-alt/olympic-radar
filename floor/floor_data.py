@@ -8,6 +8,7 @@
 import collections, datetime, json, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
+from age import age, project, shift
 from model import load, Rater, simulate, D
 from odds import field_for
 
@@ -36,9 +37,9 @@ def main():
     today = datetime.date.today()
 
     def odds(day, sims):
-        rat = rt.at(day)
-        F = field_for(rat, rt.info, day)
-        p = simulate(F, rat, sims=sims, pm=rt.pm, sd0=rt.sd0)
+        rat = rt.at(day); at_games = project(rat, day)          # rat: today, at_games: with age
+        F = field_for(at_games, rt.info, day)
+        p = simulate(F, at_games, sims=sims, pm=rt.pm, sd0=rt.sd0)
         return rat, F, p
 
     # history: the day after Paris, then the day after each event since (all events of one day together)
@@ -56,7 +57,9 @@ def main():
     board = sorted(({'gid': g, 'name': rt.info[g][0], 'nat': n, 'medal': round(p[g][0], 4), 'final': round(p[g][1], 4),
                      'gold': round(p[g][2], 4), 'score': round(rat[g]['mu'], 2), 'n': rat[g]['n']} for g, n in F), key=lambda r: -r['medal'])
     me = next(b for b in board if b['gid'] == DOLG)
-    me['place'] = board.index(me) + 1
+    me['place'] = board.index(me) + 1; me['age'] = int(age(DOLG, today)); me['age_pts'] = round(shift(DOLG, today), 3)
+    missing = [b['name'] for b in board[:20] if age(b['gid'], today) is None]
+    if missing: print('  no birth date in births.csv:', missing)
     exp = sum(b['medal'] for b in board if b['nat'] == 'ISR')
     # one at least: independent enough for one or two Israelis
     none = 1.0

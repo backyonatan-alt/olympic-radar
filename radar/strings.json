@@ -213,19 +213,24 @@
     "לכל מתעמל גם מידת התנודה שלו: מי שנופל לפעמים מקבל פיזור רחב."
    ],
    [
+    "גיל",
+    "מתעמלים צעירים משתפרים בממוצע, ומבוגרים יותר יורדים. המודל מתקן כל ציון לפי הגיל, אבל רק בחצי מהעוצמה שיצאה בבדיקה, כי בקרקע יש פחות נתונים. דולגופיאט יהיה בן 31 בלוס אנג׳לס. הסיכוי שלו יורד בגלל זה, אף שהוא זכה במדליה באליפות העולם גם בגיל 29."
+   ],
+   [
     "משחקים את לוס אנג׳לס 40 אלף פעם",
     "ציון מוקדמות לכל אחד, שמונה הטובים לגמר (עד שניים מכל מדינה), ציון גמר, שלושה ראשונים על הפודיום."
    ],
    [
     "נבדק על העבר",
-    "על 13 אליפויות עולם ואולימפיאדות מאז 2014. 19 חודשים לפני טוקיו המודל נתן לדולגופיאט 42% (זכה בזהב), ולפני פריז 25% (זכה בכסף)."
+    "על 13 אליפויות עולם ואולימפיאדות מאז 2014. 19 חודשים לפני טוקיו המודל נתן לדולגופיאט 43% (זכה בזהב), ולפני פריז 22% (זכה בכסף)."
    ]
   ],
   "f_limits": [
    "המודל מניח שדולגופיאט יעפיל לאולימפיאדה.",
    "מתעמלים מיפן ומסין מתחרים מעט בחו״ל, ולכן יש להם מעט ציונים.",
    "מי יתחרה בלוס אנג׳לס עוד לא ידוע. במקומם: 40 המתעמלים הטובים שהתחרו ב-18 החודשים האחרונים, עד שלושה מכל מדינה.",
-   "אליפויות אירופה 2023 ו-2024 חסרות: ההתאחדות מפרסמת אותן רק כ-PDF."
+   "אליפויות אירופה 2023 ו-2024 חסרות: ההתאחדות מפרסמת אותן רק כ-PDF.",
+   "תאריכי הלידה מוויקינתונים. למתעמל בלי תאריך לידה אין תיקון גיל."
   ],
   "f_src": "הציונים מאתר התאחדות ההתעמלות העולמית (FIG).",
   "f_back": "לרדאר הראשי",
@@ -961,19 +966,24 @@
     "Each gymnast also gets his own swing: someone who falls now and then gets a wide spread."
    ],
    [
+    "Age",
+    "Young gymnasts improve on average and older ones decline. The model corrects every score for age, but at only half the strength the test found, because floor has less data. Dolgopyat will be 31 in Los Angeles. That lowers his chance, although he won a medal at the Worlds at 29."
+   ],
+   [
     "Play Los Angeles 40,000 times",
     "A qualifying score for everyone, the best eight to the final (at most two per country), a final score, the top three on the podium."
    ],
    [
     "Tested on the past",
-    "On 13 Worlds and Olympics since 2014. Nineteen months before Tokyo the model gave Dolgopyat 42% (he won gold), and before Paris 25% (he won silver)."
+    "On 13 Worlds and Olympics since 2014. Nineteen months before Tokyo the model gave Dolgopyat 43% (he won gold), and before Paris 22% (he won silver)."
    ]
   ],
   "f_limits": [
    "The model assumes Dolgopyat qualifies for the Games.",
    "Japanese and Chinese gymnasts compete abroad rarely, so they have few scores.",
    "Who competes in Los Angeles is not known yet. In their place: the best 40 gymnasts who competed in the last 18 months, at most three per country.",
-   "The European Championships 2023 and 2024 are missing: the federation has them only as PDF."
+   "The European Championships 2023 and 2024 are missing: the federation has them only as PDF.",
+   "Birth dates come from Wikidata. A gymnast without one gets no age correction."
   ],
   "f_src": "Scores from the International Gymnastics Federation (FIG).",
   "f_back": "Back to the main radar",

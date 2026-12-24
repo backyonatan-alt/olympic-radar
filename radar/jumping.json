@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-23",
+ "as_of": "2026-12-24",
  "last_event": {
   "d": "2026-10-25",
   "label": {
@@ -30,7 +30,7 @@
   },
   {
    "name": "Mark Bluman",
-   "he": "Mark Bluman",
+   "he": "מארק בלומן",
    "nat": "ISR",
    "me": true,
    "place": 30,
@@ -53,9 +53,9 @@
    "me": false,
    "place": 1,
    "lr": 2,
-   "final": 0.8249,
-   "medal": 0.2213,
-   "gold": 0.0886
+   "final": 0.8248,
+   "medal": 0.2212,
+   "gold": 0.0885
   },
   {
    "name": "Richard Vogel",
@@ -65,7 +65,7 @@
    "place": 2,
    "lr": 1,
    "final": 0.8277,
-   "medal": 0.2187,
+   "medal": 0.2186,
    "gold": 0.0867
   },
   {
@@ -75,9 +75,9 @@
    "me": false,
    "place": 3,
    "lr": 5,
-   "final": 0.7716,
-   "medal": 0.1595,
-   "gold": 0.0598
+   "final": 0.7715,
+   "medal": 0.1593,
+   "gold": 0.0597
   },
   {
    "name": "Steve Guerdat",
@@ -88,7 +88,7 @@
    "lr": 4,
    "final": 0.7606,
    "medal": 0.1517,
-   "gold": 0.0554
+   "gold": 0.0553
   },
   {
    "name": "Sophie Hinners",
@@ -110,7 +110,7 @@
    "lr": 3,
    "final": 0.7489,
    "medal": 0.139,
-   "gold": 0.0494
+   "gold": 0.0495
   },
   {
    "name": "Ben Maher",
@@ -142,7 +142,7 @@
    "place": 9,
    "lr": 13,
    "final": 0.7151,
-   "medal": 0.1132,
+   "medal": 0.1133,
    "gold": 0.0391
   },
   {
@@ -152,8 +152,8 @@
    "me": false,
    "place": 10,
    "lr": 6,
-   "final": 0.7167,
-   "medal": 0.113,
+   "final": 0.7166,
+   "medal": 0.1131,
    "gold": 0.0382
   },
   {
@@ -165,7 +165,7 @@
    "lr": 9,
    "final": 0.6991,
    "medal": 0.1053,
-   "gold": 0.0359
+   "gold": 0.0358
   },
   {
    "name": "Martin Fuchs",
@@ -195,7 +195,7 @@
   },
   {
    "name": "Mark Bluman",
-   "he": "",
+   "he": "מארק בלומן",
    "nat": "ISR",
    "me": true,
    "place": 30,
@@ -204,7 +204,7 @@
    "medal": 0.0333,
    "gold": 0.0095,
    "label": {
-    "he": "Mark Bluman",
+    "he": "מארק בלומן",
     "en": "Mark Bluman"
    }
   }
@@ -301,7 +301,7 @@
    }
   },
   {
-   "d": "2026-12-23",
+   "d": "2026-12-24",
    "exp": 0.0998,
    "medal": 0.0665,
    "label": {

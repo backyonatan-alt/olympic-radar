@@ -1,3 +1,5 @@
+> Numbers from 20 Dec 2026, before age and the shrinking drift were added (`age.py`). Current ones: `backtest.txt`, `odds_isr.csv`.
+
 # Judo medal odds for LA 2028: first report (data to 18 Dec 2026)
 
 ## Bottom line

@@ -62,8 +62,8 @@
   "j_last": "התחרות האחרונה: {ev}",
   "riv_m": "המתחרים במשקל",
   "riv_f": "המתחרות במשקל",
-  "riv_sub": "12 הראשונים בדירוג הכושר של המודל, אחד מכל מדינה. ״עולמי״ הוא המקום בדירוג הרשמי.",
-  "riv_sub_f": "12 הראשונות בדירוג הכושר של המודל, אחת מכל מדינה. ״עולמי״ הוא המקום בדירוג הרשמי.",
+  "riv_sub": "12 בעלי הסיכוי הגבוה למדליה, אחד מכל מדינה. ״עולמי״ הוא המקום בדירוג הרשמי.",
+  "riv_sub_f": "12 בעלות הסיכוי הגבוה למדליה, אחת מכל מדינה. ״עולמי״ הוא המקום בדירוג הרשמי.",
   "c_name": "ג׳ודוקא",
   "c_rating": "כושר",
   "c_medal": "מדליה",
@@ -110,11 +110,11 @@
    ],
    [
     "משחקים את האולימפיאדה 40 אלף פעם",
-    "המחשב מגריל טבלה כמו באולימפיאדה, משחק כל קרב לפי הסיכוי שלו וסופר מדליות."
+    "המחשב מעדכן כל דירוג לפי גיל והזמן שנשאר, מגריל טבלה כמו באולימפיאדה, משחק כל קרב לפי הסיכוי שלו וסופר מדליות."
    ],
    [
     "נבדק על העבר",
-    "הקפאנו את הדירוג 19 חודשים לפני טוקיו ופריז. כשהמודל אמר 25%, 20% זכו במדליה. כשאמר 75%, 75% זכו."
+    "הקפאנו את הדירוג 19 חודשים לפני טוקיו ופריז. כשהמודל אמר 25%, 18% זכו במדליה. כשאמר 75%, 79% זכו."
    ]
   ],
   "how": [
@@ -133,6 +133,13 @@
     ]
    ],
    [
+    "גיל והזמן שנשאר",
+    [
+     "צעירים משתפרים בממוצע, ומבוגרים יותר יורדים. לפי 39 אלף קרבות, 19 חודשים מראש כל שנת גיל שווה בערך 17 נקודות: ג׳ודוקא בן 21 צפוי לעלות בכ-85 נקודות, ובן 31 לרדת באותה מידה. זה ממוצע, ולא כולם מתנהגים כמוהו.",
+     "ככל שלוס אנג׳לס רחוקה יותר, הדירוג יכול לזוז יותר. לכן בכל ריצה המודל מזיז כל דירוג באקראי, והתזוזה קטנה ככל שמתקרבים."
+    ]
+   ],
+   [
     "משחקים את האולימפיאדה 40 אלף פעם",
     [
      "מדליה דורשת 3 או 4 ניצחונות ברצף, מול מי שההגרלה מביאה. אז המחשב מגריל טבלה כמו ה-IJF: שמונה מוצבים, ארבעה בתים, בית ניחומים ושתי מדליות ארד. הוא משחק כל קרב לפי הסיכוי שלו וסופר מדליות.",
@@ -142,8 +149,8 @@
    [
     "נבדק על העבר",
     [
-     "הקפאנו את הדירוג 19 חודשים לפני טוקיו ולפני פריז, וחזינו לכל אחד מ-769 המתחרים. כשהמודל אמר 25%, 20% זכו במדליה. כשאמר 75%, 75% זכו.",
-     "ציון השגיאה (Brier, נמוך יותר טוב): המודל 0.087, תחזית לפי מדליות באליפות העולם 0.094, ניחוש שווה לכולם 0.124."
+     "הקפאנו את הדירוג 19 חודשים לפני טוקיו ולפני פריז, וחזינו לכל אחד מ-769 המתחרים. כשהמודל אמר 25%, 18% זכו במדליה. כשאמר 75%, 79% זכו.",
+     "ציון השגיאה (Brier, נמוך יותר טוב): המודל 0.082, תחזית לפי מדליות באליפות העולם 0.094, ניחוש שווה לכולם 0.124."
     ]
    ]
   ],
@@ -153,7 +160,8 @@
    "עוד לא ידוע מי יתחרה בלוס אנג׳לס. עד אז המודל לוקח מכל מדינה את הג׳ודוקא הפעיל עם הדירוג הגבוה ביותר, ומספר המתחרים בכל משקל כמו בפריז.",
    "ג׳ודוקא שלא התחרה 18 חודשים לא נכנס לתחזית.",
    "רחוק מהאולימפיאדה הכושר משתנה. לכן בכל ריצה כל ג׳ודוקא מקבל באקראי יום טוב או יום רע. בלי זה המודל היה בטוח מדי.",
-   "המודל מציב בהגרלה את שמונת הראשונים לפי הדירוג שלו. באולימפיאדה ההצבה נקבעת לפי הדירוג הרשמי. מי שנמצא קרוב למקום השמיני יכול לזוז כמה אחוזים בלי להתחרות בכלל.",
+   "באולימפיאדה שמונת המוצבים נקבעים לפי הדירוג הרשמי, ועוד לא ידוע מי הם יהיו. המודל מגריל אותם מחדש בכל ריצה, קרוב לדירוג שלו.",
+   "מהמאגר יש רק שנת לידה, לא תאריך. המודל גם לא יודע מי יפרוש עד 2028, ומבוגרים פורשים יותר.",
    "המספר הגדול סופר ג׳ודוקא אחד בכל משקל, הישראלי שמדורג ראשון במודל. התחרות הקבוצתית המעורבת לא נספרת.",
    "יש שני דירוגים. הדירוג העולמי הרשמי של ה-IJF סופר נקודות על מקומות בתחרויות בשנתיים האחרונות. דירוג הכושר של המודל בנוי רק מניצחונות והפסדים, והקרבות האחרונים שוקלים הכי הרבה. לכן ג׳ודוקא יכולה להיות ראשונה בעולם בדירוג הרשמי ורק שישית במודל, אחרי שבוע רע.",
    "הנתונים מאתר התוצאות של ה-IJF. כל עדכון נבדק מול רשימת הקרבות של ה-IJF לכל ג׳ודוקא ישראלי. עדכון אחרון: {d}."
@@ -441,7 +449,7 @@
    ],
    [
     "נבדק על העבר",
-    "על כל 11 תחרויות הקבוצות באליפויות העולם ובאולימפיאדות מאז 2017. 19 חודשים מראש, {n} נבחרות קיבלו סיכוי של 50% ומעלה, ו-{k} מהן זכו במדליה. הארד של ישראל בטוקיו היה הפתעה אמיתית: המודל נתן לה 5%."
+    "על כל 11 תחרויות הקבוצות באליפויות העולם ובאולימפיאדות מאז 2017. 19 חודשים מראש, {n} נבחרות קיבלו סיכוי של 50% ומעלה, ו-{k} מהן זכו במדליה. הארד של ישראל בטוקיו היה הפתעה אמיתית: המודל נתן לה 7%."
    ]
   ],
   "t_limits": [
@@ -539,7 +547,7 @@
    "MEDLEY": "מעורב"
   },
   "w_h1": "{w}: מי בדרך למדליה",
-  "w_sub": "16 הראשונים בדירוג הכושר של המודל, אחד מכל מדינה. ״עולמי״ הוא המקום בדירוג הרשמי של ה-IJF. זו לא הרשימה הרשמית של לוס אנג׳לס. היא תיקבע רק ב-2028.",
+  "w_sub": "16 בעלי הסיכוי הגבוה למדליה, אחד מכל מדינה. ״עולמי״ הוא המקום בדירוג הרשמי של ה-IJF. זו לא הרשימה הרשמית של לוס אנג׳לס. היא תיקבע רק ב-2028.",
   "col_og": "אולימפיאדה",
   "col_wch": "עולם",
   "col_ech": "אירופה",
@@ -554,7 +562,7 @@
   "hm_sub": "הסיכוי לכל מספר של מדליות ישראליות בלוס אנג׳לס",
   "hm_axis": "מספר המדליות",
   "hm_under": "פחות מ-1%",
-  "hm_goal": "הוועד האולימפי שם יעד של {n} מדליות בלוס אנג׳לס. לפי הרדאר, הסיכוי ל-{n} או יותר ב-11 הענפים שהוא מכסה הוא {p}. אבל הפתעות קורות: 19 חודשים לפני פריז המודל נתן לענבר לניר 5% ולפיטר פלצ׳יק 15%, ושניהם לקחו מדליה.",
+  "hm_goal": "הוועד האולימפי שם יעד של {n} מדליות בלוס אנג׳לס. לפי הרדאר, הסיכוי ל-{n} או יותר ב-11 הענפים שהוא מכסה הוא {p}. אבל הפתעות קורות: 19 חודשים לפני פריז המודל נתן לענבר לניר 16% ולפיטר פלצ׳יק 13%, ושניהם לקחו מדליה.",
   "nx_h": "התחרויות הבאות",
   "nx_who": "לעקוב אחרי: {names}",
   "nx_ent": "רשומים: {names}",
@@ -735,7 +743,9 @@
   "rs_board_h": "מי מתחרה על הפודיום ביחידות",
   "rs_board_sub": "עשר המתעמלות עם הסיכוי הגבוה ביותר, והישראליות. ״עולם״ הוא המקום באליפות העולם, אוגוסט 2026.",
   "rs_how": "אותה שיטה כמו בנבחרת, עם מתעמלת במקום מדינה: 24 מתעמלות, עד שתיים ממדינה, וגמר של עשר. נבדק על כל אליפויות העולם והאולימפיאדות מאז 2015: 26 מתעמלות קיבלו 50% ומעלה 19 חודשים מראש, ו-65% מהן זכו במדליה.",
-  "lx_c_team": "נבחרת"
+  "lx_c_team": "נבחרת",
+  "j_age_up": "גיל: {a}. לפי הממוצע בגיל הזה, המודל מוסיף לדירוג {n} נקודות עד לוס אנג׳לס.",
+  "j_age_down": "גיל: {a}. לפי הממוצע בגיל הזה, המודל מוריד מהדירוג {n} נקודות עד לוס אנג׳לס."
  },
  "en": {
   "brand": "Israel Olympics Radar",
@@ -800,8 +810,8 @@
   "j_last": "Last competition: {ev}",
   "riv_m": "The weight class",
   "riv_f": "The weight class",
-  "riv_sub": "The top 12 on the model's form rating, one per country. World is the place on the official ranking.",
-  "riv_sub_f": "The top 12 on the model's form rating, one per country. World is the place on the official ranking.",
+  "riv_sub": "The 12 with the best medal odds, one per country. World is the place on the official ranking.",
+  "riv_sub_f": "The 12 with the best medal odds, one per country. World is the place on the official ranking.",
   "c_name": "Judoka",
   "c_rating": "Form",
   "c_medal": "Medal",
@@ -848,11 +858,11 @@
    ],
    [
     "Play the Olympics 40,000 times",
-    "The computer draws a bracket like the Olympic one, plays every fight by its odds and counts the medals."
+    "The computer adjusts every rating for age and the time left, draws a bracket like the Olympic one, plays every fight by its odds and counts the medals."
    ],
    [
     "Tested on the past",
-    "We froze the ratings 19 months before Tokyo and Paris. When the model said 25%, 20% won a medal. When it said 75%, 75% did."
+    "We froze the ratings 19 months before Tokyo and Paris. When the model said 25%, 18% won a medal. When it said 75%, 79% did."
    ]
   ],
   "how": [
@@ -871,6 +881,13 @@
     ]
    ],
    [
+    "Age and the time left",
+    [
+     "Young judoka improve on average, older ones decline. By 39,000 fights, 19 months ahead every year of age is worth about 17 points: a 21-year-old is expected to gain about 85, a 31-year-old to lose as much. That is an average, and not everyone follows it.",
+     "The further away Los Angeles is, the more a rating can move. So in every run the model shifts each rating at random, and the shift gets smaller as the Games get closer."
+    ]
+   ],
+   [
     "Play the Olympics 40,000 times",
     [
      "A medal takes 3 or 4 wins in a row, against whoever the draw brings. So the computer draws the bracket like the IJF does: eight seeds, four pools, a repechage and two bronze medals. It plays every fight by its odds and counts the medals.",
@@ -880,8 +897,8 @@
    [
     "Tested on the past",
     [
-     "We froze the ratings 19 months before Tokyo and before Paris and gave odds to each of the 769 entrants. When the model said 25%, 20% won a medal. When it said 75%, 75% did.",
-     "Error score (Brier, lower is better): the model 0.087, a forecast built on Worlds medals 0.094, an equal guess for everyone 0.124."
+     "We froze the ratings 19 months before Tokyo and before Paris and gave odds to each of the 769 entrants. When the model said 25%, 18% won a medal. When it said 75%, 79% did.",
+     "Error score (Brier, lower is better): the model 0.082, a forecast built on Worlds medals 0.094, an equal guess for everyone 0.124."
     ]
    ]
   ],
@@ -891,7 +908,8 @@
    "Nobody knows yet who will fight in Los Angeles. Until then the model takes each country's top-rated active judoka, with as many entrants per weight as in Paris.",
    "A judoka who has not fought for 18 months is left out.",
    "Form changes a long way from the Games. So in every run each judoka randomly gets a good day or a bad day. Without that the model would be too sure of itself.",
-   "The model seeds its own top eight. At the Games the seeds follow the official ranking. Someone close to eighth place can move a few points without fighting at all.",
+   "At the Games the eight seeds follow the official ranking, and nobody knows yet who they will be. The model draws them anew in every run, close to its own ratings.",
+   "We have the year of birth, not the date. The model also does not know who will retire before 2028, and older judoka retire more.",
    "The big number counts one judoka per weight, the Israeli the model rates highest. The mixed team event is not counted.",
    "There are two rankings. The official IJF world ranking adds up points for places over the last two years. The model's form rating is built from wins and losses only, and the latest fights count most. So a judoka can be first in the world officially and only sixth in the model, after one bad week.",
    "The data comes from the IJF results site. Every update is checked against the IJF's own fight list for each Israeli judoka. Last update: {d}."
@@ -1179,7 +1197,7 @@
    ],
    [
     "Tested on the past",
-    "On all 11 mixed team events at the Worlds and Olympics since 2017. Nineteen months ahead, {n} teams got a chance of 50% or more, and {k} of them won a medal. Israel's bronze in Tokyo was a real surprise: the model gave it 5%."
+    "On all 11 mixed team events at the Worlds and Olympics since 2017. Nineteen months ahead, {n} teams got a chance of 50% or more, and {k} of them won a medal. Israel's bronze in Tokyo was a real surprise: the model gave it 7%."
    ]
   ],
   "t_limits": [
@@ -1277,7 +1295,7 @@
    "MEDLEY": "medley"
   },
   "w_h1": "{w}: who is on course for a medal",
-  "w_sub": "The top 16 on the model's form rating, one per country. World is the place on the official IJF ranking. This is not the official Los Angeles entry list. That is set only in 2028.",
+  "w_sub": "The 16 with the best medal odds, one per country. World is the place on the official IJF ranking. This is not the official Los Angeles entry list. That is set only in 2028.",
   "col_og": "Olympics",
   "col_wch": "Worlds",
   "col_ech": "Europe",
@@ -1292,7 +1310,7 @@
   "hm_sub": "The chance of each number of Israeli medals in Los Angeles",
   "hm_axis": "Number of medals",
   "hm_under": "under 1%",
-  "hm_goal": "Israel's Olympic Committee has set a goal of {n} medals in Los Angeles. For {n} or more in the 11 sports it covers, the radar's chance is {p}. But surprises happen: 19 months before Paris the model gave Inbar Lanir 5% and Peter Paltchik 15%, and both won a medal.",
+  "hm_goal": "Israel's Olympic Committee has set a goal of {n} medals in Los Angeles. For {n} or more in the 11 sports it covers, the radar's chance is {p}. But surprises happen: 19 months before Paris the model gave Inbar Lanir 16% and Peter Paltchik 13%, and both won a medal.",
   "nx_h": "Next up",
   "nx_who": "Follow: {names}",
   "nx_ent": "Entered: {names}",
@@ -1473,6 +1491,8 @@
   "rs_board_h": "Who is in the running, individual",
   "rs_board_sub": "The ten gymnasts with the best odds, and the Israelis. \"Worlds\" is the place at the World Championships, August 2026.",
   "rs_how": "The same method as for the group, with a gymnast in place of a country: 24 gymnasts, two per country at most, and a final of ten. Tested on every Worlds and Olympics since 2015: 26 gymnasts got 50% or more 19 months ahead, and 65% of them won a medal.",
-  "lx_c_team": "Team"
+  "lx_c_team": "Team",
+  "j_age_up": "Age: {a}. Going by the average at this age, the model adds {n} points to the rating by Los Angeles.",
+  "j_age_down": "Age: {a}. Going by the average at this age, the model takes {n} points off the rating by Los Angeles."
  }
 }

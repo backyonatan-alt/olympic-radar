@@ -6,7 +6,7 @@
 """
 import datetime, json, os, sys
 from elo import HERE, load
-from team import SIGMA, backtest, field, simulate, snapshots, strength, teams
+from team import backtest, field, simulate, snapshots, spread, strength, teams
 sys.path.insert(0, os.path.join(HERE, '..', 'radar'))
 from radar_data import HE, en_name
 
@@ -16,7 +16,7 @@ PLACES = ['w57', 'w70', 'w70p', 'm73', 'm90', 'm90p']
 def odds(R, day, sims):
     b = teams(R, day); F = field(b)
     if 'ISR' not in F: F = F[:-1] + ['ISR']
-    return b, F, simulate(F, b, sims, SIGMA)
+    return b, F, simulate(F, b, sims, spread(day))
 
 
 def main():
@@ -32,7 +32,7 @@ def main():
     six = [dict(place=k, en=en_name(R.name[x[1]]), he=HE.get(R.name[x[1]]), pid=x[1]) if x else dict(place=k) for k, x in zip(PLACES, b['ISR'])]
     L = sorted((dict(nat=n, gold=round(p[n][0], 4), medal=round(p[n][1], 4)) for n in F), key=lambda x: -x['medal'])
     me = dict(next(x for x in L if x['nat'] == 'ISR'), rank=order.index('ISR') + 1 if 'ISR' in order else None, six=six)
-    br, flat, P = backtest(rows, 579, sigma=SIGMA)
+    br, flat, P = backtest(rows, 579)
     hi = [x for x in P if x[0] >= .5]
     json.dump(dict(as_of=str(today), now=dict(exp=me['medal'], one=me['medal']), me=me, board=L, trend=trend,
                    test=dict(events=len({x[3] for x in P}), brier=round(br, 4), flat=round(flat, 4), hi_n=len(hi), hi_medals=sum(x[1] for x in hi),

@@ -12,15 +12,17 @@ Working files only. Nothing here is on the site.
 | `elo.py` | The rating. One rating per judoka per weight, start 1500, K 56 times a tier weight (OG/WC 1.2, MS 1.1, GS 1.0, GP/CC 0.95, CO 0.85), newcomers move 4.5 times faster for 6 fights, moving weight keeps 80% of the edge. |
 | `tune.py` | Picked those settings by fight log loss on Olympic, Worlds, Masters and Grand Slam fights from Aug 2016 to the eve of Tokyo. |
 | `sim.py` | Simulates an Olympic bracket: 4 pools, top 8 seeded, repechage, two bronzes, plus random form per judoka per simulated Games. |
+| `age.py` | What time does to a rating before the Games: age, a drift that shrinks as the Games get closer, seeds drawn anew in every run. All odds go through it. Also fetches missing birth years into `births.csv`. |
+| `agetest.py` | The fit behind the age numbers (needs numpy). |
 | `backtest.py` | Freezes ratings the day before and 19 months before Rio, Tokyo and Paris, predicts every entrant, scores them. Output `backtest.json`, `backtest.txt`. |
 | `worlds_base_rates.json` | The judo Worlds-medal base rates from `src/medals/israel/world/world.json` (PR 21), for the comparison. |
 | `odds.py` | Current odds from all fights to 18 Dec 2026. Output `odds.json` (every weight), `odds_isr.csv`. |
 | `REPORT.md` | Findings. |
 
-Rebuild: `python3 fetch.py && python3 tidy.py && python3 backtest.py > backtest.txt && python3 odds.py`.
+Rebuild: `python3 fetch.py && python3 tidy.py && python3 age.py && python3 backtest.py > backtest.txt && python3 odds.py`.
 The cloud workspace needs the "data-stories hub data" environment to reach data.ijf.org.
 - `raw/` copy: project files `la2028-judo/ijf-raw-2012-2026.tar` (as downloaded 20 Dec 2026).
 
 ## Mixed team
 
-`team.py` (model and backtest) and `team_data.py` (writes `radar/team.json`, page `/judo/team/`). Six places per country filled from the individual ratings, first to four wins, 16 teams. `team_matches.csv` and `team_medals.csv` hold all 11 mixed team events at the Worlds and Olympics since 2017, from Wikipedia: the IJF API has no team results. Brier 19 months ahead 0.117, equal chance 0.186. The odds count inside judo.
+`team.py` (model and backtest) and `team_data.py` (writes `radar/team.json`, page `/judo/team/`). Six places per country filled from the individual ratings, first to four wins, 16 teams. `team_matches.csv` and `team_medals.csv` hold all 11 mixed team events at the Worlds and Olympics since 2017, from Wikipedia: the IJF API has no team results. Brier 19 months ahead 0.111, equal chance 0.186. The odds count inside judo.

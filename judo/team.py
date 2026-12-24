@@ -7,23 +7,28 @@ sends the best rated judoka it has there. The bracket is the IJF's: eight seeds,
 python3 team.py   ->  the backtest on every mixed team event since 2017 (team_matches.csv, team_medals.csv, from Wikipedia)
 """
 import collections, csv, datetime, itertools, math, os, random
+from age import FORM, LA, project, walk
 from elo import HERE, Ratings, load
 
 FEED = [('-48', '-52', '-57'), ('-57', '-63', '-70'), ('-70', '-78', '+78'), ('-60', '-66', '-73'), ('-73', '-81', '-90'), ('-90', '-100', '+100')]
 LIGHT = 100         # points a judoka gives away for each weight below the top one of the place
 NONE = 1250         # nobody to send
-SIGMA = 180         # how much a judoka's form can move before the Games, as in the individual odds
 ACTIVE = 14         # months since the last fight
 FIELD = 16
 
 
-def teams(R, day, light=None, active=None):
-    """nation -> six (rating, judoka)."""
+def spread(day, games=LA):
+    """How far a judoka can be from the expected rating at the Games, as in the individual odds."""
+    return math.hypot(FORM, walk(day, games))
+
+
+def teams(R, day, light=None, active=None, games=LA):
+    """nation -> six (rating expected at the Games, judoka)."""
     light = LIGHT if light is None else light
     cand = {}
     for (p, w) in R.r:
         if R.months_idle((p, w), day) > (active or ACTIVE): continue
-        r = R.get(p, w, day)
+        r = project(p, R.get(p, w, day), day, games)
         for i, f in enumerate(FEED):
             if w in f:
                 c = cand.setdefault(R.nat[p], [{} for _ in FEED])[i]
@@ -108,23 +113,22 @@ def snapshots(rows, days):
         yield day, R
 
 
-def backtest(rows, lead=0, light=None, sigma=0.0, sims=1500, active=None):
+def backtest(rows, lead=0, light=None, sims=1500, active=None):
     ev = past(); by = collections.defaultdict(list)
     for k, e in ev.items(): by[e['d'] - datetime.timedelta(days=lead)].append((k, e))
     P = []
     for day, R in snapshots(rows, by):
-        b = teams(R, day, light, active)
         for k, e in by[day]:
-            p = simulate(e['teams'], b, sims, sigma)
+            b = teams(R, day, light, active, e['d']); p = simulate(e['teams'], b, sims, spread(day, e['d']))
             P += [(p[n][1], n in e['medals'], 4 / len(e['teams']), k, n) for n in e['teams']]
     return sum((x[0] - x[1]) ** 2 for x in P) / len(P), sum((x[2] - x[1]) ** 2 for x in P) / len(P), P
 
 
 if __name__ == '__main__':
     rows = load()
-    for lead, sigma in ((0, 80), (0, 180), (579, 80), (579, 180), (579, 260)):
-        b, f, P = backtest(rows, lead, sigma=sigma)
-        print(f'lead {lead} sigma {sigma}: {b:.4f}, equal guess {f:.4f}', [(x[3], f'{x[0]:.0%}', x[1]) for x in P if x[4] == 'ISR'])
+    for lead in (0, 579):
+        b, f, P = backtest(rows, lead)
+        print(f'lead {lead}: {b:.4f}, equal guess {f:.4f}', [(x[3], f'{x[0]:.0%}', x[1]) for x in P if x[4] == 'ISR'])
     for lo, hi in ((0, .1), (.1, .3), (.3, .5), (.5, .75), (.75, 1.01)):
         q = [x for x in P if lo <= x[0] < hi]
         if q: print(f'  {lo}-{hi} n={len(q)} said {sum(x[0] for x in q) / len(q):.0%} happened {sum(x[1] for x in q) / len(q):.0%}')

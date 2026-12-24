@@ -11,12 +11,10 @@ from collections import defaultdict
 
 from elo import HERE, Ratings, load
 from backtest import WEIGHTS, entrants
-from sim import simulate
+from age import project, play
 
 ACTIVE_MONTHS = 18
 SIMS = 40000
-# Form noise for a forecast 19 months out. Tokyo alone picked 140, Tokyo and Paris together about 180.
-SIGMA = 180
 
 
 def main():
@@ -28,24 +26,25 @@ def main():
     isr = []
     for w in WEIGHTS:
         N = len(paris[w])
-        act = [(R.get(p, w, today), p) for (p, ww) in R.r if ww == w and R.months_idle((p, w), today) <= ACTIVE_MONTHS]
+        act = [(project(p, R.get(p, w, today), today), p) for (p, ww) in R.r if ww == w and R.months_idle((p, w), today) <= ACTIVE_MONTHS]
         act.sort(reverse=True)
         best = {}
         for r, p in act:
             best.setdefault(R.nat[p], (p, r))
         field = sorted(best.values(), key=lambda x: -x[1])[:N]
-        sims = simulate(field, SIMS, seed=7, sigma=SIGMA)
-        rank = {p: i + 1 for i, (_, p) in enumerate(act)}
-        out['weights'][w] = [dict(pid=p, name=R.name[p], nat=R.nat[p], rating=round(r), world_rank_in_model=rank[p],
+        sims = play(field, SIMS, today)
+        now = {p: R.get(p, w, today) for _, p in act}          # the rating today; act holds the one expected at the Games
+        rank = {p: i + 1 for i, p in enumerate(sorted(now, key=lambda p: -now[p]))}
+        out['weights'][w] = [dict(pid=p, name=R.name[p], nat=R.nat[p], rating=round(now[p]), at_games=round(r), world_rank_in_model=rank[p],
                                   gold=round(sims[p][0], 4), medal=round(sims[p][3], 4)) for p, r in field]
         # every Israeli in the top 40 of this weight, as Israel's entry
-        for r, p in act[:40]:
-            if R.nat[p] != 'ISR':
+        for r, p in act:
+            if R.nat[p] != 'ISR' or rank[p] > 40:
                 continue
             f2 = [x for x in field if R.nat[x[0]] != 'ISR'] + [(p, r)]
             f2 = sorted(f2, key=lambda x: -x[1])[:N] if (p, r) in sorted(f2, key=lambda x: -x[1])[:N] else sorted(f2, key=lambda x: -x[1])[:N - 1] + [(p, r)]
-            s2 = sims if any(x[0] == p for x in field) else simulate(f2, SIMS, seed=7, sigma=SIGMA)
-            isr.append(dict(weight=w, name=R.name[p], pid=p, rating=round(r), rank=rank[p], fights=R.n[(p, w)],
+            s2 = sims if any(x[0] == p for x in field) else play(f2, SIMS, today)
+            isr.append(dict(weight=w, name=R.name[p], pid=p, rating=round(now[p]), rank=rank[p], fights=R.n[(p, w)],
                             last=str(R.last[(p, w)]), israel_no1=any(x[0] == p for x in field),
                             gold=round(s2[p][0], 3), medal=round(s2[p][3], 3)))
     json.dump(out, open(os.path.join(HERE, 'odds.json'), 'w'), indent=1, ensure_ascii=False)

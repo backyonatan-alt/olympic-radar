@@ -1,53 +1,53 @@
 
 Rio 2016: 390 entrants
-  Elo, day before                            medal Brier 0.0693 LL 0.2306   gold Brier 0.0272 LL 0.1072
-  Elo, 19 months before                      medal Brier 0.0831 LL 0.2827   gold Brier 0.0295 LL 0.1148
+  Elo, day before                            medal Brier 0.0703 LL 0.2325   gold Brier 0.0274 LL 0.1050
+  Elo, 19 months before                      medal Brier 0.0837 LL 0.2789   gold Brier 0.0293 LL 0.1107
   Worlds base rates (world.json)             medal Brier 0.0917 LL 0.3181   gold Brier 0.0316 LL 0.1292
   Worlds base rates (earlier Games only)     medal Brier 0.1217 LL 0.4065   gold Brier 0.0345 LL 0.1536
   Worlds base rates, 19 months before        medal Brier 0.1064 LL 0.3641   gold Brier 0.0322 LL 0.1374
   Flat 4 in N                                medal Brier 0.1217 LL 0.4065   gold Brier 0.0345 LL 0.1536
 
 Tokyo 2020: 391 entrants
-  Elo, day before                            medal Brier 0.0656 LL 0.2223   gold Brier 0.0212 LL 0.0719
-  Elo, 19 months before                      medal Brier 0.0764 LL 0.2553   gold Brier 0.0216 LL 0.0753
+  Elo, day before                            medal Brier 0.0653 LL 0.2199   gold Brier 0.0214 LL 0.0729
+  Elo, 19 months before                      medal Brier 0.0743 LL 0.2467   gold Brier 0.0225 LL 0.0800
   Worlds base rates (world.json)             medal Brier 0.0874 LL 0.3063   gold Brier 0.0290 LL 0.1158
   Worlds base rates (earlier Games only)     medal Brier 0.0844 LL 0.3045   gold Brier 0.0289 LL 0.1171
   Worlds base rates, 19 months before        medal Brier 0.0943 LL 0.3305   gold Brier 0.0285 LL 0.1131
   Flat 4 in N                                medal Brier 0.1223 LL 0.4091   gold Brier 0.0345 LL 0.1540
 
 Paris 2024: 378 entrants
-  Elo, day before                            medal Brier 0.0834 LL 0.2775   gold Brier 0.0266 LL 0.0962
-  Elo, 19 months before                      medal Brier 0.0974 LL 0.3311   gold Brier 0.0283 LL 0.1010
+  Elo, day before                            medal Brier 0.0813 LL 0.2688   gold Brier 0.0273 LL 0.0987
+  Elo, 19 months before                      medal Brier 0.0902 LL 0.2987   gold Brier 0.0300 LL 0.1052
   Worlds base rates (world.json)             medal Brier 0.1011 LL 0.3384   gold Brier 0.0307 LL 0.1137
   Worlds base rates (earlier Games only)     medal Brier 0.1026 LL 0.3390   gold Brier 0.0325 LL 0.1970
   Worlds base rates, 19 months before        medal Brier 0.1194 LL 0.3984   gold Brier 0.0339 LL 0.1452
   Flat 4 in N                                medal Brier 0.1259 LL 0.4184   gold Brier 0.0356 LL 0.1582
 
 Tokyo + Paris pooled
-  Elo, day before                            medal Brier 0.0743 LL 0.2495   gold Brier 0.0239 LL 0.0838
-  Elo, 19 months before                      medal Brier 0.0867 LL 0.2926   gold Brier 0.0249 LL 0.0879
+  Elo, day before                            medal Brier 0.0732 LL 0.2439   gold Brier 0.0243 LL 0.0856
+  Elo, 19 months before                      medal Brier 0.0821 LL 0.2723   gold Brier 0.0262 LL 0.0924
   Worlds base rates (world.json)             medal Brier 0.0941 LL 0.3220   gold Brier 0.0298 LL 0.1148
   Worlds base rates (earlier Games only)     medal Brier 0.0933 LL 0.3214   gold Brier 0.0307 LL 0.1564
   Worlds base rates, 19 months before        medal Brier 0.1066 LL 0.3639   gold Brier 0.0312 LL 0.1289
   Flat 4 in N                                medal Brier 0.1241 LL 0.4137   gold Brier 0.0351 LL 0.1561
 
 calibration elo
-  0.00-0.05  n=457  predicted 0.01  actual 0.02
-  0.05-0.10  n= 78  predicted 0.07  actual 0.09
-  0.10-0.20  n= 46  predicted 0.16  actual 0.09
-  0.20-0.30  n= 43  predicted 0.25  actual 0.28
-  0.30-0.45  n= 48  predicted 0.37  actual 0.42
-  0.45-0.60  n= 32  predicted 0.53  actual 0.34
-  0.60-1.00  n= 65  predicted 0.76  actual 0.77
+  0.00-0.05  n=400  predicted 0.01  actual 0.01
+  0.05-0.10  n=101  predicted 0.07  actual 0.06
+  0.10-0.20  n= 92  predicted 0.14  actual 0.12
+  0.20-0.30  n= 43  predicted 0.25  actual 0.26
+  0.30-0.45  n= 43  predicted 0.37  actual 0.42
+  0.45-0.60  n= 34  predicted 0.53  actual 0.44
+  0.60-1.00  n= 56  predicted 0.76  actual 0.82
 
 calibration elo19
-  0.00-0.05  n=420  predicted 0.01  actual 0.03
-  0.05-0.10  n=101  predicted 0.07  actual 0.10
-  0.10-0.20  n= 44  predicted 0.14  actual 0.14
-  0.20-0.30  n= 60  predicted 0.25  actual 0.20
-  0.30-0.45  n= 58  predicted 0.37  actual 0.31
-  0.45-0.60  n= 34  predicted 0.52  actual 0.44
-  0.60-1.00  n= 52  predicted 0.75  actual 0.75
+  0.00-0.05  n=326  predicted 0.02  actual 0.01
+  0.05-0.10  n=116  predicted 0.07  actual 0.08
+  0.10-0.20  n=135  predicted 0.14  actual 0.12
+  0.20-0.30  n= 73  predicted 0.24  actual 0.18
+  0.30-0.45  n= 47  predicted 0.36  actual 0.38
+  0.45-0.60  n= 38  predicted 0.52  actual 0.66
+  0.60-1.00  n= 34  predicted 0.74  actual 0.79
 
 calibration base
   0.00-0.05  n= 23  predicted 0.05  actual 0.09

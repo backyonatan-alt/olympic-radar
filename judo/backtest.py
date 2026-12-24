@@ -7,15 +7,13 @@ import csv, json, math, os
 from collections import defaultdict
 from datetime import timedelta
 
+from age import play, project
 from elo import HERE, Ratings, d, load
-from sim import simulate
 
 GAMES = [('Rio 2016', '1339'), ('Tokyo 2020', '2035'), ('Paris 2024', '2653')]
 WEIGHTS = ['-60', '-66', '-73', '-81', '-90', '-100', '+100', '-48', '-52', '-57', '-63', '-70', '-78', '+78']
 WORLD = os.path.join(HERE, 'worlds_base_rates.json')  # copied from src/medals/israel/world/world.json (PR 21)
 SIMS = 20000
-# Form noise in the simulation (see sim.py). Tuned on Tokyo only, so Paris stays out of sample.
-SIGMA = {'day_before': 80, '19_months': 140}
 HORIZON_DAYS = 579  # 19 months: Dec 2026 to LA 2028
 
 
@@ -84,16 +82,16 @@ def main():
         start = prev or d('2012-08-13')
         rec = worlds_record(rows, P, EV, start, g_date)
         rec19 = worlds_record(rows, P, EV, start, g_date - timedelta(days=HORIZON_DAYS))
-        models = {}
+        models, seen = {}, {}
         for horizon, before in (('day_before', g_date), ('19_months', g_date - timedelta(days=HORIZON_DAYS))):
             R = Ratings().run(rows, before=before)
-            models[horizon] = R
+            models[horizon] = R; seen[horizon] = before
         per = []
         for w in WEIGHTS:
             field = sorted(E[w])
             if not field:
                 continue
-            sims = {h: simulate([(p, R.get(p, w, g_date)) for p in field], SIMS, seed=WEIGHTS.index(w) + int(eid), sigma=SIGMA[h])
+            sims = {h: play([(p, project(p, R.get(p, w, g_date), seen[h], g_date)) for p in field], SIMS, seen[h], g_date, WEIGHTS.index(w) + int(eid))
                     for h, R in models.items()}
             N = len(field)
             # Worlds base rates: medalists get the world.json rate; everyone else shares what is left

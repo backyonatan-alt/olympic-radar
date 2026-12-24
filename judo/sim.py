@@ -3,10 +3,12 @@ import random
 from elo import p_win
 
 
-def simulate(field, n=20000, seed=1, sigma=0.0):
+def simulate(field, n=20000, seed=1, sigma=0.0, walk=0.0, seed_sd=None):
     """field: list of (pid, rating). Returns {pid: [p_gold, p_silver, p_bronze, p_medal]}.
     sigma: each judoka's rating gets a fresh random shift (normal, this many points) in every simulated
-    Games, for how much form can move before the day. Seeding stays on the plain ratings."""
+    Games, for how much form can move before the day. Seeding stays on the plain ratings.
+    walk: a second shift, how far a rating drifts until the Games. seed_sd: when set, the top eight are drawn anew in
+    every run from the drifted ratings plus this much noise, because the official ranking that sets the seeds is not the rating."""
     rng = random.Random(seed)
     N = len(field)
     S = 8
@@ -39,6 +41,12 @@ def simulate(field, n=20000, seed=1, sigma=0.0):
     for _ in range(n):
         for pid, _r in field:
             form[pid] = rng.gauss(0, sigma) if sigma else 0.0
+        if walk or seed_sd is not None:
+            drift = {pid: rng.gauss(0, walk) for pid, _r in field}
+            for pid in form: form[pid] += drift[pid]
+            if seed_sd is not None:
+                ranked = sorted(field, key=lambda x: -(x[1] + drift[x[0]] + rng.gauss(0, seed_sd)))
+                seeds, rest = ranked[:8], ranked[8:]
         # pools A,B (upper half) and C,D (lower). Seeds 1,2 opposite halves; 3,4 the other pools;
         # 5-8 drawn into the far end of each pool.
         pools = [[None] * q for _ in range(4)]

@@ -17,7 +17,7 @@ sport() {   # name, the files it writes in radar/, then its steps in order
 }
 
 # audit.py fails when our copy differs from the IJF's own fight lists
-sport judo "data.json team.json" judo/fetch.py judo/tidy.py judo/odds.py radar/radar_data.py judo/audit.py judo/team_data.py
+sport judo "data.json team.json" judo/fetch.py judo/tidy.py judo/age.py judo/odds.py radar/radar_data.py judo/audit.py judo/team_data.py
 sport floor floor.json floor/fetch.py floor/floor_data.py
 sport rhythmic rhythmic.json rhythmic/fetch.py rhythmic_ind/fetch.py rhythmic/rhythmic_data.py
 sport windsurfing sail.json sailing/fetch.py sailing/sail_data.py

@@ -921,6 +921,8 @@ def judoka(L, j):
         note += f'<p class="gap">{T["gap_low"].format(o=j["wrl"], m=j["frank"], l=len(last) - w10, n=len(last))}</p>'
     elif j['wrl'] and j['frank'] <= 12 and j['wrl'] >= j['frank'] + 8 and w10 >= 6:
         note += f'<p class="gap">{T["gap_high"].format(o=j["wrl"], m=j["frank"], w=w10, n=len(last))}</p>'
+    if j.get('age') and abs(j['age_pts']) >= 5:
+        note += f'<p class="note">{T["j_age_up" if j["age_pts"] > 0 else "j_age_down"].format(a=j["age"], n=abs(j["age_pts"]))}</p>'
     body = f'''<p class="kick"><a href="{P.href('w/' + wslug(j['w']) + '/')}">{P.weight(j['w'])}</a> · {P.rank(j)}</p>
 <h1>{esc(nm)}</h1>
 <div class="jh"><div class="big">{pct(j['medal'])}</div><div class="bigsub"><b>{T['j_medal']}</b><span>{T['j_gold'].format(p=pct(j['gold']))} · {T['j_record'].format(w=j['record'][0], n=j['record'][1])}</span></div></div>

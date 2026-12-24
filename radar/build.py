@@ -459,16 +459,19 @@ def counts():
     return c, sum(ps)
 
 
+LAST = 7               # the last column of the chart holds this many medals or more
+
+
 def how_many(P, exp):
     """Columns: how likely each number of medals is. The likeliest one in the main color."""
     T = P.T; c, total = counts()
     if abs(total - exp) > 0.01:
         print(f'!! how many medals: adds up to {total:.3f}, the radar says {exp:.3f}, chart left out'); return ''
-    v = c[:5] + [sum(c[5:])]
-    top = max(range(6), key=lambda i: v[i])
-    cols = ''.join(f'<div class="c{" on" if i == top else ""}"><b>{pct(x)}</b><i style="height:{x / max(v) * 120:.0f}px"></i><span>{i if i < 5 else "5+"}</span></div>' for i, x in enumerate(v))
+    v = c[:LAST] + [sum(c[LAST:])]
+    top = max(range(LAST + 1), key=lambda i: v[i])
+    cols = ''.join(f'<div class="c{" on" if i == top else ""}"><b>{pct(x)}</b><i style="height:{x / max(v) * 120:.0f}px"></i><span>{i if i < LAST else f"{LAST}+"}</span></div>' for i, x in enumerate(v))
     g = sum(c[GOAL:]); g = T['hm_under'] if g < 0.01 else pct(g)
-    h = T['hm_h'].format(n=top) if top not in (1, 5) else T['hm_h1' if top == 1 else 'hm_h5']
+    h = T['hm_h'].format(n=top) if top not in (1, LAST) else T['hm_h1' if top == 1 else 'hm_h_last'].format(n=LAST)
     return (f'<section><h2>{h}</h2><p class="sub">{T["hm_sub"]}</p><div class="cols" role="img" aria-label="{esc(T["hm_sub"])}">{cols}</div>'
             f'<p class="axis">{T["hm_axis"]}</p><p class="gap">{T["hm_goal"].format(p=ltr(g), n=GOAL)}</p></section>')
 

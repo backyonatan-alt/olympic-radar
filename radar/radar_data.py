@@ -5,12 +5,13 @@
   judoka   every Israeli in the top 40 of a weight: odds now and after each event, every fight with rating
            points won or lost, the line of the 8th best in the weight, results, rivals with head to head
   events   every event since Paris with an Israeli in it: who fought, points, odds before and after
-  weights  the stand-in LA field per weight (top 16 by rating, one per nation) with odds
+  weights  who is in the running per weight (the 16 best chances, one per nation)
 
 Snapshots are cached in cache.json by event, so a nightly run only simulates new events.
 python3 src/la2028/radar/radar_data.py
 """
 import csv, hashlib, json, os, sys
+from multiprocessing import Pool
 from collections import defaultdict
 from datetime import date
 
@@ -19,7 +20,8 @@ J = os.path.join(HERE, '..', 'judo')
 sys.path.insert(0, J)
 from elo import PARAMS, TIER_W, Ratings, load
 from backtest import WEIGHTS, entrants
-from age import SETTINGS, age, play, project, shift
+from age import LA, SETTINGS, age, play, project, shift
+from attend import FIT, candidates
 from odds import ACTIVE_MONTHS, SIMS
 
 PARIS = '2653'
@@ -48,40 +50,30 @@ def slug(n):
     return SLUG.get(n) or ''.join(c for c in n.split()[0].lower() if c.isalpha())
 
 
-def field_at(R, w, on, N):
-    act = [(R.get(p, w, on), p) for (p, ww) in R.r if ww == w and R.months_idle((p, w), on) <= ACTIVE_MONTHS]
-    act.sort(reverse=True)
-    best = {}
-    for r, p in sorted(((project(p, r, on), p) for r, p in act), reverse=True):      # each country's best at the Games
-        best.setdefault(R.nat[p], (p, r))
-    return act, sorted(best.values(), key=lambda x: -x[1])[:N]
+def one_run(a):
+    field, sims, on, n = a
+    return play(field, sims, on, size=n)
 
 
 def snapshot(R, on, NW, sims):
-    """Israel's judo outlook on a date. Each weight's best Israeli in the top 40 is the entry; any other
-    Israeli in the top 40 gets odds as if they were the entry."""
-    per, indiv = {}, {}
+    """Israel's judo outlook on a date. Who goes is drawn in every run (attend.py). per is Israel's medal chance in a weight,
+    whoever is there. Israel's best in a weight gets their own chance; any other Israeli in the top 40 gets the chance they
+    would have as Israel's first choice."""
+    per, indiv, jobs, info = {}, {}, [], []
     for w in WEIGHTS:
-        act, field = field_at(R, w, on, NW[w])
+        act = sorted(((R.get(p, w, on), p) for (p, ww) in R.r if ww == w and R.months_idle((p, w), on) <= ACTIVE_MONTHS), reverse=True)
         il = [(p, r, i + 1) for i, (r, p) in enumerate(act) if R.nat[p] == 'ISR' and (i < TOP or p in ALSO[w])]
         if not il:
             continue
         il.sort(key=lambda x: -project(x[0], x[1], on))         # the entry is the Israeli expected to be best at the Games
-        base = None
+        at = sorted(((project(p, r, on), p) for r, p in act), reverse=True); idle = lambda p: R.months_idle((p, w), on)
         for k, (p, now, rank) in enumerate(il):
-            r = project(p, now, on)
-            if any(x[0] == p for x in field):
-                base = base or play(field, sims, on)
-                s = base[p]
-            else:
-                f2 = sorted([x for x in field if R.nat[x[0]] != 'ISR'] + [(p, r)], key=lambda x: -x[1])[:NW[w]]
-                if all(x[0] != p for x in f2):
-                    f2 = f2[:-1] + [(p, r)]
-                s = play(f2, sims, on)[p]
-            nations = {R.nat[q] for rr, q in act if rr > now and R.nat[q] != 'ISR'}
-            indiv[p] = dict(w=w, medal=round(s[3], 4), gold=round(s[0], 4), rating=round(now), rank=rank, no1=k == 0, frank=len(nations) + 1)
-            if k == 0:
-                per[w] = [p, round(s[3], 4)]
+            f = candidates([x for x in at if k == 0 or x[1] == p or R.nat[x[1]] != 'ISR'], R.nat, idle, (LA - on).days, p)
+            jobs.append((f, sims, on, NW[w])); info.append((w, k, p, now, rank, len({R.nat[q] for rr, q in act if rr > now and R.nat[q] != 'ISR'})))
+    for (w, k, p, now, rank, above), (f, *_), s in zip(info, jobs, POOL.map(one_run, jobs, 1)):
+        indiv[p] = dict(w=w, medal=round(s[p][3], 4), gold=round(s[p][0], 4), rating=round(now), rank=rank, no1=k == 0, frank=above + 1, go=round(next(x[2] for x in f if x[0] == p), 3))
+        if k == 0:
+            per[w] = [p, round(sum(s[x[0]][3] for x in f if x[3] == 'ISR'), 4)]
     exp = sum(v[1] for v in per.values())
     none = 1.0
     for v in per.values():
@@ -90,11 +82,13 @@ def snapshot(R, on, NW, sims):
 
 
 def main():
+    global POOL
+    POOL = Pool()
     rows = load()
     today = rows[-1]['d']
     EV = {e['id']: e for e in json.load(open(os.path.join(J, 'events.json')))}
     NW = {w: len(v) for w, v in entrants(rows, PARIS).items()}
-    key = hashlib.md5(json.dumps([PARAMS, TIER_W, SETTINGS, HIST_SIMS, SIMS, TOP, NW, ALSO], sort_keys=True).encode()).hexdigest()[:10]
+    key = hashlib.md5(json.dumps([PARAMS, TIER_W, SETTINGS, sorted(FIT.items()), HIST_SIMS, SIMS, TOP, NW, ALSO], sort_keys=True).encode()).hexdigest()[:10]
     cpath = os.path.join(HERE, 'cache.json')
     cache = json.load(open(cpath)) if os.path.exists(cpath) else {}
     if cache.get('key') != key:
@@ -184,7 +178,7 @@ def main():
         off = OFF[w].get(pid)
         judoka.append(dict(pid=pid, slug=slug(n), name=n, en=en_name(n), he=HE.get(n, en_name(n)), sex=R.sex[pid], w=w,
                            rating=a['rating'], rank=a['rank'], frank=a['frank'], age=int(age(pid, today) or 0) or None, age_pts=round(shift(pid, today)), wrl=off['place'] if off else None,
-                           wrl_points=off['points'] if off else None, no1=a['no1'], medal=a['medal'], gold=a['gold'],
+                           wrl_points=off['points'] if off else None, no1=a['no1'], go=a['go'], medal=a['medal'], gold=a['gold'],
                            record=[sum(f['won'] for f in since), len(since)],
                            odds_hist=oh, fights=[f for f in fl if f['w'] == w][-60:],
                            seed8=[[m, v] for m, v in sorted(seed8[w].items())],
@@ -218,7 +212,7 @@ def main():
                         wrl=OFF[w].get(x['pid'], {}).get('place'), slug=slug(x['name']) if x['pid'] in tracked else None, he=HE.get(x['name']))
                    for x in sorted(odds['weights'][w], key=lambda x: -x['medal'])[:16]] for w in WEIGHTS}
     out = dict(as_of=max(str(today), EV[events[-1]['id']].get('end') or ''), wrl_date=WRL['fetched'], n_fights=len(rows), n_events=len(blocks), k=PARAMS['k'], sims=SIMS, last_event=ev_meta(events[-1]['id']),
-               now=dict(exp=now['exp'], one=now['one']), paris=dict(exp=trend[0]['exp'], one=trend[0]['one']),
+               now=dict(exp=now['exp'], one=now['one'], ps=[v[1] for v in now['per'].values()]), paris=dict(exp=trend[0]['exp'], one=trend[0]['one']),
                trend=trend, judoka=judoka, events=ev_out, weights=weights,
                event_names={e['id']: ev_meta(e['id']) for e in events} | {PARIS: ev_meta(PARIS)},
                all_events={eid: ev_meta(eid) for j in judoka for eid in {f['e'] for f in j['fights']} | {p[1] for p in j['placings']} if eid in EV})

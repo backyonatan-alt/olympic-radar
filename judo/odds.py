@@ -1,8 +1,9 @@
 """Current LA 2028 judo medal odds from the latest ratings.
 
-The real LA field is not known yet. Stand-in field per weight: each nation's best active judoka
-(a fight in the last 18 months), the top N by rating, N = the Paris 2024 field size in that weight.
-For every Israeli near the top we also run the field with them as Israel's entry.
+The real LA field is not known yet. Every simulated Games draws its own: active judoka (a fight in the last 18 months)
+from the best rated down, each with a chance to go (attend.py), one per nation, up to the Paris 2024 field size in that
+weight. A medal chance therefore includes the chance of not being there. weights holds each nation's best chance.
+For every Israeli near the top who is not Israel's no. 1 we also run it with them as Israel's first choice.
 
 python3 odds.py  ->  odds.json, odds_isr.csv, prints the Israeli table
 """
@@ -11,7 +12,8 @@ from collections import defaultdict
 
 from elo import HERE, Ratings, load
 from backtest import WEIGHTS, entrants
-from age import project, play
+from age import LA, project, play
+from attend import candidates
 
 ACTIVE_MONTHS = 18
 SIMS = 40000
@@ -28,24 +30,23 @@ def main():
         N = len(paris[w])
         act = [(project(p, R.get(p, w, today), today), p) for (p, ww) in R.r if ww == w and R.months_idle((p, w), today) <= ACTIVE_MONTHS]
         act.sort(reverse=True)
-        best = {}
-        for r, p in act:
-            best.setdefault(R.nat[p], (p, r))
-        field = sorted(best.values(), key=lambda x: -x[1])[:N]
-        sims = play(field, SIMS, today)
+        idle, left = (lambda p: R.months_idle((p, w), today)), (LA - today).days
+        field = candidates(act, R.nat, idle, left)
+        sims = play(field, SIMS, today, size=N)
+        go = {x[0]: x[2] for x in field}; best = {}
+        for x in sorted(field, key=lambda x: -sims[x[0]][3]): best.setdefault(x[3], (x[0], x[1]))
         now = {p: R.get(p, w, today) for _, p in act}          # the rating today; act holds the one expected at the Games
         rank = {p: i + 1 for i, p in enumerate(sorted(now, key=lambda p: -now[p]))}
         out['weights'][w] = [dict(pid=p, name=R.name[p], nat=R.nat[p], rating=round(now[p]), at_games=round(r), world_rank_in_model=rank[p],
-                                  gold=round(sims[p][0], 4), medal=round(sims[p][3], 4)) for p, r in field]
+                                  gold=round(sims[p][0], 4), medal=round(sims[p][3], 4)) for p, r in best.values()]
+        first = next((p for r, p in act if R.nat[p] == 'ISR'), None)
         # every Israeli in the top 40 of this weight, as Israel's entry
         for r, p in act:
             if R.nat[p] != 'ISR' or rank[p] > 40:
                 continue
-            f2 = [x for x in field if R.nat[x[0]] != 'ISR'] + [(p, r)]
-            f2 = sorted(f2, key=lambda x: -x[1])[:N] if (p, r) in sorted(f2, key=lambda x: -x[1])[:N] else sorted(f2, key=lambda x: -x[1])[:N - 1] + [(p, r)]
-            s2 = sims if any(x[0] == p for x in field) else play(f2, SIMS, today)
+            s2 = sims if p == first and p in go else play(candidates([x for x in act if x[1] == p or R.nat[x[1]] != 'ISR'], R.nat, idle, left, p), SIMS, today, size=N)
             isr.append(dict(weight=w, name=R.name[p], pid=p, rating=round(now[p]), rank=rank[p], fights=R.n[(p, w)],
-                            last=str(R.last[(p, w)]), israel_no1=any(x[0] == p for x in field),
+                            last=str(R.last[(p, w)]), israel_no1=p == first,
                             gold=round(s2[p][0], 3), medal=round(s2[p][3], 3)))
     json.dump(out, open(os.path.join(HERE, 'odds.json'), 'w'), indent=1, ensure_ascii=False)
     with open(os.path.join(HERE, 'odds_isr.csv'), 'w', newline='') as f:

@@ -22,9 +22,9 @@
   "list_h": "הסיכוי של כל ג׳ודוקא למדליה",
   "list_sub": "כל הישראלים שבין 40 הראשונים בעולם במשקל שלהם, בדירוג הרשמי או בדירוג של המודל",
   "rank": "מקום {n} בעולם",
-  "if_m": "במודל: מספר 2 בישראל במשקל. הסיכוי הוא אם ייבחר",
-  "if_f": "במודל: מספר 2 בישראל במשקל. הסיכוי הוא אם תיבחר",
-  "list_note": "המקום בעולם הוא הדירוג הרשמי של ה-IJF. הסיכוי מחושב מדירוג הכושר של המודל, שהוא דבר אחר: מי ניצח את מי, עם משקל רב לקרבות האחרונים. באולימפיאדה מתחרה רק ג׳ודוקא אחד מכל מדינה בכל משקל, והמספר הגדול סופר את הישראלי שמדורג ראשון במודל.",
+  "if_m": "במודל: מספר 2 בישראל במשקל. הסיכוי מחושב כאילו הוא הבחירה הראשונה",
+  "if_f": "במודל: מספר 2 בישראל במשקל. הסיכוי מחושב כאילו היא הבחירה הראשונה",
+  "list_note": "המקום בעולם הוא הדירוג הרשמי של ה-IJF. הסיכוי מחושב מדירוג הכושר של המודל, שהוא דבר אחר: מי ניצח את מי, עם משקל רב לקרבות האחרונים. הסיכוי למדליה כבר כולל את האפשרות לא להגיע לאולימפיאדה. מכל מדינה מתחרה רק ג׳ודוקא אחד בכל משקל, והמספר הגדול סופר את הסיכוי של ישראל בכל משקל, לא משנה מי נוסע.",
   "share": "שתפו בוואטסאפ",
   "share_q": "אהבתם את התחזית?",
   "share_s": "שלחו אותה למי שעוקב אחרי הג׳ודו",
@@ -110,11 +110,11 @@
    ],
    [
     "משחקים את האולימפיאדה 40 אלף פעם",
-    "המחשב מעדכן כל דירוג לפי גיל והזמן שנשאר, מגריל טבלה כמו באולימפיאדה, משחק כל קרב לפי הסיכוי שלו וסופר מדליות."
+    "המחשב מעדכן כל דירוג לפי גיל והזמן שנשאר, מגריל מי מגיע ומי לא, בונה טבלה כמו באולימפיאדה, משחק כל קרב לפי הסיכוי שלו וסופר מדליות."
    ],
    [
     "נבדק על העבר",
-    "הקפאנו את הדירוג 19 חודשים לפני טוקיו ופריז. כשהמודל אמר 25%, 18% זכו במדליה. כשאמר 75%, 79% זכו."
+    "הקפאנו את הדירוג 19 חודשים לפני טוקיו ופריז. מי שקיבלו סיכוי של 15% עד 35%, 22% בממוצע: 22% מהם זכו במדליה. מי שקיבלו 50% ומעלה, 61% בממוצע: 60% מהם זכו."
    ]
   ],
   "how": [
@@ -140,6 +140,13 @@
     ]
    ],
    [
+    "מי מגיע ללוס אנג׳לס",
+    [
+     "לא כל פייבוריט מגיע לאולימפיאדה. יש פציעות, יש מי שלא מעפיל, ויש מי שהמדינה שלו שולחת מישהו אחר. מאלה שהיו להם הסיכויים הטובים ביותר 19 חודשים לפני טוקיו ופריז, רק כשני שלישים התחרו.",
+     "לכן בכל ריצה המודל מגריל מי מגיע. הסיכוי נקבע לפי המקום בדירוג של המודל, הזמן מאז הקרב האחרון, והשאלה אם יש ג׳ודוקא מדורג יותר מאותה מדינה. אם הראשון נשאר בבית, השני יכול לנסוע. למדנו את זה מכל אליפויות העולם והאולימפיאדות מאז 2014."
+    ]
+   ],
+   [
     "משחקים את האולימפיאדה 40 אלף פעם",
     [
      "מדליה דורשת 3 או 4 ניצחונות ברצף, מול מי שההגרלה מביאה. אז המחשב מגריל טבלה כמו ה-IJF: שמונה מוצבים, ארבעה בתים, בית ניחומים ושתי מדליות ארד. הוא משחק כל קרב לפי הסיכוי שלו וסופר מדליות.",
@@ -149,20 +156,20 @@
    [
     "נבדק על העבר",
     [
-     "הקפאנו את הדירוג 19 חודשים לפני טוקיו ולפני פריז, וחזינו לכל אחד מ-769 המתחרים. כשהמודל אמר 25%, 18% זכו במדליה. כשאמר 75%, 79% זכו.",
-     "ציון השגיאה (Brier, נמוך יותר טוב): המודל 0.082, תחזית לפי מדליות באליפות העולם 0.094, ניחוש שווה לכולם 0.124."
+     "הקפאנו את הדירוג 19 חודשים לפני טוקיו ולפני פריז, בלי לדעת מי יגיע. את הסיכוי להגיע למדנו רק מתחרויות שקדמו לכך. מי שקיבלו סיכוי של 15% עד 35%, 22% בממוצע: 22% מהם זכו במדליה. מי שקיבלו 50% ומעלה, 61% בממוצע: 60% מהם זכו.",
+     "בדקנו גם רק את 769 הג׳ודאים שהתחרו. ציון השגיאה (Brier, נמוך יותר טוב): המודל 0.082, תחזית לפי מדליות באליפות העולם 0.094, ניחוש שווה לכולם 0.124."
     ]
    ]
   ],
   "limits_h": "מה חשוב לדעת",
   "limits": [
    "זה מודל, לא הבטחה. 30% סיכוי למדליה הם גם 70% בלי מדליה.",
-   "עוד לא ידוע מי יתחרה בלוס אנג׳לס. עד אז המודל לוקח מכל מדינה את הג׳ודוקא הפעיל עם הדירוג הגבוה ביותר, ומספר המתחרים בכל משקל כמו בפריז.",
+   "עוד לא ידוע מי יתחרה בלוס אנג׳לס. הסיכוי להגיע הוא ממוצע של העבר. המודל לא יודע על פציעה, על פרישה או על החלטה של איגוד. מספר המתחרים בכל משקל הוא עד המספר שהיה בפריז.",
    "ג׳ודוקא שלא התחרה 18 חודשים לא נכנס לתחזית.",
    "רחוק מהאולימפיאדה הכושר משתנה. לכן בכל ריצה כל ג׳ודוקא מקבל באקראי יום טוב או יום רע. בלי זה המודל היה בטוח מדי.",
    "באולימפיאדה שמונת המוצבים נקבעים לפי הדירוג הרשמי, ועוד לא ידוע מי הם יהיו. המודל מגריל אותם מחדש בכל ריצה, קרוב לדירוג שלו.",
-   "מהמאגר יש רק שנת לידה, לא תאריך. המודל גם לא יודע מי יפרוש עד 2028, ומבוגרים פורשים יותר.",
-   "המספר הגדול סופר ג׳ודוקא אחד בכל משקל, הישראלי שמדורג ראשון במודל. התחרות הקבוצתית המעורבת לא נספרת.",
+   "מהמאגר יש רק שנת לידה, לא תאריך.",
+   "המספר הגדול סופר את הסיכוי של ישראל בכל משקל, לא משנה מי נוסע. לכן הוא יכול להיות קצת גבוה מסכום הסיכויים של הראשונים. התחרות הקבוצתית המעורבת לא נספרת.",
    "יש שני דירוגים. הדירוג העולמי הרשמי של ה-IJF סופר נקודות על מקומות בתחרויות בשנתיים האחרונות. דירוג הכושר של המודל בנוי רק מניצחונות והפסדים, והקרבות האחרונים שוקלים הכי הרבה. לכן ג׳ודוקא יכולה להיות ראשונה בעולם בדירוג הרשמי ורק שישית במודל, אחרי שבוע רע.",
    "הנתונים מאתר התוצאות של ה-IJF. כל עדכון נבדק מול רשימת הקרבות של ה-IJF לכל ג׳ודוקא ישראלי. עדכון אחרון: {d}."
   ],
@@ -567,7 +574,7 @@
   "hm_sub": "הסיכוי לכל מספר של מדליות ישראליות בלוס אנג׳לס",
   "hm_axis": "מספר המדליות",
   "hm_under": "פחות מ-1%",
-  "hm_goal": "הוועד האולימפי שם יעד של {n} מדליות בלוס אנג׳לס. לפי הרדאר, הסיכוי ל-{n} או יותר ב-11 הענפים שהוא מכסה הוא {p}. אבל הפתעות קורות: 19 חודשים לפני פריז המודל נתן לענבר לניר 16% ולפיטר פלצ׳יק 13%, ושניהם לקחו מדליה.",
+  "hm_goal": "הוועד האולימפי שם יעד של {n} מדליות בלוס אנג׳לס. לפי הרדאר, הסיכוי ל-{n} או יותר ב-11 הענפים שהוא מכסה הוא {p}. אבל הפתעות קורות: 19 חודשים לפני פריז המודל נתן לענבר לניר 12% ולפיטר פלצ׳יק 9%, ושניהם לקחו מדליה.",
   "nx_h": "התחרויות הבאות",
   "nx_who": "לעקוב אחרי: {names}",
   "nx_ent": "רשומים: {names}",
@@ -750,7 +757,8 @@
   "rs_how": "אותה שיטה כמו בנבחרת, עם מתעמלת במקום מדינה: 24 מתעמלות, עד שתיים ממדינה, וגמר של עשר. נבדק על כל אליפויות העולם והאולימפיאדות מאז 2015: 26 מתעמלות קיבלו 50% ומעלה 19 חודשים מראש, ו-65% מהן זכו במדליה.",
   "lx_c_team": "נבחרת",
   "j_age_up": "גיל: {a}. לפי הממוצע בגיל הזה, המודל מוסיף לדירוג {n} נקודות עד לוס אנג׳לס.",
-  "j_age_down": "גיל: {a}. לפי הממוצע בגיל הזה, המודל מוריד מהדירוג {n} נקודות עד לוס אנג׳לס."
+  "j_age_down": "גיל: {a}. לפי הממוצע בגיל הזה, המודל מוריד מהדירוג {n} נקודות עד לוס אנג׳לס.",
+  "j_go": "הסיכוי להתחרות בלוס אנג׳לס, לפי המודל: {p}. הסיכוי למדליה כבר כולל אותו."
  },
  "en": {
   "brand": "Israel Olympics Radar",
@@ -775,9 +783,9 @@
   "list_h": "Each judoka's chance of a medal",
   "list_sub": "Every Israeli in the world top 40 of their weight, on the official ranking or on the model's rating",
   "rank": "World no. {n}",
-  "if_m": "In the model: Israel's no. 2 in the weight. The odds are if he is picked",
-  "if_f": "In the model: Israel's no. 2 in the weight. The odds are if she is picked",
-  "list_note": "The world rank is the official IJF ranking. The odds come from the model's form rating, which is a different thing: who beat whom, with recent fights counting most. Only one judoka per country fights in each Olympic weight, and the big number counts the Israeli the model rates highest.",
+  "if_m": "In the model: Israel's no. 2 in the weight. The odds are as if he were the first choice",
+  "if_f": "In the model: Israel's no. 2 in the weight. The odds are as if she were the first choice",
+  "list_note": "The world rank is the official IJF ranking. The odds come from the model's form rating, which is a different thing: who beat whom, with recent fights counting most. A medal chance already includes the chance of not getting to the Games. Only one judoka per country fights in each weight, and the big number counts Israel's chance in every weight, whoever goes.",
   "share": "Share on WhatsApp",
   "share_q": "Liked the forecast?",
   "share_s": "Send it to someone who follows judo",
@@ -863,11 +871,11 @@
    ],
    [
     "Play the Olympics 40,000 times",
-    "The computer adjusts every rating for age and the time left, draws a bracket like the Olympic one, plays every fight by its odds and counts the medals."
+    "The computer adjusts every rating for age and the time left, draws who gets there and who does not, builds a bracket like the Olympic one, plays every fight by its odds and counts the medals."
    ],
    [
     "Tested on the past",
-    "We froze the ratings 19 months before Tokyo and Paris. When the model said 25%, 18% won a medal. When it said 75%, 79% did."
+    "We froze the ratings 19 months before Tokyo and Paris. Those given a 15% to 35% chance, 22% on average: 22% won a medal. Those given 50% or more, 61% on average: 60% did."
    ]
   ],
   "how": [
@@ -893,6 +901,13 @@
     ]
    ],
    [
+    "Who gets to Los Angeles",
+    [
+     "Not every favorite makes it to the Games. Some are injured, some do not qualify, and some countries send someone else. Of those with the best odds 19 months before Tokyo and Paris, only about two thirds were there.",
+     "So in every run the model draws who goes. The chance depends on the place in the model's ranking, the time since the last fight, and whether a compatriot is rated higher. If the first choice stays home, the second can go. This was learned from every Worlds and Olympics since 2014."
+    ]
+   ],
+   [
     "Play the Olympics 40,000 times",
     [
      "A medal takes 3 or 4 wins in a row, against whoever the draw brings. So the computer draws the bracket like the IJF does: eight seeds, four pools, a repechage and two bronze medals. It plays every fight by its odds and counts the medals.",
@@ -902,20 +917,20 @@
    [
     "Tested on the past",
     [
-     "We froze the ratings 19 months before Tokyo and before Paris and gave odds to each of the 769 entrants. When the model said 25%, 18% won a medal. When it said 75%, 79% did.",
-     "Error score (Brier, lower is better): the model 0.082, a forecast built on Worlds medals 0.094, an equal guess for everyone 0.124."
+     "We froze the ratings 19 months before Tokyo and before Paris, without knowing who would be there. The chance of getting there was learned only from earlier events. Those given a 15% to 35% chance, 22% on average: 22% won a medal. Those given 50% or more, 61% on average: 60% did.",
+     "We also tested only the 769 who were there. Error score (Brier, lower is better): the model 0.082, a forecast built on Worlds medals 0.094, an equal guess for everyone 0.124."
     ]
    ]
   ],
   "limits_h": "What to keep in mind",
   "limits": [
    "It is a model, not a promise. A 30% chance of a medal is also a 70% chance of none.",
-   "Nobody knows yet who will fight in Los Angeles. Until then the model takes each country's top-rated active judoka, with as many entrants per weight as in Paris.",
+   "Nobody knows yet who will fight in Los Angeles. The chance of getting there is an average of the past. The model does not know about an injury, a retirement or a federation's decision. Each weight has at most as many entrants as in Paris.",
    "A judoka who has not fought for 18 months is left out.",
    "Form changes a long way from the Games. So in every run each judoka randomly gets a good day or a bad day. Without that the model would be too sure of itself.",
    "At the Games the eight seeds follow the official ranking, and nobody knows yet who they will be. The model draws them anew in every run, close to its own ratings.",
-   "We have the year of birth, not the date. The model also does not know who will retire before 2028, and older judoka retire more.",
-   "The big number counts one judoka per weight, the Israeli the model rates highest. The mixed team event is not counted.",
+   "We have the year of birth, not the date.",
+   "The big number counts Israel's chance in every weight, whoever goes. So it can be a bit higher than the sum of the first choices. The mixed team event is not counted.",
    "There are two rankings. The official IJF world ranking adds up points for places over the last two years. The model's form rating is built from wins and losses only, and the latest fights count most. So a judoka can be first in the world officially and only sixth in the model, after one bad week.",
    "The data comes from the IJF results site. Every update is checked against the IJF's own fight list for each Israeli judoka. Last update: {d}."
   ],
@@ -1320,7 +1335,7 @@
   "hm_sub": "The chance of each number of Israeli medals in Los Angeles",
   "hm_axis": "Number of medals",
   "hm_under": "under 1%",
-  "hm_goal": "Israel's Olympic Committee has set a goal of {n} medals in Los Angeles. For {n} or more in the 11 sports it covers, the radar's chance is {p}. But surprises happen: 19 months before Paris the model gave Inbar Lanir 16% and Peter Paltchik 13%, and both won a medal.",
+  "hm_goal": "Israel's Olympic Committee has set a goal of {n} medals in Los Angeles. For {n} or more in the 11 sports it covers, the radar's chance is {p}. But surprises happen: 19 months before Paris the model gave Inbar Lanir 12% and Peter Paltchik 9%, and both won a medal.",
   "nx_h": "Next up",
   "nx_who": "Follow: {names}",
   "nx_ent": "Entered: {names}",
@@ -1503,6 +1518,7 @@
   "rs_how": "The same method as for the group, with a gymnast in place of a country: 24 gymnasts, two per country at most, and a final of ten. Tested on every Worlds and Olympics since 2015: 26 gymnasts got 50% or more 19 months ahead, and 65% of them won a medal.",
   "lx_c_team": "Team",
   "j_age_up": "Age: {a}. Going by the average at this age, the model adds {n} points to the rating by Los Angeles.",
-  "j_age_down": "Age: {a}. Going by the average at this age, the model takes {n} points off the rating by Los Angeles."
+  "j_age_down": "Age: {a}. Going by the average at this age, the model takes {n} points off the rating by Los Angeles.",
+  "j_go": "Chance of competing in Los Angeles, by the model: {p}. The medal chance already includes it."
  }
 }

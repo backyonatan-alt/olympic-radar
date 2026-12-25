@@ -9,8 +9,8 @@
     "rating": 2234,
     "at_games": 2330,
     "world_rank_in_model": 1,
-    "gold": 0.2527,
-    "medal": 0.5945
+    "gold": 0.2426,
+    "medal": 0.5574
    },
    {
     "pid": "37534",
@@ -19,8 +19,8 @@
     "rating": 2232,
     "at_games": 2241,
     "world_rank_in_model": 3,
-    "gold": 0.1478,
-    "medal": 0.4585
+    "gold": 0.1428,
+    "medal": 0.4238
    },
    {
     "pid": "67289",
@@ -29,8 +29,8 @@
     "rating": 2051,
     "at_games": 2164,
     "world_rank_in_model": 14,
-    "gold": 0.0921,
-    "medal": 0.3397
+    "gold": 0.0862,
+    "medal": 0.3167
    },
    {
     "pid": "50970",
@@ -39,8 +39,8 @@
     "rating": 2083,
     "at_games": 2126,
     "world_rank_in_model": 11,
-    "gold": 0.0694,
-    "medal": 0.2837
+    "gold": 0.0663,
+    "medal": 0.2725
    },
    {
     "pid": "74476",
@@ -49,8 +49,8 @@
     "rating": 1995,
     "at_games": 2125,
     "world_rank_in_model": 17,
-    "gold": 0.0697,
-    "medal": 0.2772
+    "gold": 0.0664,
+    "medal": 0.2679
    },
    {
     "pid": "29091",
@@ -59,8 +59,8 @@
     "rating": 2124,
     "at_games": 2099,
     "world_rank_in_model": 9,
-    "gold": 0.0562,
-    "medal": 0.2467
+    "gold": 0.0559,
+    "medal": 0.2377
    },
    {
     "pid": "22413",
@@ -69,8 +69,8 @@
     "rating": 2128,
     "at_games": 2068,
     "world_rank_in_model": 7,
-    "gold": 0.0451,
-    "medal": 0.2135
+    "gold": 0.0425,
+    "medal": 0.1972
    },
    {
     "pid": "67952",
@@ -79,28 +79,8 @@
     "rating": 1964,
     "at_games": 2042,
     "world_rank_in_model": 20,
-    "gold": 0.0365,
-    "medal": 0.1814
-   },
-   {
-    "pid": "86021",
-    "name": "KIM Hanjun",
-    "nat": "KOR",
-    "rating": 1944,
-    "at_games": 2022,
-    "world_rank_in_model": 23,
-    "gold": 0.0315,
-    "medal": 0.1609
-   },
-   {
-    "pid": "76481",
-    "name": "BENAVIDES Jonathan",
-    "nat": "ECU",
-    "rating": 1920,
-    "at_games": 1998,
-    "world_rank_in_model": 27,
-    "gold": 0.0263,
-    "medal": 0.1396
+    "gold": 0.0331,
+    "medal": 0.1709
    },
    {
     "pid": "75902",
@@ -109,8 +89,8 @@
     "rating": 1869,
     "at_games": 1981,
     "world_rank_in_model": 38,
-    "gold": 0.0224,
-    "medal": 0.1268
+    "gold": 0.0202,
+    "medal": 0.1207
    },
    {
     "pid": "31072",
@@ -119,18 +99,8 @@
     "rating": 2054,
     "at_games": 1978,
     "world_rank_in_model": 13,
-    "gold": 0.0226,
-    "medal": 0.1237
-   },
-   {
-    "pid": "74818",
-    "name": "CHARON Jonathan",
-    "nat": "CUB",
-    "rating": 1895,
-    "at_games": 1956,
-    "world_rank_in_model": 34,
-    "gold": 0.0182,
-    "medal": 0.1058
+    "gold": 0.0197,
+    "medal": 0.1191
    },
    {
     "pid": "27304",
@@ -139,8 +109,28 @@
     "rating": 2015,
     "at_games": 1955,
     "world_rank_in_model": 16,
-    "gold": 0.0171,
-    "medal": 0.105
+    "gold": 0.0163,
+    "medal": 0.0984
+   },
+   {
+    "pid": "86021",
+    "name": "KIM Hanjun",
+    "nat": "KOR",
+    "rating": 1944,
+    "at_games": 2022,
+    "world_rank_in_model": 23,
+    "gold": 0.0198,
+    "medal": 0.0965
+   },
+   {
+    "pid": "74818",
+    "name": "CHARON Jonathan",
+    "nat": "CUB",
+    "rating": 1895,
+    "at_games": 1956,
+    "world_rank_in_model": 34,
+    "gold": 0.0139,
+    "medal": 0.0851
    },
    {
     "pid": "65657",
@@ -149,8 +139,8 @@
     "rating": 1877,
     "at_games": 1921,
     "world_rank_in_model": 35,
-    "gold": 0.0146,
-    "medal": 0.0839
+    "gold": 0.0113,
+    "medal": 0.078
    },
    {
     "pid": "52732",
@@ -159,18 +149,8 @@
     "rating": 1855,
     "at_games": 1916,
     "world_rank_in_model": 42,
-    "gold": 0.0119,
-    "medal": 0.0767
-   },
-   {
-    "pid": "88150",
-    "name": "SAMARTZIDIS Sergios",
-    "nat": "AUT",
-    "rating": 1903,
-    "at_games": 1903,
-    "world_rank_in_model": 32,
-    "gold": 0.0103,
-    "medal": 0.0717
+    "gold": 0.0106,
+    "medal": 0.0725
    },
    {
     "pid": "78016",
@@ -179,18 +159,8 @@
     "rating": 1773,
     "at_games": 1903,
     "world_rank_in_model": 60,
-    "gold": 0.0115,
-    "medal": 0.0751
-   },
-   {
-    "pid": "77149",
-    "name": "IJIOUI Ilias",
-    "nat": "MAR",
-    "rating": 1760,
-    "at_games": 1872,
-    "world_rank_in_model": 63,
-    "gold": 0.0074,
-    "medal": 0.0561
+    "gold": 0.009,
+    "medal": 0.0603
    },
    {
     "pid": "89211",
@@ -199,8 +169,8 @@
     "rating": 1794,
     "at_games": 1872,
     "world_rank_in_model": 54,
-    "gold": 0.0076,
-    "medal": 0.0559
+    "gold": 0.0064,
+    "medal": 0.0548
    },
    {
     "pid": "96512",
@@ -209,8 +179,18 @@
     "rating": 1854,
     "at_games": 1863,
     "world_rank_in_model": 43,
-    "gold": 0.0071,
-    "medal": 0.0534
+    "gold": 0.0064,
+    "medal": 0.0479
+   },
+   {
+    "pid": "88150",
+    "name": "SAMARTZIDIS Sergios",
+    "nat": "AUT",
+    "rating": 1903,
+    "at_games": 1903,
+    "world_rank_in_model": 32,
+    "gold": 0.0065,
+    "medal": 0.0476
    },
    {
     "pid": "73912",
@@ -219,8 +199,8 @@
     "rating": 1790,
     "at_games": 1851,
     "world_rank_in_model": 55,
-    "gold": 0.0061,
-    "medal": 0.0473
+    "gold": 0.0063,
+    "medal": 0.0452
    },
    {
     "pid": "29923",
@@ -229,18 +209,8 @@
     "rating": 1831,
     "at_games": 1840,
     "world_rank_in_model": 49,
-    "gold": 0.0062,
-    "medal": 0.0434
-   },
-   {
-    "pid": "64857",
-    "name": "AGHASYAN Vahe",
-    "nat": "ARM",
-    "rating": 1760,
-    "at_games": 1838,
-    "world_rank_in_model": 64,
-    "gold": 0.005,
-    "medal": 0.0428
+    "gold": 0.0047,
+    "medal": 0.0362
    },
    {
     "pid": "18231",
@@ -249,8 +219,38 @@
     "rating": 1865,
     "at_games": 1823,
     "world_rank_in_model": 40,
-    "gold": 0.0046,
-    "medal": 0.0366
+    "gold": 0.0041,
+    "medal": 0.0356
+   },
+   {
+    "pid": "72625",
+    "name": "ALAOUI CHERIFI Ahmed",
+    "nat": "MAR",
+    "rating": 1787,
+    "at_games": 1865,
+    "world_rank_in_model": 56,
+    "gold": 0.0049,
+    "medal": 0.0354
+   },
+   {
+    "pid": "64857",
+    "name": "AGHASYAN Vahe",
+    "nat": "ARM",
+    "rating": 1760,
+    "at_games": 1838,
+    "world_rank_in_model": 64,
+    "gold": 0.0031,
+    "medal": 0.0277
+   },
+   {
+    "pid": "76481",
+    "name": "BENAVIDES Jonathan",
+    "nat": "ECU",
+    "rating": 1920,
+    "at_games": 1998,
+    "world_rank_in_model": 27,
+    "gold": 0.0044,
+    "medal": 0.0249
    }
   ],
   "-66": [
@@ -261,18 +261,8 @@
     "rating": 2535,
     "at_games": 2476,
     "world_rank_in_model": 1,
-    "gold": 0.3789,
-    "medal": 0.7313
-   },
-   {
-    "pid": "63457",
-    "name": "IBROHIMOV Anvarjon",
-    "nat": "UZB",
-    "rating": 2181,
-    "at_games": 2259,
-    "world_rank_in_model": 6,
-    "gold": 0.1174,
-    "medal": 0.4178
+    "gold": 0.3618,
+    "medal": 0.6513
    },
    {
     "pid": "83065",
@@ -281,8 +271,8 @@
     "rating": 2091,
     "at_games": 2203,
     "world_rank_in_model": 14,
-    "gold": 0.0783,
-    "medal": 0.3321
+    "gold": 0.0793,
+    "medal": 0.3266
    },
    {
     "pid": "67712",
@@ -291,8 +281,8 @@
     "rating": 2154,
     "at_games": 2181,
     "world_rank_in_model": 9,
-    "gold": 0.0722,
-    "medal": 0.3001
+    "gold": 0.0651,
+    "medal": 0.2912
    },
    {
     "pid": "45111",
@@ -301,18 +291,18 @@
     "rating": 2119,
     "at_games": 2146,
     "world_rank_in_model": 11,
-    "gold": 0.0544,
-    "medal": 0.2514
+    "gold": 0.0542,
+    "medal": 0.2525
    },
    {
-    "pid": "72201",
-    "name": "KAZIRBYEK Yolk",
-    "nat": "MGL",
-    "rating": 2100,
-    "at_games": 2092,
-    "world_rank_in_model": 12,
-    "gold": 0.0355,
-    "medal": 0.1912
+    "pid": "63457",
+    "name": "IBROHIMOV Anvarjon",
+    "nat": "UZB",
+    "rating": 2181,
+    "at_games": 2259,
+    "world_rank_in_model": 6,
+    "gold": 0.0651,
+    "medal": 0.2266
    },
    {
     "pid": "23870",
@@ -321,8 +311,18 @@
     "rating": 2149,
     "at_games": 2090,
     "world_rank_in_model": 10,
-    "gold": 0.0366,
-    "medal": 0.191
+    "gold": 0.0343,
+    "medal": 0.1922
+   },
+   {
+    "pid": "72201",
+    "name": "KAZIRBYEK Yolk",
+    "nat": "MGL",
+    "rating": 2100,
+    "at_games": 2092,
+    "world_rank_in_model": 12,
+    "gold": 0.0352,
+    "medal": 0.1915
    },
    {
     "pid": "76481",
@@ -331,28 +331,8 @@
     "rating": 1976,
     "at_games": 2054,
     "world_rank_in_model": 23,
-    "gold": 0.0276,
-    "medal": 0.153
-   },
-   {
-    "pid": "50970",
-    "name": "SARDALASHVILI Giorgi",
-    "nat": "GEO",
-    "rating": 1977,
-    "at_games": 2021,
-    "world_rank_in_model": 22,
-    "gold": 0.0188,
-    "medal": 0.1215
-   },
-   {
-    "pid": "16235",
-    "name": "VIERU Denis",
-    "nat": "MDA",
-    "rating": 2095,
-    "at_games": 2018,
-    "world_rank_in_model": 13,
-    "gold": 0.0191,
-    "medal": 0.1233
+    "gold": 0.0216,
+    "medal": 0.1303
    },
    {
     "pid": "60787",
@@ -361,8 +341,8 @@
     "rating": 1927,
     "at_games": 2005,
     "world_rank_in_model": 41,
-    "gold": 0.0165,
-    "medal": 0.113
+    "gold": 0.0176,
+    "medal": 0.115
    },
    {
     "pid": "69720",
@@ -371,38 +351,28 @@
     "rating": 1934,
     "at_games": 1995,
     "world_rank_in_model": 34,
-    "gold": 0.0156,
-    "medal": 0.1021
+    "gold": 0.0145,
+    "medal": 0.1043
    },
    {
-    "pid": "7613",
-    "name": "KHYAR Walide",
-    "nat": "FRA",
-    "rating": 2086,
-    "at_games": 1992,
-    "world_rank_in_model": 15,
-    "gold": 0.0158,
-    "medal": 0.1035
+    "pid": "16235",
+    "name": "VIERU Denis",
+    "nat": "MDA",
+    "rating": 2095,
+    "at_games": 2018,
+    "world_rank_in_model": 13,
+    "gold": 0.015,
+    "medal": 0.1017
    },
    {
-    "pid": "69426",
-    "name": "YANG Jihyuk",
-    "nat": "KOR",
-    "rating": 1953,
-    "at_games": 1979,
-    "world_rank_in_model": 31,
-    "gold": 0.013,
-    "medal": 0.0922
-   },
-   {
-    "pid": "102141",
-    "name": "BARBOCZ Levente",
-    "nat": "ROU",
-    "rating": 1859,
-    "at_games": 1954,
-    "world_rank_in_model": 55,
-    "gold": 0.0097,
-    "medal": 0.0774
+    "pid": "50970",
+    "name": "SARDALASHVILI Giorgi",
+    "nat": "GEO",
+    "rating": 1977,
+    "at_games": 2021,
+    "world_rank_in_model": 22,
+    "gold": 0.0138,
+    "medal": 0.0846
    },
    {
     "pid": "50220",
@@ -411,8 +381,18 @@
     "rating": 1892,
     "at_games": 1953,
     "world_rank_in_model": 47,
-    "gold": 0.0114,
+    "gold": 0.0095,
     "medal": 0.077
+   },
+   {
+    "pid": "7613",
+    "name": "KHYAR Walide",
+    "nat": "FRA",
+    "rating": 2086,
+    "at_games": 1992,
+    "world_rank_in_model": 15,
+    "gold": 0.0104,
+    "medal": 0.0728
    },
    {
     "pid": "94387",
@@ -421,8 +401,8 @@
     "rating": 1993,
     "at_games": 1950,
     "world_rank_in_model": 20,
-    "gold": 0.01,
-    "medal": 0.0762
+    "gold": 0.0079,
+    "medal": 0.0652
    },
    {
     "pid": "59416",
@@ -431,28 +411,8 @@
     "rating": 1862,
     "at_games": 1940,
     "world_rank_in_model": 53,
-    "gold": 0.0091,
-    "medal": 0.0679
-   },
-   {
-    "pid": "68987",
-    "name": "MIDDLETON Vas",
-    "nat": "AUS",
-    "rating": 1829,
-    "at_games": 1924,
-    "world_rank_in_model": 65,
-    "gold": 0.0081,
-    "medal": 0.0627
-   },
-   {
-    "pid": "66854",
-    "name": "JORGIC Marko",
-    "nat": "SRB",
-    "rating": 1828,
-    "at_games": 1924,
-    "world_rank_in_model": 66,
-    "gold": 0.0083,
-    "medal": 0.0597
+    "gold": 0.0077,
+    "medal": 0.0646
    },
    {
     "pid": "45640",
@@ -461,18 +421,38 @@
     "rating": 1893,
     "at_games": 1919,
     "world_rank_in_model": 46,
-    "gold": 0.0076,
-    "medal": 0.0601
+    "gold": 0.0069,
+    "medal": 0.0577
    },
    {
-    "pid": "48724",
-    "name": "POLANCO Orlando",
-    "nat": "CUB",
-    "rating": 1935,
-    "at_games": 1910,
-    "world_rank_in_model": 33,
-    "gold": 0.0069,
-    "medal": 0.0547
+    "pid": "102141",
+    "name": "BARBOCZ Levente",
+    "nat": "ROU",
+    "rating": 1859,
+    "at_games": 1954,
+    "world_rank_in_model": 55,
+    "gold": 0.0071,
+    "medal": 0.0573
+   },
+   {
+    "pid": "68987",
+    "name": "MIDDLETON Vas",
+    "nat": "AUS",
+    "rating": 1829,
+    "at_games": 1924,
+    "world_rank_in_model": 65,
+    "gold": 0.0073,
+    "medal": 0.0559
+   },
+   {
+    "pid": "66854",
+    "name": "JORGIC Marko",
+    "nat": "SRB",
+    "rating": 1828,
+    "at_games": 1924,
+    "world_rank_in_model": 66,
+    "gold": 0.0066,
+    "medal": 0.0533
    },
    {
     "pid": "42701",
@@ -481,18 +461,18 @@
     "rating": 1859,
     "at_games": 1903,
     "world_rank_in_model": 54,
-    "gold": 0.0063,
-    "medal": 0.0516
+    "gold": 0.0061,
+    "medal": 0.053
    },
    {
-    "pid": "101434",
-    "name": "ELOMBOLA BWENDA Raoul",
-    "nat": "COD",
-    "rating": 1823,
-    "at_games": 1901,
-    "world_rank_in_model": 70,
-    "gold": 0.0065,
-    "medal": 0.0516
+    "pid": "48724",
+    "name": "POLANCO Orlando",
+    "nat": "CUB",
+    "rating": 1935,
+    "at_games": 1910,
+    "world_rank_in_model": 33,
+    "gold": 0.0053,
+    "medal": 0.0473
    },
    {
     "pid": "64040",
@@ -501,8 +481,8 @@
     "rating": 1827,
     "at_games": 1888,
     "world_rank_in_model": 68,
-    "gold": 0.0059,
-    "medal": 0.045
+    "gold": 0.005,
+    "medal": 0.0456
    },
    {
     "pid": "20137",
@@ -511,8 +491,8 @@
     "rating": 1929,
     "at_games": 1886,
     "world_rank_in_model": 38,
-    "gold": 0.0053,
-    "medal": 0.0467
+    "gold": 0.0051,
+    "medal": 0.0454
    },
    {
     "pid": "52895",
@@ -521,8 +501,28 @@
     "rating": 1858,
     "at_games": 1885,
     "world_rank_in_model": 56,
-    "gold": 0.0053,
-    "medal": 0.0457
+    "gold": 0.0048,
+    "medal": 0.0446
+   },
+   {
+    "pid": "26668",
+    "name": "KIM Channyeong",
+    "nat": "KOR",
+    "rating": 1937,
+    "at_games": 1877,
+    "world_rank_in_model": 32,
+    "gold": 0.0031,
+    "medal": 0.0301
+   },
+   {
+    "pid": "101434",
+    "name": "ELOMBOLA BWENDA Raoul",
+    "nat": "COD",
+    "rating": 1823,
+    "at_games": 1901,
+    "world_rank_in_model": 70,
+    "gold": 0.0026,
+    "medal": 0.0274
    }
   ],
   "-73": [
@@ -533,8 +533,8 @@
     "rating": 2273,
     "at_games": 2334,
     "world_rank_in_model": 1,
-    "gold": 0.1933,
-    "medal": 0.4957
+    "gold": 0.1983,
+    "medal": 0.4815
    },
    {
     "pid": "60027",
@@ -543,8 +543,8 @@
     "rating": 2172,
     "at_games": 2250,
     "world_rank_in_model": 6,
-    "gold": 0.1191,
-    "medal": 0.3667
+    "gold": 0.1205,
+    "medal": 0.3754
    },
    {
     "pid": "30188",
@@ -553,28 +553,8 @@
     "rating": 2226,
     "at_games": 2218,
     "world_rank_in_model": 2,
-    "gold": 0.0978,
-    "medal": 0.3172
-   },
-   {
-    "pid": "19854",
-    "name": "STUMP Nils",
-    "nat": "SUI",
-    "rating": 2217,
-    "at_games": 2157,
-    "world_rank_in_model": 3,
-    "gold": 0.0633,
-    "medal": 0.2404
-   },
-   {
-    "pid": "63455",
-    "name": "BEKMURODOV Zamohshari",
-    "nat": "UZB",
-    "rating": 2094,
-    "at_games": 2155,
-    "world_rank_in_model": 9,
-    "gold": 0.0619,
-    "medal": 0.2382
+    "gold": 0.0985,
+    "medal": 0.3254
    },
    {
     "pid": "78539",
@@ -583,8 +563,18 @@
     "rating": 2049,
     "at_games": 2144,
     "world_rank_in_model": 14,
-    "gold": 0.057,
-    "medal": 0.2268
+    "gold": 0.0577,
+    "medal": 0.2277
+   },
+   {
+    "pid": "63455",
+    "name": "BEKMURODOV Zamohshari",
+    "nat": "UZB",
+    "rating": 2094,
+    "at_games": 2155,
+    "world_rank_in_model": 9,
+    "gold": 0.0595,
+    "medal": 0.2205
    },
    {
     "pid": "66716",
@@ -593,8 +583,8 @@
     "rating": 2013,
     "at_games": 2125,
     "world_rank_in_model": 22,
-    "gold": 0.0488,
-    "medal": 0.2019
+    "gold": 0.0477,
+    "medal": 0.201
    },
    {
     "pid": "43308",
@@ -603,8 +593,8 @@
     "rating": 2071,
     "at_games": 2115,
     "world_rank_in_model": 13,
-    "gold": 0.0444,
-    "medal": 0.1898
+    "gold": 0.0437,
+    "medal": 0.1918
    },
    {
     "pid": "87222",
@@ -613,18 +603,8 @@
     "rating": 2084,
     "at_games": 2076,
     "world_rank_in_model": 11,
-    "gold": 0.0331,
-    "medal": 0.1519
-   },
-   {
-    "pid": "18436",
-    "name": "LOMBARDO Manuel",
-    "nat": "ITA",
-    "rating": 2098,
-    "at_games": 2056,
-    "world_rank_in_model": 8,
-    "gold": 0.0282,
-    "medal": 0.1334
+    "gold": 0.0336,
+    "medal": 0.1542
    },
    {
     "pid": "68755",
@@ -633,18 +613,8 @@
     "rating": 1983,
     "at_games": 2044,
     "world_rank_in_model": 27,
-    "gold": 0.0261,
-    "medal": 0.1255
-   },
-   {
-    "pid": "55433",
-    "name": "LAVJARGAL Ankhzaya",
-    "nat": "MGL",
-    "rating": 2041,
-    "at_games": 2033,
-    "world_rank_in_model": 16,
-    "gold": 0.0227,
-    "medal": 0.1196
+    "gold": 0.0242,
+    "medal": 0.119
    },
    {
     "pid": "64152",
@@ -653,8 +623,8 @@
     "rating": 1932,
     "at_games": 2010,
     "world_rank_in_model": 35,
-    "gold": 0.0192,
-    "medal": 0.1013
+    "gold": 0.0185,
+    "medal": 0.0969
    },
    {
     "pid": "66329",
@@ -663,18 +633,8 @@
     "rating": 1908,
     "at_games": 2003,
     "world_rank_in_model": 42,
-    "gold": 0.0174,
-    "medal": 0.0944
-   },
-   {
-    "pid": "39086",
-    "name": "DRIS Messaoud Redouane",
-    "nat": "ALG",
-    "rating": 1987,
-    "at_games": 1996,
-    "world_rank_in_model": 26,
-    "gold": 0.0175,
-    "medal": 0.0916
+    "gold": 0.016,
+    "medal": 0.089
    },
    {
     "pid": "64513",
@@ -683,8 +643,28 @@
     "rating": 1934,
     "at_games": 1994,
     "world_rank_in_model": 34,
-    "gold": 0.016,
-    "medal": 0.0882
+    "gold": 0.0152,
+    "medal": 0.0859
+   },
+   {
+    "pid": "39086",
+    "name": "DRIS Messaoud Redouane",
+    "nat": "ALG",
+    "rating": 1987,
+    "at_games": 1996,
+    "world_rank_in_model": 26,
+    "gold": 0.0159,
+    "medal": 0.0858
+   },
+   {
+    "pid": "55433",
+    "name": "LAVJARGAL Ankhzaya",
+    "nat": "MGL",
+    "rating": 2041,
+    "at_games": 2033,
+    "world_rank_in_model": 16,
+    "gold": 0.0164,
+    "medal": 0.084
    },
    {
     "pid": "21069",
@@ -693,8 +673,18 @@
     "rating": 2037,
     "at_games": 1994,
     "world_rank_in_model": 17,
-    "gold": 0.0169,
-    "medal": 0.0915
+    "gold": 0.0139,
+    "medal": 0.0806
+   },
+   {
+    "pid": "18436",
+    "name": "LOMBARDO Manuel",
+    "nat": "ITA",
+    "rating": 2098,
+    "at_games": 2056,
+    "world_rank_in_model": 8,
+    "gold": 0.017,
+    "medal": 0.0794
    },
    {
     "pid": "17835",
@@ -703,28 +693,18 @@
     "rating": 2046,
     "at_games": 1987,
     "world_rank_in_model": 15,
-    "gold": 0.0153,
-    "medal": 0.0874
+    "gold": 0.0141,
+    "medal": 0.079
    },
    {
-    "pid": "80222",
-    "name": "ALEKSEJUNAS Natas",
-    "nat": "LTU",
-    "rating": 1980,
-    "at_games": 1980,
-    "world_rank_in_model": 28,
-    "gold": 0.0146,
-    "medal": 0.0817
-   },
-   {
-    "pid": "68981",
-    "name": "MAMADOV Davlatzhon",
-    "nat": "UKR",
-    "rating": 1858,
-    "at_games": 1953,
-    "world_rank_in_model": 56,
-    "gold": 0.0116,
-    "medal": 0.0665
+    "pid": "19854",
+    "name": "STUMP Nils",
+    "nat": "SUI",
+    "rating": 2217,
+    "at_games": 2157,
+    "world_rank_in_model": 3,
+    "gold": 0.0191,
+    "medal": 0.0711
    },
    {
     "pid": "7826",
@@ -733,8 +713,18 @@
     "rating": 2028,
     "at_games": 1951,
     "world_rank_in_model": 19,
-    "gold": 0.0113,
-    "medal": 0.0675
+    "gold": 0.0093,
+    "medal": 0.061
+   },
+   {
+    "pid": "68981",
+    "name": "MAMADOV Davlatzhon",
+    "nat": "UKR",
+    "rating": 1858,
+    "at_games": 1953,
+    "world_rank_in_model": 56,
+    "gold": 0.0097,
+    "medal": 0.058
    },
    {
     "pid": "45257",
@@ -743,8 +733,18 @@
     "rating": 1913,
     "at_games": 1940,
     "world_rank_in_model": 37,
-    "gold": 0.0096,
-    "medal": 0.059
+    "gold": 0.0089,
+    "medal": 0.055
+   },
+   {
+    "pid": "80222",
+    "name": "ALEKSEJUNAS Natas",
+    "nat": "LTU",
+    "rating": 1980,
+    "at_games": 1980,
+    "world_rank_in_model": 28,
+    "gold": 0.009,
+    "medal": 0.0539
    },
    {
     "pid": "77480",
@@ -754,47 +754,7 @@
     "at_games": 1929,
     "world_rank_in_model": 74,
     "gold": 0.0084,
-    "medal": 0.0554
-   },
-   {
-    "pid": "77744",
-    "name": "KIM Yongmin",
-    "nat": "KOR",
-    "rating": 1825,
-    "at_games": 1920,
-    "world_rank_in_model": 68,
-    "gold": 0.0088,
-    "medal": 0.053
-   },
-   {
-    "pid": "76709",
-    "name": "ZHETKERGEN Madi",
-    "nat": "KAZ",
-    "rating": 1850,
-    "at_games": 1911,
-    "world_rank_in_model": 62,
-    "gold": 0.0078,
-    "medal": 0.05
-   },
-   {
-    "pid": "51826",
-    "name": "DEMIREL Ibrahim",
-    "nat": "TUR",
-    "rating": 1848,
-    "at_games": 1908,
-    "world_rank_in_model": 63,
-    "gold": 0.007,
-    "medal": 0.0473
-   },
-   {
-    "pid": "67228",
-    "name": "MORITZ Ohad",
-    "nat": "ISR",
-    "rating": 1819,
-    "at_games": 1898,
-    "world_rank_in_model": 71,
-    "gold": 0.0061,
-    "medal": 0.0434
+    "medal": 0.0498
    },
    {
     "pid": "47189",
@@ -803,8 +763,28 @@
     "rating": 1852,
     "at_games": 1896,
     "world_rank_in_model": 60,
-    "gold": 0.0065,
-    "medal": 0.0418
+    "gold": 0.0053,
+    "medal": 0.0378
+   },
+   {
+    "pid": "67228",
+    "name": "MORITZ Ohad",
+    "nat": "ISR",
+    "rating": 1819,
+    "at_games": 1898,
+    "world_rank_in_model": 71,
+    "gold": 0.0058,
+    "medal": 0.0374
+   },
+   {
+    "pid": "51826",
+    "name": "DEMIREL Ibrahim",
+    "nat": "TUR",
+    "rating": 1848,
+    "at_games": 1908,
+    "world_rank_in_model": 63,
+    "gold": 0.0054,
+    "medal": 0.0358
    },
    {
     "pid": "37426",
@@ -813,8 +793,8 @@
     "rating": 1886,
     "at_games": 1878,
     "world_rank_in_model": 46,
-    "gold": 0.005,
-    "medal": 0.037
+    "gold": 0.0042,
+    "medal": 0.0311
    },
    {
     "pid": "46533",
@@ -823,21 +803,31 @@
     "rating": 1830,
     "at_games": 1874,
     "world_rank_in_model": 66,
-    "gold": 0.0053,
-    "medal": 0.036
+    "gold": 0.0044,
+    "medal": 0.0289
+   },
+   {
+    "pid": "76709",
+    "name": "ZHETKERGEN Madi",
+    "nat": "KAZ",
+    "rating": 1850,
+    "at_games": 1911,
+    "world_rank_in_model": 62,
+    "gold": 0.0035,
+    "medal": 0.0267
+   },
+   {
+    "pid": "40931",
+    "name": "LEE Eunkyul",
+    "nat": "KOR",
+    "rating": 1869,
+    "at_games": 1878,
+    "world_rank_in_model": 52,
+    "gold": 0.0029,
+    "medal": 0.0225
    }
   ],
   "-81": [
-   {
-    "pid": "50421",
-    "name": "ARBUZOV Timur",
-    "nat": "RUS",
-    "rating": 2382,
-    "at_games": 2443,
-    "world_rank_in_model": 2,
-    "gold": 0.2169,
-    "medal": 0.5828
-   },
    {
     "pid": "30227",
     "name": "GRIGALASHVILI Tato",
@@ -845,8 +835,8 @@
     "rating": 2454,
     "at_games": 2429,
     "world_rank_in_model": 1,
-    "gold": 0.2014,
-    "medal": 0.5593
+    "gold": 0.1835,
+    "medal": 0.4743
    },
    {
     "pid": "65949",
@@ -855,8 +845,18 @@
     "rating": 2366,
     "at_games": 2376,
     "world_rank_in_model": 3,
-    "gold": 0.1472,
-    "medal": 0.4812
+    "gold": 0.1612,
+    "medal": 0.4722
+   },
+   {
+    "pid": "50421",
+    "name": "ARBUZOV Timur",
+    "nat": "RUS",
+    "rating": 2382,
+    "at_games": 2443,
+    "world_rank_in_model": 2,
+    "gold": 0.1588,
+    "medal": 0.4001
    },
    {
     "pid": "55160",
@@ -865,8 +865,8 @@
     "rating": 2328,
     "at_games": 2354,
     "world_rank_in_model": 4,
-    "gold": 0.132,
-    "medal": 0.4501
+    "gold": 0.1176,
+    "medal": 0.3701
    },
    {
     "pid": "59853",
@@ -875,8 +875,8 @@
     "rating": 2214,
     "at_games": 2292,
     "world_rank_in_model": 7,
-    "gold": 0.0858,
-    "medal": 0.3545
+    "gold": 0.0926,
+    "medal": 0.3551
    },
    {
     "pid": "51301",
@@ -885,8 +885,8 @@
     "rating": 2221,
     "at_games": 2195,
     "world_rank_in_model": 6,
-    "gold": 0.0436,
-    "medal": 0.2165
+    "gold": 0.0495,
+    "medal": 0.2431
    },
    {
     "pid": "38407",
@@ -895,18 +895,8 @@
     "rating": 2185,
     "at_games": 2177,
     "world_rank_in_model": 9,
-    "gold": 0.0384,
-    "medal": 0.2063
-   },
-   {
-    "pid": "20302",
-    "name": "MAKHMADBEKOV Somon",
-    "nat": "TJK",
-    "rating": 2091,
-    "at_games": 2066,
-    "world_rank_in_model": 13,
-    "gold": 0.0146,
-    "medal": 0.102
+    "gold": 0.0451,
+    "medal": 0.2171
    },
    {
     "pid": "19675",
@@ -915,18 +905,8 @@
     "rating": 2102,
     "at_games": 2042,
     "world_rank_in_model": 11,
-    "gold": 0.0103,
-    "medal": 0.0844
-   },
-   {
-    "pid": "66604",
-    "name": "GUDEJEVS Arsenijs",
-    "nat": "LAT",
-    "rating": 1910,
-    "at_games": 2022,
-    "world_rank_in_model": 36,
-    "gold": 0.0093,
-    "medal": 0.0729
+    "gold": 0.0143,
+    "medal": 0.1013
    },
    {
     "pid": "51349",
@@ -935,28 +915,8 @@
     "rating": 1976,
     "at_games": 2020,
     "world_rank_in_model": 20,
-    "gold": 0.0097,
-    "medal": 0.0737
-   },
-   {
-    "pid": "59669",
-    "name": "DE LANGE Joshua",
-    "nat": "NED",
-    "rating": 1923,
-    "at_games": 2001,
-    "world_rank_in_model": 30,
-    "gold": 0.0078,
-    "medal": 0.064
-   },
-   {
-    "pid": "69580",
-    "name": "BELBELHOUT Abdeslam",
-    "nat": "ALG",
-    "rating": 1921,
-    "at_games": 1999,
-    "world_rank_in_model": 31,
-    "gold": 0.008,
-    "medal": 0.0616
+    "gold": 0.0115,
+    "medal": 0.0881
    },
    {
     "pid": "32346",
@@ -965,8 +925,18 @@
     "rating": 1997,
     "at_games": 1989,
     "world_rank_in_model": 18,
-    "gold": 0.0078,
-    "medal": 0.0585
+    "gold": 0.0086,
+    "medal": 0.0706
+   },
+   {
+    "pid": "66604",
+    "name": "GUDEJEVS Arsenijs",
+    "nat": "LAT",
+    "rating": 1910,
+    "at_games": 2022,
+    "world_rank_in_model": 36,
+    "gold": 0.0088,
+    "medal": 0.0658
    },
    {
     "pid": "56848",
@@ -975,8 +945,8 @@
     "rating": 1942,
     "at_games": 1969,
     "world_rank_in_model": 23,
-    "gold": 0.0057,
-    "medal": 0.0499
+    "gold": 0.0068,
+    "medal": 0.0599
    },
    {
     "pid": "25442",
@@ -985,8 +955,28 @@
     "rating": 2007,
     "at_games": 1965,
     "world_rank_in_model": 17,
-    "gold": 0.0057,
-    "medal": 0.0466
+    "gold": 0.007,
+    "medal": 0.0589
+   },
+   {
+    "pid": "20302",
+    "name": "MAKHMADBEKOV Somon",
+    "nat": "TJK",
+    "rating": 2091,
+    "at_games": 2066,
+    "world_rank_in_model": 13,
+    "gold": 0.0088,
+    "medal": 0.0582
+   },
+   {
+    "pid": "59669",
+    "name": "DE LANGE Joshua",
+    "nat": "NED",
+    "rating": 1923,
+    "at_games": 2001,
+    "world_rank_in_model": 30,
+    "gold": 0.0075,
+    "medal": 0.0568
    },
    {
     "pid": "50216",
@@ -995,18 +985,8 @@
     "rating": 1898,
     "at_games": 1958,
     "world_rank_in_model": 40,
-    "gold": 0.0052,
-    "medal": 0.0464
-   },
-   {
-    "pid": "93925",
-    "name": "TSURKAN Igor",
-    "nat": "SLO",
-    "rating": 1878,
-    "at_games": 1956,
-    "world_rank_in_model": 45,
-    "gold": 0.0046,
-    "medal": 0.0439
+    "gold": 0.0066,
+    "medal": 0.0533
    },
    {
     "pid": "38965",
@@ -1015,28 +995,18 @@
     "rating": 1926,
     "at_games": 1953,
     "world_rank_in_model": 28,
-    "gold": 0.0049,
-    "medal": 0.0444
+    "gold": 0.0056,
+    "medal": 0.0513
    },
    {
-    "pid": "39669",
-    "name": "BORZECKI Bartosz",
-    "nat": "POL",
-    "rating": 1925,
-    "at_games": 1951,
-    "world_rank_in_model": 29,
-    "gold": 0.0049,
-    "medal": 0.043
-   },
-   {
-    "pid": "83043",
-    "name": "TROMBINI Enzo",
-    "nat": "BRA",
-    "rating": 1850,
-    "at_games": 1928,
-    "world_rank_in_model": 56,
-    "gold": 0.0037,
-    "medal": 0.0353
+    "pid": "93925",
+    "name": "TSURKAN Igor",
+    "nat": "SLO",
+    "rating": 1878,
+    "at_games": 1956,
+    "world_rank_in_model": 45,
+    "gold": 0.0058,
+    "medal": 0.0495
    },
    {
     "pid": "99303",
@@ -1045,8 +1015,8 @@
     "rating": 1826,
     "at_games": 1921,
     "world_rank_in_model": 65,
-    "gold": 0.0033,
-    "medal": 0.0336
+    "gold": 0.0037,
+    "medal": 0.0386
    },
    {
     "pid": "46643",
@@ -1055,38 +1025,18 @@
     "rating": 1894,
     "at_games": 1920,
     "world_rank_in_model": 41,
+    "gold": 0.0044,
+    "medal": 0.0385
+   },
+   {
+    "pid": "39669",
+    "name": "BORZECKI Bartosz",
+    "nat": "POL",
+    "rating": 1925,
+    "at_games": 1951,
+    "world_rank_in_model": 29,
     "gold": 0.0037,
-    "medal": 0.0348
-   },
-   {
-    "pid": "30442",
-    "name": "DEMIREL Umalt",
-    "nat": "TUR",
-    "rating": 1909,
-    "at_games": 1919,
-    "world_rank_in_model": 37,
-    "gold": 0.0032,
-    "medal": 0.032
-   },
-   {
-    "pid": "89210",
-    "name": "GASANOV Gadzhidavud",
-    "nat": "BRN",
-    "rating": 1917,
-    "at_games": 1909,
-    "world_rank_in_model": 33,
-    "gold": 0.0034,
-    "medal": 0.0289
-   },
-   {
-    "pid": "53064",
-    "name": "IHANAMAKI Eetu",
-    "nat": "FIN",
-    "rating": 1899,
-    "at_games": 1909,
-    "world_rank_in_model": 39,
-    "gold": 0.0032,
-    "medal": 0.0306
+    "medal": 0.0362
    },
    {
     "pid": "38802",
@@ -1095,18 +1045,38 @@
     "rating": 1916,
     "at_games": 1908,
     "world_rank_in_model": 34,
-    "gold": 0.0029,
-    "medal": 0.0291
+    "gold": 0.0041,
+    "medal": 0.0358
    },
    {
-    "pid": "21665",
-    "name": "FERNANDO Joao",
-    "nat": "POR",
-    "rating": 1928,
-    "at_games": 1903,
-    "world_rank_in_model": 27,
-    "gold": 0.0028,
-    "medal": 0.0282
+    "pid": "53064",
+    "name": "IHANAMAKI Eetu",
+    "nat": "FIN",
+    "rating": 1899,
+    "at_games": 1909,
+    "world_rank_in_model": 39,
+    "gold": 0.0033,
+    "medal": 0.0357
+   },
+   {
+    "pid": "69580",
+    "name": "BELBELHOUT Abdeslam",
+    "nat": "ALG",
+    "rating": 1921,
+    "at_games": 1999,
+    "world_rank_in_model": 31,
+    "gold": 0.0044,
+    "medal": 0.0355
+   },
+   {
+    "pid": "83043",
+    "name": "TROMBINI Enzo",
+    "nat": "BRA",
+    "rating": 1850,
+    "at_games": 1928,
+    "world_rank_in_model": 56,
+    "gold": 0.0033,
+    "medal": 0.0319
    },
    {
     "pid": "49449",
@@ -1116,7 +1086,17 @@
     "at_games": 1901,
     "world_rank_in_model": 53,
     "gold": 0.0028,
-    "medal": 0.0272
+    "medal": 0.0314
+   },
+   {
+    "pid": "89210",
+    "name": "GASANOV Gadzhidavud",
+    "nat": "BRN",
+    "rating": 1917,
+    "at_games": 1909,
+    "world_rank_in_model": 33,
+    "gold": 0.0034,
+    "medal": 0.0298
    },
    {
     "pid": "79459",
@@ -1125,8 +1105,8 @@
     "rating": 1825,
     "at_games": 1886,
     "world_rank_in_model": 66,
-    "gold": 0.0027,
-    "medal": 0.0249
+    "gold": 0.0026,
+    "medal": 0.0244
    },
    {
     "pid": "88885",
@@ -1135,28 +1115,28 @@
     "rating": 1850,
     "at_games": 1859,
     "world_rank_in_model": 57,
-    "gold": 0.0016,
-    "medal": 0.0186
+    "gold": 0.0013,
+    "medal": 0.0176
    },
    {
-    "pid": "35892",
-    "name": "NURKOVIC Jahja",
-    "nat": "MNE",
-    "rating": 1826,
-    "at_games": 1852,
-    "world_rank_in_model": 64,
-    "gold": 0.0015,
-    "medal": 0.0179
+    "pid": "30442",
+    "name": "DEMIREL Umalt",
+    "nat": "TUR",
+    "rating": 1909,
+    "at_games": 1919,
+    "world_rank_in_model": 37,
+    "gold": 0.0011,
+    "medal": 0.0103
    },
    {
-    "pid": "54989",
-    "name": "BIN ABDUL MAJEED Amir Daniel",
-    "nat": "MAS",
-    "rating": 1784,
-    "at_games": 1845,
-    "world_rank_in_model": 84,
-    "gold": 0.0014,
-    "medal": 0.0167
+    "pid": "21665",
+    "name": "FERNANDO Joao",
+    "nat": "POR",
+    "rating": 1928,
+    "at_games": 1903,
+    "world_rank_in_model": 27,
+    "gold": 0.0008,
+    "medal": 0.0065
    }
   ],
   "-90": [
@@ -1167,18 +1147,8 @@
     "rating": 2530,
     "at_games": 2522,
     "world_rank_in_model": 1,
-    "gold": 0.4427,
-    "medal": 0.7889
-   },
-   {
-    "pid": "30227",
-    "name": "GRIGALASHVILI Tato",
-    "nat": "GEO",
-    "rating": 2285,
-    "at_games": 2260,
-    "world_rank_in_model": 3,
-    "gold": 0.1103,
-    "medal": 0.4282
+    "gold": 0.4037,
+    "medal": 0.6887
    },
    {
     "pid": "68106",
@@ -1187,8 +1157,8 @@
     "rating": 2161,
     "at_games": 2256,
     "world_rank_in_model": 7,
-    "gold": 0.108,
-    "medal": 0.427
+    "gold": 0.1054,
+    "medal": 0.4093
    },
    {
     "pid": "36972",
@@ -1197,8 +1167,8 @@
     "rating": 2173,
     "at_games": 2165,
     "world_rank_in_model": 6,
-    "gold": 0.0574,
-    "medal": 0.2928
+    "gold": 0.0575,
+    "medal": 0.2818
    },
    {
     "pid": "36580",
@@ -1207,8 +1177,18 @@
     "rating": 2121,
     "at_games": 2113,
     "world_rank_in_model": 9,
-    "gold": 0.041,
-    "medal": 0.2283
+    "gold": 0.0402,
+    "medal": 0.2291
+   },
+   {
+    "pid": "30227",
+    "name": "GRIGALASHVILI Tato",
+    "nat": "GEO",
+    "rating": 2285,
+    "at_games": 2260,
+    "world_rank_in_model": 3,
+    "gold": 0.0565,
+    "medal": 0.2056
    },
    {
     "pid": "20741",
@@ -1217,8 +1197,8 @@
     "rating": 2117,
     "at_games": 2092,
     "world_rank_in_model": 10,
-    "gold": 0.0327,
-    "medal": 0.1994
+    "gold": 0.0339,
+    "medal": 0.2011
    },
    {
     "pid": "39040",
@@ -1227,18 +1207,8 @@
     "rating": 2080,
     "at_games": 2089,
     "world_rank_in_model": 11,
-    "gold": 0.032,
-    "medal": 0.1955
-   },
-   {
-    "pid": "47824",
-    "name": "KIM Jonghoon",
-    "nat": "KOR",
-    "rating": 2044,
-    "at_games": 2054,
-    "world_rank_in_model": 13,
-    "gold": 0.025,
-    "medal": 0.1612
+    "gold": 0.0333,
+    "medal": 0.1982
    },
    {
     "pid": "29456",
@@ -1247,8 +1217,18 @@
     "rating": 2031,
     "at_games": 2023,
     "world_rank_in_model": 15,
-    "gold": 0.0185,
-    "medal": 0.1303
+    "gold": 0.0179,
+    "medal": 0.1345
+   },
+   {
+    "pid": "47824",
+    "name": "KIM Jonghoon",
+    "nat": "KOR",
+    "rating": 2044,
+    "at_games": 2054,
+    "world_rank_in_model": 13,
+    "gold": 0.021,
+    "medal": 0.134
    },
    {
     "pid": "46230",
@@ -1257,18 +1237,8 @@
     "rating": 1978,
     "at_games": 2021,
     "world_rank_in_model": 25,
-    "gold": 0.0181,
-    "medal": 0.1313
-   },
-   {
-    "pid": "32154",
-    "name": "GAUTHIER DRAPEAU Francois",
-    "nat": "CAN",
-    "rating": 2036,
-    "at_games": 1994,
-    "world_rank_in_model": 14,
-    "gold": 0.0155,
-    "medal": 0.1126
+    "gold": 0.0186,
+    "medal": 0.1326
    },
    {
     "pid": "9316",
@@ -1277,18 +1247,8 @@
     "rating": 2074,
     "at_games": 1963,
     "world_rank_in_model": 12,
-    "gold": 0.0104,
-    "medal": 0.0888
-   },
-   {
-    "pid": "71423",
-    "name": "ALTENA Thijs",
-    "nat": "NED",
-    "rating": 1865,
-    "at_games": 1961,
-    "world_rank_in_model": 47,
-    "gold": 0.0114,
-    "medal": 0.0856
+    "gold": 0.0106,
+    "medal": 0.0912
    },
    {
     "pid": "44993",
@@ -1297,8 +1257,8 @@
     "rating": 1934,
     "at_games": 1960,
     "world_rank_in_model": 33,
-    "gold": 0.0105,
-    "medal": 0.0858
+    "gold": 0.0111,
+    "medal": 0.0886
    },
    {
     "pid": "68124",
@@ -1307,18 +1267,8 @@
     "rating": 1844,
     "at_games": 1940,
     "world_rank_in_model": 54,
-    "gold": 0.0085,
-    "medal": 0.0751
-   },
-   {
-    "pid": "85924",
-    "name": "KRYLOV Daniil",
-    "nat": "KAZ",
-    "rating": 1856,
-    "at_games": 1934,
-    "world_rank_in_model": 51,
     "gold": 0.0083,
-    "medal": 0.0712
+    "medal": 0.0751
    },
    {
     "pid": "43062",
@@ -1327,8 +1277,8 @@
     "rating": 1901,
     "at_games": 1928,
     "world_rank_in_model": 38,
-    "gold": 0.0085,
-    "medal": 0.0697
+    "gold": 0.0079,
+    "medal": 0.0682
    },
    {
     "pid": "22257",
@@ -1337,8 +1287,18 @@
     "rating": 1953,
     "at_games": 1911,
     "world_rank_in_model": 30,
-    "gold": 0.0073,
-    "medal": 0.059
+    "gold": 0.0065,
+    "medal": 0.0618
+   },
+   {
+    "pid": "85924",
+    "name": "KRYLOV Daniil",
+    "nat": "KAZ",
+    "rating": 1856,
+    "at_games": 1934,
+    "world_rank_in_model": 51,
+    "gold": 0.0063,
+    "medal": 0.055
    },
    {
     "pid": "89299",
@@ -1347,38 +1307,18 @@
     "rating": 1810,
     "at_games": 1905,
     "world_rank_in_model": 64,
-    "gold": 0.006,
-    "medal": 0.0574
+    "gold": 0.0048,
+    "medal": 0.0544
    },
    {
-    "pid": "51351",
-    "name": "NASCHCHO Issa",
-    "nat": "AUT",
-    "rating": 1810,
-    "at_games": 1870,
-    "world_rank_in_model": 63,
-    "gold": 0.0042,
-    "medal": 0.0431
-   },
-   {
-    "pid": "13598",
-    "name": "FLORENTINO Robert",
-    "nat": "DOM",
-    "rating": 1924,
-    "at_games": 1864,
-    "world_rank_in_model": 34,
-    "gold": 0.004,
-    "medal": 0.04
-   },
-   {
-    "pid": "90076",
-    "name": "SAGAIPOV Israpil",
-    "nat": "BRN",
-    "rating": 1859,
-    "at_games": 1851,
-    "world_rank_in_model": 50,
-    "gold": 0.0031,
-    "medal": 0.0372
+    "pid": "71423",
+    "name": "ALTENA Thijs",
+    "nat": "NED",
+    "rating": 1865,
+    "at_games": 1961,
+    "world_rank_in_model": 47,
+    "gold": 0.0062,
+    "medal": 0.0494
    },
    {
     "pid": "39217",
@@ -1387,8 +1327,18 @@
     "rating": 1821,
     "at_games": 1848,
     "world_rank_in_model": 58,
-    "gold": 0.0031,
-    "medal": 0.0364
+    "gold": 0.0032,
+    "medal": 0.0365
+   },
+   {
+    "pid": "51351",
+    "name": "NASCHCHO Issa",
+    "nat": "AUT",
+    "rating": 1810,
+    "at_games": 1870,
+    "world_rank_in_model": 63,
+    "gold": 0.0034,
+    "medal": 0.0323
    },
    {
     "pid": "42676",
@@ -1397,8 +1347,38 @@
     "rating": 1909,
     "at_games": 1832,
     "world_rank_in_model": 35,
-    "gold": 0.003,
-    "medal": 0.0321
+    "gold": 0.0027,
+    "medal": 0.0302
+   },
+   {
+    "pid": "31025",
+    "name": "YOUNG Keagan",
+    "nat": "CAN",
+    "rating": 1865,
+    "at_games": 1874,
+    "world_rank_in_model": 48,
+    "gold": 0.0025,
+    "medal": 0.0274
+   },
+   {
+    "pid": "90076",
+    "name": "SAGAIPOV Israpil",
+    "nat": "BRN",
+    "rating": 1859,
+    "at_games": 1851,
+    "world_rank_in_model": 50,
+    "gold": 0.0021,
+    "medal": 0.0261
+   },
+   {
+    "pid": "13598",
+    "name": "FLORENTINO Robert",
+    "nat": "DOM",
+    "rating": 1924,
+    "at_games": 1864,
+    "world_rank_in_model": 34,
+    "gold": 0.0015,
+    "medal": 0.0166
    },
    {
     "pid": "31575",
@@ -1407,48 +1387,8 @@
     "rating": 1845,
     "at_games": 1820,
     "world_rank_in_model": 53,
-    "gold": 0.0024,
-    "medal": 0.0281
-   },
-   {
-    "pid": "80803",
-    "name": "KRIVEC Aleks",
-    "nat": "SLO",
-    "rating": 1815,
-    "at_games": 1815,
-    "world_rank_in_model": 60,
-    "gold": 0.0024,
-    "medal": 0.0276
-   },
-   {
-    "pid": "13540",
-    "name": "DRUZETA Dominik",
-    "nat": "CRO",
-    "rating": 1885,
-    "at_games": 1808,
-    "world_rank_in_model": 43,
-    "gold": 0.0024,
-    "medal": 0.0249
-   },
-   {
-    "pid": "86583",
-    "name": "KOLOSOVS Dmitrijs",
-    "nat": "LAT",
-    "rating": 1793,
-    "at_games": 1793,
-    "world_rank_in_model": 69,
-    "gold": 0.0014,
-    "medal": 0.0213
-   },
-   {
-    "pid": "36205",
-    "name": "STARK Vladimir",
-    "nat": "GER",
-    "rating": 1781,
-    "at_games": 1790,
-    "world_rank_in_model": 73,
-    "gold": 0.0018,
-    "medal": 0.0211
+    "gold": 0.0009,
+    "medal": 0.0092
    }
   ],
   "-100": [
@@ -1459,18 +1399,8 @@
     "rating": 2480,
     "at_games": 2489,
     "world_rank_in_model": 1,
-    "gold": 0.2732,
-    "medal": 0.6847
-   },
-   {
-    "pid": "43175",
-    "name": "KANIKOVSKIY Matvey",
-    "nat": "RUS",
-    "rating": 2462,
-    "at_games": 2471,
-    "world_rank_in_model": 2,
-    "gold": 0.2444,
-    "medal": 0.6548
+    "gold": 0.2803,
+    "medal": 0.6159
    },
    {
     "pid": "68758",
@@ -1479,8 +1409,8 @@
     "rating": 2309,
     "at_games": 2387,
     "world_rank_in_model": 3,
-    "gold": 0.1529,
-    "medal": 0.5371
+    "gold": 0.1635,
+    "medal": 0.4805
    },
    {
     "pid": "68529",
@@ -1489,8 +1419,8 @@
     "rating": 2203,
     "at_games": 2299,
     "world_rank_in_model": 6,
-    "gold": 0.0886,
-    "medal": 0.394
+    "gold": 0.1018,
+    "medal": 0.38
    },
    {
     "pid": "39933",
@@ -1499,8 +1429,8 @@
     "rating": 2248,
     "at_games": 2240,
     "world_rank_in_model": 4,
-    "gold": 0.058,
-    "medal": 0.305
+    "gold": 0.0662,
+    "medal": 0.2998
    },
    {
     "pid": "89209",
@@ -1509,8 +1439,8 @@
     "rating": 2192,
     "at_games": 2201,
     "world_rank_in_model": 7,
-    "gold": 0.043,
-    "medal": 0.2496
+    "gold": 0.0513,
+    "medal": 0.2537
    },
    {
     "pid": "64519",
@@ -1519,8 +1449,18 @@
     "rating": 2102,
     "at_games": 2180,
     "world_rank_in_model": 12,
-    "gold": 0.0364,
-    "medal": 0.2278
+    "gold": 0.0418,
+    "medal": 0.2265
+   },
+   {
+    "pid": "83525",
+    "name": "BIFOV Idar",
+    "nat": "RUS",
+    "rating": 2226,
+    "at_games": 2269,
+    "world_rank_in_model": 5,
+    "gold": 0.0554,
+    "medal": 0.218
    },
    {
     "pid": "25741",
@@ -1529,8 +1469,8 @@
     "rating": 2185,
     "at_games": 2143,
     "world_rank_in_model": 8,
-    "gold": 0.0279,
-    "medal": 0.1822
+    "gold": 0.0345,
+    "medal": 0.1941
    },
    {
     "pid": "16577",
@@ -1539,8 +1479,8 @@
     "rating": 2129,
     "at_games": 2052,
     "world_rank_in_model": 11,
-    "gold": 0.0122,
-    "medal": 0.1026
+    "gold": 0.0164,
+    "medal": 0.1166
    },
    {
     "pid": "38194",
@@ -1549,8 +1489,8 @@
     "rating": 2055,
     "at_games": 2047,
     "world_rank_in_model": 13,
-    "gold": 0.0118,
-    "medal": 0.1008
+    "gold": 0.0145,
+    "medal": 0.1143
    },
    {
     "pid": "52077",
@@ -1559,8 +1499,8 @@
     "rating": 1996,
     "at_games": 2005,
     "world_rank_in_model": 17,
-    "gold": 0.0075,
-    "medal": 0.0745
+    "gold": 0.0104,
+    "medal": 0.0835
    },
    {
     "pid": "29719",
@@ -1569,8 +1509,8 @@
     "rating": 1989,
     "at_games": 1998,
     "world_rank_in_model": 18,
-    "gold": 0.0081,
-    "medal": 0.0712
+    "gold": 0.0098,
+    "medal": 0.0816
    },
    {
     "pid": "19292",
@@ -1579,8 +1519,8 @@
     "rating": 2008,
     "at_games": 1966,
     "world_rank_in_model": 15,
-    "gold": 0.0052,
-    "medal": 0.0542
+    "gold": 0.0064,
+    "medal": 0.0644
    },
    {
     "pid": "8374",
@@ -1589,8 +1529,8 @@
     "rating": 2043,
     "at_games": 1949,
     "world_rank_in_model": 14,
-    "gold": 0.0046,
-    "medal": 0.0487
+    "gold": 0.006,
+    "medal": 0.0557
    },
    {
     "pid": "31281",
@@ -1599,8 +1539,8 @@
     "rating": 1983,
     "at_games": 1940,
     "world_rank_in_model": 21,
-    "gold": 0.0043,
-    "medal": 0.047
+    "gold": 0.0057,
+    "medal": 0.053
    },
    {
     "pid": "22972",
@@ -1609,8 +1549,8 @@
     "rating": 1987,
     "at_games": 1927,
     "world_rank_in_model": 20,
-    "gold": 0.0034,
-    "medal": 0.0392
+    "gold": 0.0041,
+    "medal": 0.0436
    },
    {
     "pid": "70512",
@@ -1619,8 +1559,8 @@
     "rating": 1943,
     "at_games": 1918,
     "world_rank_in_model": 29,
-    "gold": 0.0031,
-    "medal": 0.0372
+    "gold": 0.0043,
+    "medal": 0.042
    },
    {
     "pid": "45874",
@@ -1629,8 +1569,8 @@
     "rating": 1949,
     "at_games": 1907,
     "world_rank_in_model": 27,
-    "gold": 0.0032,
-    "medal": 0.0337
+    "gold": 0.004,
+    "medal": 0.0406
    },
    {
     "pid": "13809",
@@ -1639,8 +1579,8 @@
     "rating": 1975,
     "at_games": 1898,
     "world_rank_in_model": 24,
-    "gold": 0.0028,
-    "medal": 0.0311
+    "gold": 0.0034,
+    "medal": 0.0355
    },
    {
     "pid": "68130",
@@ -1649,8 +1589,8 @@
     "rating": 1818,
     "at_games": 1878,
     "world_rank_in_model": 49,
-    "gold": 0.002,
-    "medal": 0.0272
+    "gold": 0.0028,
+    "medal": 0.0297
    },
    {
     "pid": "13598",
@@ -1659,8 +1599,8 @@
     "rating": 1923,
     "at_games": 1863,
     "world_rank_in_model": 35,
-    "gold": 0.0018,
-    "medal": 0.0227
+    "gold": 0.0023,
+    "medal": 0.0267
    },
    {
     "pid": "25284",
@@ -1669,18 +1609,8 @@
     "rating": 1859,
     "at_games": 1851,
     "world_rank_in_model": 43,
-    "gold": 0.0015,
-    "medal": 0.0196
-   },
-   {
-    "pid": "78334",
-    "name": "BAEK Sungmin",
-    "nat": "KOR",
-    "rating": 1781,
-    "at_games": 1842,
-    "world_rank_in_model": 60,
-    "gold": 0.0013,
-    "medal": 0.0181
+    "gold": 0.002,
+    "medal": 0.0245
    },
    {
     "pid": "19723",
@@ -1689,8 +1619,8 @@
     "rating": 1865,
     "at_games": 1839,
     "world_rank_in_model": 41,
-    "gold": 0.0014,
-    "medal": 0.0184
+    "gold": 0.0022,
+    "medal": 0.0218
    },
    {
     "pid": "11254",
@@ -1699,8 +1629,78 @@
     "rating": 1965,
     "at_games": 1836,
     "world_rank_in_model": 26,
-    "gold": 0.0014,
-    "medal": 0.019
+    "gold": 0.0016,
+    "medal": 0.02
+   },
+   {
+    "pid": "66760",
+    "name": "LIUBIMOVSKI Daniel",
+    "nat": "USA",
+    "rating": 1718,
+    "at_games": 1831,
+    "world_rank_in_model": 86,
+    "gold": 0.0012,
+    "medal": 0.0181
+   },
+   {
+    "pid": "22867",
+    "name": "GEORGIEV Boris",
+    "nat": "BUL",
+    "rating": 1896,
+    "at_games": 1820,
+    "world_rank_in_model": 38,
+    "gold": 0.0015,
+    "medal": 0.0177
+   },
+   {
+    "pid": "45005",
+    "name": "BEN GHARES Koussay",
+    "nat": "TUN",
+    "rating": 1783,
+    "at_games": 1827,
+    "world_rank_in_model": 59,
+    "gold": 0.0012,
+    "medal": 0.0164
+   },
+   {
+    "pid": "81285",
+    "name": "SIMIN Iosif",
+    "nat": "ISR",
+    "rating": 1797,
+    "at_games": 1806,
+    "world_rank_in_model": 55,
+    "gold": 0.0012,
+    "medal": 0.0143
+   },
+   {
+    "pid": "78334",
+    "name": "BAEK Sungmin",
+    "nat": "KOR",
+    "rating": 1781,
+    "at_games": 1842,
+    "world_rank_in_model": 60,
+    "gold": 0.0009,
+    "medal": 0.0131
+   },
+   {
+    "pid": "14531",
+    "name": "ZILKA Peter",
+    "nat": "SVK",
+    "rating": 1927,
+    "at_games": 1815,
+    "world_rank_in_model": 33,
+    "gold": 0.0009,
+    "medal": 0.0092
+   },
+   {
+    "pid": "67501",
+    "name": "BENATIA Rayane Zakaria",
+    "nat": "ALG",
+    "rating": 1775,
+    "at_games": 1818,
+    "world_rank_in_model": 64,
+    "gold": 0.0005,
+    "medal": 0.0067
    }
   ],
   "+100": [
@@ -1711,8 +1711,8 @@
     "rating": 2482,
     "at_games": 2440,
     "world_rank_in_model": 1,
-    "gold": 0.3933,
-    "medal": 0.7739
+    "gold": 0.3204,
+    "medal": 0.5995
    },
    {
     "pid": "80141",
@@ -1721,8 +1721,8 @@
     "rating": 2278,
     "at_games": 2270,
     "world_rank_in_model": 2,
-    "gold": 0.1667,
-    "medal": 0.5455
+    "gold": 0.1656,
+    "medal": 0.4884
    },
    {
     "pid": "34569",
@@ -1731,8 +1731,8 @@
     "rating": 2197,
     "at_games": 2189,
     "world_rank_in_model": 3,
-    "gold": 0.1042,
-    "medal": 0.4234
+    "gold": 0.1021,
+    "medal": 0.3874
    },
    {
     "pid": "50876",
@@ -1741,8 +1741,8 @@
     "rating": 2095,
     "at_games": 2121,
     "world_rank_in_model": 8,
-    "gold": 0.0652,
-    "medal": 0.3185
+    "gold": 0.0664,
+    "medal": 0.3041
    },
    {
     "pid": "17268",
@@ -1751,8 +1751,8 @@
     "rating": 2149,
     "at_games": 2089,
     "world_rank_in_model": 4,
-    "gold": 0.0486,
-    "medal": 0.2714
+    "gold": 0.052,
+    "medal": 0.2538
    },
    {
     "pid": "64022",
@@ -1761,8 +1761,8 @@
     "rating": 2009,
     "at_games": 2069,
     "world_rank_in_model": 13,
-    "gold": 0.0434,
-    "medal": 0.2461
+    "gold": 0.0448,
+    "medal": 0.2279
    },
    {
     "pid": "38880",
@@ -1771,8 +1771,8 @@
     "rating": 2042,
     "at_games": 2034,
     "world_rank_in_model": 11,
-    "gold": 0.0323,
-    "medal": 0.202
+    "gold": 0.0343,
+    "medal": 0.1937
    },
    {
     "pid": "64635",
@@ -1781,8 +1781,8 @@
     "rating": 1861,
     "at_games": 1956,
     "world_rank_in_model": 35,
-    "gold": 0.0165,
-    "medal": 0.128
+    "gold": 0.0173,
+    "medal": 0.1153
    },
    {
     "pid": "613",
@@ -1791,18 +1791,8 @@
     "rating": 2128,
     "at_games": 1956,
     "world_rank_in_model": 6,
-    "gold": 0.0183,
-    "medal": 0.1268
-   },
-   {
-    "pid": "45440",
-    "name": "BATKHUYAG Gonchigsuren",
-    "nat": "MGL",
-    "rating": 1973,
-    "at_games": 1948,
-    "world_rank_in_model": 18,
-    "gold": 0.0167,
-    "medal": 0.1187
+    "gold": 0.0177,
+    "medal": 0.1153
    },
    {
     "pid": "72541",
@@ -1811,8 +1801,8 @@
     "rating": 1825,
     "at_games": 1937,
     "world_rank_in_model": 40,
-    "gold": 0.0145,
-    "medal": 0.1111
+    "gold": 0.0146,
+    "medal": 0.1026
    },
    {
     "pid": "38481",
@@ -1821,8 +1811,18 @@
     "rating": 1915,
     "at_games": 1924,
     "world_rank_in_model": 25,
-    "gold": 0.0127,
-    "medal": 0.1009
+    "gold": 0.012,
+    "medal": 0.0922
+   },
+   {
+    "pid": "45440",
+    "name": "BATKHUYAG Gonchigsuren",
+    "nat": "MGL",
+    "rating": 1973,
+    "at_games": 1948,
+    "world_rank_in_model": 18,
+    "gold": 0.0124,
+    "medal": 0.0863
    },
    {
     "pid": "56900",
@@ -1831,18 +1831,8 @@
     "rating": 1859,
     "at_games": 1903,
     "world_rank_in_model": 36,
-    "gold": 0.0102,
-    "medal": 0.0871
-   },
-   {
-    "pid": "74575",
-    "name": "NZUZI DIASIVI Kevin",
-    "nat": "FRA",
-    "rating": 1778,
-    "at_games": 1890,
-    "world_rank_in_model": 51,
-    "gold": 0.0083,
-    "medal": 0.0783
+    "gold": 0.0103,
+    "medal": 0.0765
    },
    {
     "pid": "66895",
@@ -1851,18 +1841,18 @@
     "rating": 1881,
     "at_games": 1890,
     "world_rank_in_model": 30,
-    "gold": 0.0095,
-    "medal": 0.0802
+    "gold": 0.009,
+    "medal": 0.0754
    },
    {
-    "pid": "13510",
-    "name": "SPIJKERS Jur",
-    "nat": "NED",
-    "rating": 1946,
-    "at_games": 1886,
-    "world_rank_in_model": 21,
-    "gold": 0.0091,
-    "medal": 0.0753
+    "pid": "74575",
+    "name": "NZUZI DIASIVI Kevin",
+    "nat": "FRA",
+    "rating": 1778,
+    "at_games": 1890,
+    "world_rank_in_model": 51,
+    "gold": 0.0098,
+    "medal": 0.0722
    },
    {
     "pid": "59783",
@@ -1871,8 +1861,18 @@
     "rating": 1781,
     "at_games": 1859,
     "world_rank_in_model": 49,
-    "gold": 0.0063,
-    "medal": 0.0609
+    "gold": 0.0071,
+    "medal": 0.0585
+   },
+   {
+    "pid": "13510",
+    "name": "SPIJKERS Jur",
+    "nat": "NED",
+    "rating": 1946,
+    "at_games": 1886,
+    "world_rank_in_model": 21,
+    "gold": 0.0075,
+    "medal": 0.058
    },
    {
     "pid": "51832",
@@ -1881,8 +1881,8 @@
     "rating": 1805,
     "at_games": 1849,
     "world_rank_in_model": 42,
-    "gold": 0.006,
-    "medal": 0.0574
+    "gold": 0.0059,
+    "medal": 0.0552
    },
    {
     "pid": "13844",
@@ -1891,8 +1891,8 @@
     "rating": 1891,
     "at_games": 1832,
     "world_rank_in_model": 29,
-    "gold": 0.0056,
-    "medal": 0.0514
+    "gold": 0.005,
+    "medal": 0.049
    },
    {
     "pid": "69571",
@@ -1901,8 +1901,8 @@
     "rating": 1755,
     "at_games": 1799,
     "world_rank_in_model": 55,
-    "gold": 0.0035,
-    "medal": 0.0381
+    "gold": 0.0036,
+    "medal": 0.036
    },
    {
     "pid": "31712",
@@ -1911,8 +1911,8 @@
     "rating": 1797,
     "at_games": 1789,
     "world_rank_in_model": 46,
-    "gold": 0.0029,
-    "medal": 0.0349
+    "gold": 0.0034,
+    "medal": 0.0333
    },
    {
     "pid": "87570",
@@ -1921,8 +1921,8 @@
     "rating": 1866,
     "at_games": 1789,
     "world_rank_in_model": 34,
-    "gold": 0.0032,
-    "medal": 0.0366
+    "gold": 0.003,
+    "medal": 0.0308
    },
    {
     "pid": "76800",
@@ -1931,8 +1931,88 @@
     "rating": 1701,
     "at_games": 1779,
     "world_rank_in_model": 67,
-    "gold": 0.003,
-    "medal": 0.0335
+    "gold": 0.0032,
+    "medal": 0.0297
+   },
+   {
+    "pid": "55203",
+    "name": "SEMENENKO Alex",
+    "nat": "USA",
+    "rating": 1682,
+    "at_games": 1742,
+    "world_rank_in_model": 79,
+    "gold": 0.002,
+    "medal": 0.0223
+   },
+   {
+    "pid": "63590",
+    "name": "ZHOLDOSHKAZIEV Emirkhan",
+    "nat": "KGZ",
+    "rating": 1663,
+    "at_games": 1741,
+    "world_rank_in_model": 85,
+    "gold": 0.002,
+    "medal": 0.0219
+   },
+   {
+    "pid": "64646",
+    "name": "BORCHASHVILLI Movli",
+    "nat": "AUT",
+    "rating": 1715,
+    "at_games": 1725,
+    "world_rank_in_model": 64,
+    "gold": 0.0017,
+    "medal": 0.0175
+   },
+   {
+    "pid": "64115",
+    "name": "DOBRE Darius",
+    "nat": "ROU",
+    "rating": 1645,
+    "at_games": 1723,
+    "world_rank_in_model": 93,
+    "gold": 0.0014,
+    "medal": 0.0169
+   },
+   {
+    "pid": "16119",
+    "name": "GRANDA Andy",
+    "nat": "CUB",
+    "rating": 1867,
+    "at_games": 1722,
+    "world_rank_in_model": 33,
+    "gold": 0.0013,
+    "medal": 0.0155
+   },
+   {
+    "pid": "67744",
+    "name": "ABDIMALIKOV Meiirzhan",
+    "nat": "KAZ",
+    "rating": 1689,
+    "at_games": 1716,
+    "world_rank_in_model": 73,
+    "gold": 0.0009,
+    "medal": 0.014
+   },
+   {
+    "pid": "66656",
+    "name": "MESSE A BESSONG John",
+    "nat": "CAN",
+    "rating": 1624,
+    "at_games": 1702,
+    "world_rank_in_model": 98,
+    "gold": 0.0012,
+    "medal": 0.0129
+   },
+   {
+    "pid": "65803",
+    "name": "ABBOOD Ali",
+    "nat": "IRQ",
+    "rating": 1695,
+    "at_games": 1704,
+    "world_rank_in_model": 70,
+    "gold": 0.0002,
+    "medal": 0.0017
    }
   ],
   "-48": [
@@ -1943,8 +2023,8 @@
     "rating": 2320,
     "at_games": 2329,
     "world_rank_in_model": 1,
-    "gold": 0.4239,
-    "medal": 0.7619
+    "gold": 0.3742,
+    "medal": 0.6632
    },
    {
     "pid": "60452",
@@ -1953,18 +2033,8 @@
     "rating": 1962,
     "at_games": 2023,
     "world_rank_in_model": 9,
-    "gold": 0.0753,
-    "medal": 0.3283
-   },
-   {
-    "pid": "78440",
-    "name": "HUI Xinran",
-    "nat": "CHN",
-    "rating": 1958,
-    "at_games": 2019,
-    "world_rank_in_model": 10,
-    "gold": 0.0738,
-    "medal": 0.3244
+    "gold": 0.0713,
+    "medal": 0.3149
    },
    {
     "pid": "36429",
@@ -1973,8 +2043,8 @@
     "rating": 1973,
     "at_games": 2000,
     "world_rank_in_model": 6,
-    "gold": 0.0625,
-    "medal": 0.2918
+    "gold": 0.0589,
+    "medal": 0.2766
    },
    {
     "pid": "43102",
@@ -1983,8 +2053,18 @@
     "rating": 1951,
     "at_games": 1994,
     "world_rank_in_model": 13,
-    "gold": 0.0629,
-    "medal": 0.2902
+    "gold": 0.057,
+    "medal": 0.2713
+   },
+   {
+    "pid": "78440",
+    "name": "HUI Xinran",
+    "nat": "CHN",
+    "rating": 1958,
+    "at_games": 2019,
+    "world_rank_in_model": 10,
+    "gold": 0.0593,
+    "medal": 0.2591
    },
    {
     "pid": "19526",
@@ -1993,8 +2073,8 @@
     "rating": 2007,
     "at_games": 1982,
     "world_rank_in_model": 5,
-    "gold": 0.0571,
-    "medal": 0.274
+    "gold": 0.054,
+    "medal": 0.2586
    },
    {
     "pid": "65319",
@@ -2003,8 +2083,8 @@
     "rating": 1966,
     "at_games": 1941,
     "world_rank_in_model": 8,
-    "gold": 0.0428,
-    "medal": 0.2235
+    "gold": 0.0391,
+    "medal": 0.2127
    },
    {
     "pid": "75813",
@@ -2013,8 +2093,8 @@
     "rating": 1783,
     "at_games": 1913,
     "world_rank_in_model": 26,
-    "gold": 0.0338,
-    "medal": 0.1887
+    "gold": 0.026,
+    "medal": 0.1491
    },
    {
     "pid": "17143",
@@ -2023,8 +2103,8 @@
     "rating": 1905,
     "at_games": 1862,
     "world_rank_in_model": 17,
-    "gold": 0.0228,
-    "medal": 0.1437
+    "gold": 0.0193,
+    "medal": 0.1317
    },
    {
     "pid": "63538",
@@ -2033,18 +2113,8 @@
     "rating": 1757,
     "at_games": 1852,
     "world_rank_in_model": 30,
-    "gold": 0.0194,
-    "medal": 0.1348
-   },
-   {
-    "pid": "96215",
-    "name": "ROGOJINARU Adelina",
-    "nat": "ROU",
-    "rating": 1846,
-    "at_games": 1846,
-    "world_rank_in_model": 21,
-    "gold": 0.0184,
-    "medal": 0.1257
+    "gold": 0.0186,
+    "medal": 0.1241
    },
    {
     "pid": "13478",
@@ -2053,8 +2123,8 @@
     "rating": 1905,
     "at_games": 1846,
     "world_rank_in_model": 16,
-    "gold": 0.0186,
-    "medal": 0.1267
+    "gold": 0.0169,
+    "medal": 0.118
    },
    {
     "pid": "20882",
@@ -2063,8 +2133,8 @@
     "rating": 1865,
     "at_games": 1840,
     "world_rank_in_model": 20,
-    "gold": 0.0178,
-    "medal": 0.1222
+    "gold": 0.0168,
+    "medal": 0.1141
    },
    {
     "pid": "51220",
@@ -2073,8 +2143,18 @@
     "rating": 1749,
     "at_games": 1810,
     "world_rank_in_model": 31,
-    "gold": 0.0129,
-    "medal": 0.1032
+    "gold": 0.0127,
+    "medal": 0.0923
+   },
+   {
+    "pid": "96215",
+    "name": "ROGOJINARU Adelina",
+    "nat": "ROU",
+    "rating": 1846,
+    "at_games": 1846,
+    "world_rank_in_model": 21,
+    "gold": 0.0123,
+    "medal": 0.0862
    },
    {
     "pid": "63951",
@@ -2083,8 +2163,8 @@
     "rating": 1687,
     "at_games": 1783,
     "world_rank_in_model": 40,
-    "gold": 0.0105,
-    "medal": 0.0836
+    "gold": 0.0092,
+    "medal": 0.0754
    },
    {
     "pid": "71703",
@@ -2093,8 +2173,8 @@
     "rating": 1677,
     "at_games": 1772,
     "world_rank_in_model": 45,
-    "gold": 0.0099,
-    "medal": 0.0774
+    "gold": 0.0086,
+    "medal": 0.0717
    },
    {
     "pid": "22507",
@@ -2103,8 +2183,8 @@
     "rating": 1724,
     "at_games": 1716,
     "world_rank_in_model": 32,
-    "gold": 0.0052,
-    "medal": 0.0492
+    "gold": 0.005,
+    "medal": 0.0483
    },
    {
     "pid": "37416",
@@ -2113,8 +2193,8 @@
     "rating": 1678,
     "at_games": 1704,
     "world_rank_in_model": 43,
-    "gold": 0.0053,
-    "medal": 0.0452
+    "gold": 0.0037,
+    "medal": 0.0382
    },
    {
     "pid": "13452",
@@ -2123,8 +2203,8 @@
     "rating": 1769,
     "at_games": 1692,
     "world_rank_in_model": 28,
-    "gold": 0.0041,
-    "medal": 0.0428
+    "gold": 0.0038,
+    "medal": 0.0372
    },
    {
     "pid": "52394",
@@ -2133,8 +2213,8 @@
     "rating": 1630,
     "at_games": 1691,
     "world_rank_in_model": 51,
-    "gold": 0.0042,
-    "medal": 0.041
+    "gold": 0.0035,
+    "medal": 0.0347
    },
    {
     "pid": "55611",
@@ -2143,28 +2223,8 @@
     "rating": 1611,
     "at_games": 1672,
     "world_rank_in_model": 59,
-    "gold": 0.0034,
-    "medal": 0.0357
-   },
-   {
-    "pid": "19724",
-    "name": "STOJADINOV Andrea",
-    "nat": "SRB",
-    "rating": 1665,
-    "at_games": 1657,
-    "world_rank_in_model": 47,
-    "gold": 0.0027,
-    "medal": 0.0323
-   },
-   {
-    "pid": "85182",
-    "name": "BINTE MUHAMMAD AZZAD Adena",
-    "nat": "SGP",
-    "rating": 1625,
-    "at_games": 1625,
-    "world_rank_in_model": 54,
     "gold": 0.002,
-    "medal": 0.0236
+    "medal": 0.0225
    },
    {
     "pid": "24406",
@@ -2173,78 +2233,28 @@
     "rating": 1614,
     "at_games": 1606,
     "world_rank_in_model": 58,
-    "gold": 0.0019,
-    "medal": 0.0199
+    "gold": 0.0014,
+    "medal": 0.0182
    },
    {
-    "pid": "12892",
-    "name": "BEDIOUI Oumaima",
-    "nat": "TUN",
-    "rating": 1634,
-    "at_games": 1592,
-    "world_rank_in_model": 50,
-    "gold": 0.0013,
-    "medal": 0.0173
-   },
-   {
-    "pid": "44298",
-    "name": "MUMINOVA Akhliya",
-    "nat": "TJK",
-    "rating": 1546,
-    "at_games": 1590,
-    "world_rank_in_model": 83,
-    "gold": 0.0013,
-    "medal": 0.0169
-   },
-   {
-    "pid": "99264",
-    "name": "COOK Abbey",
-    "nat": "AUS",
-    "rating": 1589,
-    "at_games": 1589,
-    "world_rank_in_model": 67,
-    "gold": 0.0015,
-    "medal": 0.0162
-   },
-   {
-    "pid": "36411",
-    "name": "SPRINGER Jacqueline",
-    "nat": "AUT",
-    "rating": 1590,
-    "at_games": 1582,
-    "world_rank_in_model": 66,
-    "gold": 0.0013,
-    "medal": 0.0168
-   },
-   {
-    "pid": "45779",
-    "name": "MIRANDA Gabriela",
-    "nat": "VEN",
-    "rating": 1537,
-    "at_games": 1580,
-    "world_rank_in_model": 90,
-    "gold": 0.0013,
-    "medal": 0.0164
-   },
-   {
-    "pid": "82040",
-    "name": "AZARUMYAN Anna",
-    "nat": "EST",
-    "rating": 1568,
-    "at_games": 1568,
-    "world_rank_in_model": 72,
-    "gold": 0.0012,
-    "medal": 0.0137
-   },
-   {
-    "pid": "76987",
-    "name": "CHIU Chih-Jou",
-    "nat": "TPE",
-    "rating": 1555,
-    "at_games": 1555,
-    "world_rank_in_model": 76,
+    "pid": "19724",
+    "name": "STOJADINOV Andrea",
+    "nat": "SRB",
+    "rating": 1665,
+    "at_games": 1657,
+    "world_rank_in_model": 47,
     "gold": 0.0009,
-    "medal": 0.0128
+    "medal": 0.0124
+   },
+   {
+    "pid": "85182",
+    "name": "BINTE MUHAMMAD AZZAD Adena",
+    "nat": "SGP",
+    "rating": 1625,
+    "at_games": 1625,
+    "world_rank_in_model": 54,
+    "gold": 0.0008,
+    "medal": 0.0089
    }
   ],
   "-52": [
@@ -2255,8 +2265,8 @@
     "rating": 2536,
     "at_games": 2528,
     "world_rank_in_model": 1,
-    "gold": 0.436,
-    "medal": 0.8067
+    "gold": 0.4084,
+    "medal": 0.7013
    },
    {
     "pid": "17378",
@@ -2265,18 +2275,8 @@
     "rating": 2318,
     "at_games": 2275,
     "world_rank_in_model": 3,
-    "gold": 0.1143,
-    "medal": 0.4632
-   },
-   {
-    "pid": "7829",
-    "name": "KRASNIQI Distria",
-    "nat": "KOS",
-    "rating": 2365,
-    "at_games": 2271,
-    "world_rank_in_model": 2,
-    "gold": 0.1149,
-    "medal": 0.4619
+    "gold": 0.1272,
+    "medal": 0.4548
    },
    {
     "pid": "50041",
@@ -2285,8 +2285,8 @@
     "rating": 2189,
     "at_games": 2233,
     "world_rank_in_model": 6,
-    "gold": 0.0893,
-    "medal": 0.4004
+    "gold": 0.0944,
+    "medal": 0.3997
    },
    {
     "pid": "7539",
@@ -2295,8 +2295,8 @@
     "rating": 2253,
     "at_games": 2159,
     "world_rank_in_model": 5,
-    "gold": 0.0562,
-    "medal": 0.2938
+    "gold": 0.0599,
+    "medal": 0.3105
    },
    {
     "pid": "74616",
@@ -2305,8 +2305,18 @@
     "rating": 2034,
     "at_games": 2146,
     "world_rank_in_model": 12,
-    "gold": 0.0474,
-    "medal": 0.2738
+    "gold": 0.055,
+    "medal": 0.2943
+   },
+   {
+    "pid": "7829",
+    "name": "KRASNIQI Distria",
+    "nat": "KOS",
+    "rating": 2365,
+    "at_games": 2271,
+    "world_rank_in_model": 2,
+    "gold": 0.0626,
+    "medal": 0.2373
    },
    {
     "pid": "22532",
@@ -2315,18 +2325,8 @@
     "rating": 2094,
     "at_games": 2086,
     "world_rank_in_model": 8,
-    "gold": 0.0316,
-    "medal": 0.2028
-   },
-   {
-    "pid": "81813",
-    "name": "SENTMANAT DESPAIGNE Dali",
-    "nat": "CUB",
-    "rating": 1883,
-    "at_games": 1995,
-    "world_rank_in_model": 22,
-    "gold": 0.0128,
-    "medal": 0.1131
+    "gold": 0.0336,
+    "medal": 0.2189
    },
    {
     "pid": "93933",
@@ -2335,8 +2335,8 @@
     "rating": 1881,
     "at_games": 1994,
     "world_rank_in_model": 23,
-    "gold": 0.0132,
-    "medal": 0.1138
+    "gold": 0.016,
+    "medal": 0.1319
    },
    {
     "pid": "30300",
@@ -2345,8 +2345,8 @@
     "rating": 1976,
     "at_games": 1985,
     "world_rank_in_model": 13,
-    "gold": 0.0123,
-    "medal": 0.1076
+    "gold": 0.015,
+    "medal": 0.1312
    },
    {
     "pid": "3469",
@@ -2355,18 +2355,8 @@
     "rating": 2086,
     "at_games": 1975,
     "world_rank_in_model": 9,
-    "gold": 0.0106,
-    "medal": 0.1001
-   },
-   {
-    "pid": "82233",
-    "name": "GRIGORENKO Diana",
-    "nat": "BLR",
-    "rating": 1877,
-    "at_games": 1973,
-    "world_rank_in_model": 24,
-    "gold": 0.0112,
-    "medal": 0.0976
+    "gold": 0.0139,
+    "medal": 0.1211
    },
    {
     "pid": "76190",
@@ -2375,8 +2365,8 @@
     "rating": 1973,
     "at_games": 1930,
     "world_rank_in_model": 14,
-    "gold": 0.0074,
-    "medal": 0.0737
+    "gold": 0.0097,
+    "medal": 0.0901
    },
    {
     "pid": "49343",
@@ -2385,18 +2375,8 @@
     "rating": 1824,
     "at_games": 1902,
     "world_rank_in_model": 32,
-    "gold": 0.0058,
-    "medal": 0.0595
-   },
-   {
-    "pid": "52502",
-    "name": "SIDAOUI Chaima",
-    "nat": "TUN",
-    "rating": 1838,
-    "at_games": 1899,
-    "world_rank_in_model": 31,
-    "gold": 0.0055,
-    "medal": 0.0572
+    "gold": 0.0076,
+    "medal": 0.0758
    },
    {
     "pid": "43967",
@@ -2405,8 +2385,18 @@
     "rating": 1866,
     "at_games": 1892,
     "world_rank_in_model": 26,
-    "gold": 0.0051,
-    "medal": 0.0542
+    "gold": 0.0065,
+    "medal": 0.069
+   },
+   {
+    "pid": "81813",
+    "name": "SENTMANAT DESPAIGNE Dali",
+    "nat": "CUB",
+    "rating": 1883,
+    "at_games": 1995,
+    "world_rank_in_model": 22,
+    "gold": 0.0088,
+    "medal": 0.0675
    },
    {
     "pid": "19724",
@@ -2415,8 +2405,8 @@
     "rating": 1885,
     "at_games": 1877,
     "world_rank_in_model": 21,
-    "gold": 0.004,
-    "medal": 0.0466
+    "gold": 0.0052,
+    "medal": 0.0547
    },
    {
     "pid": "22492",
@@ -2425,8 +2415,8 @@
     "rating": 1877,
     "at_games": 1869,
     "world_rank_in_model": 25,
-    "gold": 0.0036,
-    "medal": 0.0441
+    "gold": 0.0051,
+    "medal": 0.0542
    },
    {
     "pid": "20206",
@@ -2435,8 +2425,18 @@
     "rating": 1849,
     "at_games": 1841,
     "world_rank_in_model": 30,
-    "gold": 0.0031,
-    "medal": 0.0358
+    "gold": 0.004,
+    "medal": 0.046
+   },
+   {
+    "pid": "20760",
+    "name": "MAMMADALIYEVA Gultaj",
+    "nat": "AZE",
+    "rating": 1856,
+    "at_games": 1831,
+    "world_rank_in_model": 28,
+    "gold": 0.0037,
+    "medal": 0.0426
    },
    {
     "pid": "74115",
@@ -2445,8 +2445,18 @@
     "rating": 1710,
     "at_games": 1840,
     "world_rank_in_model": 56,
-    "gold": 0.0027,
-    "medal": 0.0345
+    "gold": 0.0029,
+    "medal": 0.0407
+   },
+   {
+    "pid": "82233",
+    "name": "GRIGORENKO Diana",
+    "nat": "BLR",
+    "rating": 1877,
+    "at_games": 1973,
+    "world_rank_in_model": 24,
+    "gold": 0.0049,
+    "medal": 0.0403
    },
    {
     "pid": "84496",
@@ -2456,17 +2466,7 @@
     "at_games": 1837,
     "world_rank_in_model": 38,
     "gold": 0.0027,
-    "medal": 0.0346
-   },
-   {
-    "pid": "20760",
-    "name": "MAMMADALIYEVA Gultaj",
-    "nat": "AZE",
-    "rating": 1856,
-    "at_games": 1831,
-    "world_rank_in_model": 28,
-    "gold": 0.003,
-    "medal": 0.034
+    "medal": 0.0365
    },
    {
     "pid": "17273",
@@ -2475,28 +2475,18 @@
     "rating": 1860,
     "at_games": 1818,
     "world_rank_in_model": 27,
-    "gold": 0.0023,
-    "medal": 0.0283
+    "gold": 0.0027,
+    "medal": 0.0357
    },
    {
-    "pid": "77572",
-    "name": "GRENIER Melody",
-    "nat": "CAN",
-    "rating": 1662,
-    "at_games": 1792,
-    "world_rank_in_model": 68,
-    "gold": 0.0015,
-    "medal": 0.0221
-   },
-   {
-    "pid": "96215",
-    "name": "ROGOJINARU Adelina",
-    "nat": "ROU",
-    "rating": 1788,
-    "at_games": 1788,
-    "world_rank_in_model": 37,
-    "gold": 0.002,
-    "medal": 0.0203
+    "pid": "52502",
+    "name": "SIDAOUI Chaima",
+    "nat": "TUN",
+    "rating": 1838,
+    "at_games": 1899,
+    "world_rank_in_model": 31,
+    "gold": 0.0016,
+    "medal": 0.0214
    },
    {
     "pid": "36591",
@@ -2506,7 +2496,27 @@
     "at_games": 1780,
     "world_rank_in_model": 45,
     "gold": 0.0015,
-    "medal": 0.0204
+    "medal": 0.0198
+   },
+   {
+    "pid": "96215",
+    "name": "ROGOJINARU Adelina",
+    "nat": "ROU",
+    "rating": 1788,
+    "at_games": 1788,
+    "world_rank_in_model": 37,
+    "gold": 0.0013,
+    "medal": 0.0194
+   },
+   {
+    "pid": "77572",
+    "name": "GRENIER Melody",
+    "nat": "CAN",
+    "rating": 1662,
+    "at_games": 1792,
+    "world_rank_in_model": 68,
+    "gold": 0.0006,
+    "medal": 0.0059
    }
   ],
   "-57": [
@@ -2517,8 +2527,8 @@
     "rating": 2320,
     "at_games": 2346,
     "world_rank_in_model": 1,
-    "gold": 0.2903,
-    "medal": 0.6441
+    "gold": 0.2875,
+    "medal": 0.6115
    },
    {
     "pid": "56048",
@@ -2527,8 +2537,8 @@
     "rating": 2196,
     "at_games": 2222,
     "world_rank_in_model": 4,
-    "gold": 0.1492,
-    "medal": 0.4668
+    "gold": 0.1331,
+    "medal": 0.4128
    },
    {
     "pid": "20253",
@@ -2537,8 +2547,8 @@
     "rating": 2206,
     "at_games": 2181,
     "world_rank_in_model": 3,
-    "gold": 0.1127,
-    "medal": 0.3952
+    "gold": 0.1137,
+    "medal": 0.3914
    },
    {
     "pid": "23209",
@@ -2547,8 +2557,8 @@
     "rating": 2111,
     "at_games": 2103,
     "world_rank_in_model": 9,
-    "gold": 0.0666,
-    "medal": 0.285
+    "gold": 0.0668,
+    "medal": 0.2873
    },
    {
     "pid": "61678",
@@ -2557,18 +2567,8 @@
     "rating": 2007,
     "at_games": 2085,
     "world_rank_in_model": 13,
-    "gold": 0.0586,
-    "medal": 0.2645
-   },
-   {
-    "pid": "25334",
-    "name": "CYSIQUE Sarah Leonie",
-    "nat": "FRA",
-    "rating": 2117,
-    "at_games": 2075,
-    "world_rank_in_model": 8,
-    "gold": 0.0549,
-    "medal": 0.2526
+    "gold": 0.0496,
+    "medal": 0.2245
    },
    {
     "pid": "49344",
@@ -2577,18 +2577,18 @@
     "rating": 1942,
     "at_games": 2055,
     "world_rank_in_model": 19,
-    "gold": 0.0478,
-    "medal": 0.2255
+    "gold": 0.0456,
+    "medal": 0.2244
    },
    {
-    "pid": "55511",
-    "name": "KIM Hyon A",
-    "nat": "PRK",
-    "rating": 1977,
-    "at_games": 2021,
-    "world_rank_in_model": 16,
-    "gold": 0.0361,
-    "medal": 0.1852
+    "pid": "25334",
+    "name": "CYSIQUE Sarah Leonie",
+    "nat": "FRA",
+    "rating": 2117,
+    "at_games": 2075,
+    "world_rank_in_model": 8,
+    "gold": 0.0489,
+    "medal": 0.2188
    },
    {
     "pid": "54786",
@@ -2597,8 +2597,18 @@
     "rating": 1995,
     "at_games": 1987,
     "world_rank_in_model": 15,
-    "gold": 0.0266,
-    "medal": 0.1495
+    "gold": 0.0282,
+    "medal": 0.1582
+   },
+   {
+    "pid": "55511",
+    "name": "KIM Hyon A",
+    "nat": "PRK",
+    "rating": 1977,
+    "at_games": 2021,
+    "world_rank_in_model": 16,
+    "gold": 0.0285,
+    "medal": 0.1535
    },
    {
     "pid": "39413",
@@ -2607,8 +2617,8 @@
     "rating": 1920,
     "at_games": 1947,
     "world_rank_in_model": 21,
-    "gold": 0.0181,
-    "medal": 0.114
+    "gold": 0.0188,
+    "medal": 0.1219
    },
    {
     "pid": "22534",
@@ -2617,8 +2627,8 @@
     "rating": 1943,
     "at_games": 1935,
     "world_rank_in_model": 18,
-    "gold": 0.0178,
-    "medal": 0.1095
+    "gold": 0.0171,
+    "medal": 0.1157
    },
    {
     "pid": "42631",
@@ -2627,8 +2637,8 @@
     "rating": 1873,
     "at_games": 1917,
     "world_rank_in_model": 26,
-    "gold": 0.0143,
-    "medal": 0.0977
+    "gold": 0.0138,
+    "medal": 0.1023
    },
    {
     "pid": "36228",
@@ -2637,38 +2647,8 @@
     "rating": 1887,
     "at_games": 1914,
     "world_rank_in_model": 24,
-    "gold": 0.015,
-    "medal": 0.0966
-   },
-   {
-    "pid": "64184",
-    "name": "TOMC Nika",
-    "nat": "SLO",
-    "rating": 1818,
-    "at_games": 1913,
-    "world_rank_in_model": 39,
-    "gold": 0.0143,
-    "medal": 0.0959
-   },
-   {
-    "pid": "52851",
-    "name": "BEURSKENS Julie",
-    "nat": "NED",
-    "rating": 1831,
-    "at_games": 1892,
-    "world_rank_in_model": 34,
-    "gold": 0.0119,
-    "medal": 0.0824
-   },
-   {
-    "pid": "52575",
-    "name": "NDIAYE Binta",
-    "nat": "SUI",
-    "rating": 1815,
-    "at_games": 1876,
-    "world_rank_in_model": 41,
-    "gold": 0.0095,
-    "medal": 0.0715
+    "gold": 0.0149,
+    "medal": 0.0993
    },
    {
     "pid": "36595",
@@ -2677,8 +2657,18 @@
     "rating": 1843,
     "at_games": 1869,
     "world_rank_in_model": 29,
-    "gold": 0.0096,
-    "medal": 0.0703
+    "gold": 0.0093,
+    "medal": 0.0723
+   },
+   {
+    "pid": "64184",
+    "name": "TOMC Nika",
+    "nat": "SLO",
+    "rating": 1818,
+    "at_games": 1913,
+    "world_rank_in_model": 39,
+    "gold": 0.0112,
+    "medal": 0.0721
    },
    {
     "pid": "42984",
@@ -2687,18 +2677,18 @@
     "rating": 1841,
     "at_games": 1867,
     "world_rank_in_model": 32,
-    "gold": 0.0091,
-    "medal": 0.0684
+    "gold": 0.0089,
+    "medal": 0.0718
    },
    {
-    "pid": "81967",
-    "name": "CARAVELLO Lisa",
-    "nat": "AUS",
-    "rating": 1811,
-    "at_games": 1811,
-    "world_rank_in_model": 43,
-    "gold": 0.0057,
-    "medal": 0.0441
+    "pid": "52575",
+    "name": "NDIAYE Binta",
+    "nat": "SUI",
+    "rating": 1815,
+    "at_games": 1876,
+    "world_rank_in_model": 41,
+    "gold": 0.009,
+    "medal": 0.0673
    },
    {
     "pid": "42669",
@@ -2707,18 +2697,8 @@
     "rating": 1765,
     "at_games": 1808,
     "world_rank_in_model": 48,
-    "gold": 0.0055,
-    "medal": 0.0411
-   },
-   {
-    "pid": "66725",
-    "name": "JMOUR Mariem",
-    "nat": "TUN",
-    "rating": 1733,
-    "at_games": 1793,
-    "world_rank_in_model": 58,
-    "gold": 0.0047,
-    "medal": 0.0374
+    "gold": 0.0041,
+    "medal": 0.0432
    },
    {
     "pid": "13716",
@@ -2727,8 +2707,18 @@
     "rating": 1868,
     "at_games": 1791,
     "world_rank_in_model": 27,
-    "gold": 0.0038,
-    "medal": 0.036
+    "gold": 0.0043,
+    "medal": 0.0386
+   },
+   {
+    "pid": "52851",
+    "name": "BEURSKENS Julie",
+    "nat": "NED",
+    "rating": 1831,
+    "at_games": 1892,
+    "world_rank_in_model": 34,
+    "gold": 0.0054,
+    "medal": 0.0374
    },
    {
     "pid": "13233",
@@ -2737,18 +2727,38 @@
     "rating": 1841,
     "at_games": 1781,
     "world_rank_in_model": 31,
-    "gold": 0.0039,
+    "gold": 0.0034,
+    "medal": 0.0357
+   },
+   {
+    "pid": "66725",
+    "name": "JMOUR Mariem",
+    "nat": "TUN",
+    "rating": 1733,
+    "at_games": 1793,
+    "world_rank_in_model": 58,
+    "gold": 0.0033,
     "medal": 0.0337
    },
    {
-    "pid": "88393",
-    "name": "ZHOU Jia",
+    "pid": "81967",
+    "name": "CARAVELLO Lisa",
+    "nat": "AUS",
+    "rating": 1811,
+    "at_games": 1811,
+    "world_rank_in_model": 43,
+    "gold": 0.0018,
+    "medal": 0.0182
+   },
+   {
+    "pid": "86247",
+    "name": "TAO Yuying",
     "nat": "CHN",
-    "rating": 1725,
-    "at_games": 1769,
-    "world_rank_in_model": 59,
-    "gold": 0.0032,
-    "medal": 0.0297
+    "rating": 1650,
+    "at_games": 1762,
+    "world_rank_in_model": 87,
+    "gold": 0.0014,
+    "medal": 0.0154
    },
    {
     "pid": "79002",
@@ -2757,8 +2767,8 @@
     "rating": 1657,
     "at_games": 1769,
     "world_rank_in_model": 83,
-    "gold": 0.0035,
-    "medal": 0.0317
+    "gold": 0.0006,
+    "medal": 0.0066
    },
    {
     "pid": "77271",
@@ -2767,28 +2777,8 @@
     "rating": 1683,
     "at_games": 1761,
     "world_rank_in_model": 71,
-    "gold": 0.0032,
-    "medal": 0.0284
-   },
-   {
-    "pid": "70037",
-    "name": "TAKAHASHI Ammi",
-    "nat": "GBR",
-    "rating": 1689,
-    "at_games": 1733,
-    "world_rank_in_model": 68,
-    "gold": 0.0019,
-    "medal": 0.0206
-   },
-   {
-    "pid": "34085",
-    "name": "ALFARO Marcela",
-    "nat": "CHI",
-    "rating": 1740,
-    "at_games": 1732,
-    "world_rank_in_model": 54,
-    "gold": 0.002,
-    "medal": 0.0224
+    "gold": 0.0005,
+    "medal": 0.0057
    }
   ],
   "-63": [
@@ -2799,8 +2789,8 @@
     "rating": 2447,
     "at_games": 2439,
     "world_rank_in_model": 1,
-    "gold": 0.4275,
-    "medal": 0.7603
+    "gold": 0.403,
+    "medal": 0.6745
    },
    {
     "pid": "18836",
@@ -2809,18 +2799,8 @@
     "rating": 2129,
     "at_games": 2121,
     "world_rank_in_model": 6,
-    "gold": 0.0733,
-    "medal": 0.3081
-   },
-   {
-    "pid": "25334",
-    "name": "CYSIQUE Sarah Leonie",
-    "nat": "FRA",
-    "rating": 2147,
-    "at_games": 2105,
-    "world_rank_in_model": 5,
-    "gold": 0.0635,
-    "medal": 0.288
+    "gold": 0.0765,
+    "medal": 0.317
    },
    {
     "pid": "7725",
@@ -2829,8 +2809,8 @@
     "rating": 2176,
     "at_games": 2099,
     "world_rank_in_model": 3,
-    "gold": 0.0614,
-    "medal": 0.2789
+    "gold": 0.0643,
+    "medal": 0.2865
    },
    {
     "pid": "36771",
@@ -2839,8 +2819,8 @@
     "rating": 2020,
     "at_games": 2047,
     "world_rank_in_model": 13,
-    "gold": 0.0444,
-    "medal": 0.2192
+    "gold": 0.0446,
+    "medal": 0.2283
    },
    {
     "pid": "60920",
@@ -2849,8 +2829,8 @@
     "rating": 1953,
     "at_games": 2031,
     "world_rank_in_model": 19,
-    "gold": 0.0377,
-    "medal": 0.1972
+    "gold": 0.0404,
+    "medal": 0.2116
    },
    {
     "pid": "18530",
@@ -2859,18 +2839,8 @@
     "rating": 2051,
     "at_games": 2025,
     "world_rank_in_model": 10,
-    "gold": 0.0339,
-    "medal": 0.1895
-   },
-   {
-    "pid": "50020",
-    "name": "CAPANNI DIAS Thauany David",
-    "nat": "ITA",
-    "rating": 1978,
-    "at_games": 2022,
-    "world_rank_in_model": 16,
-    "gold": 0.0346,
-    "medal": 0.1894
+    "gold": 0.0352,
+    "medal": 0.1968
    },
    {
     "pid": "25493",
@@ -2879,18 +2849,18 @@
     "rating": 2060,
     "at_games": 2018,
     "world_rank_in_model": 9,
-    "gold": 0.0326,
-    "medal": 0.1808
+    "gold": 0.0367,
+    "medal": 0.1937
    },
    {
-    "pid": "64728",
-    "name": "SILVA Nauana",
-    "nat": "BRA",
-    "rating": 1950,
-    "at_games": 1994,
-    "world_rank_in_model": 21,
-    "gold": 0.0275,
-    "medal": 0.1588
+    "pid": "50020",
+    "name": "CAPANNI DIAS Thauany David",
+    "nat": "ITA",
+    "rating": 1978,
+    "at_games": 2022,
+    "world_rank_in_model": 16,
+    "gold": 0.036,
+    "medal": 0.1902
    },
    {
     "pid": "26182",
@@ -2899,28 +2869,8 @@
     "rating": 1980,
     "at_games": 1972,
     "world_rank_in_model": 15,
-    "gold": 0.0235,
-    "medal": 0.1417
-   },
-   {
-    "pid": "66009",
-    "name": "WOOD Sophie",
-    "nat": "GBR",
-    "rating": 1882,
-    "at_games": 1960,
-    "world_rank_in_model": 29,
-    "gold": 0.0206,
-    "medal": 0.1296
-   },
-   {
-    "pid": "29662",
-    "name": "CRISOSTOMO Joana",
-    "nat": "POR",
-    "rating": 1904,
-    "at_games": 1913,
-    "world_rank_in_model": 28,
-    "gold": 0.0132,
-    "medal": 0.095
+    "gold": 0.024,
+    "medal": 0.143
    },
    {
     "pid": "68116",
@@ -2929,8 +2879,28 @@
     "rating": 1833,
     "at_games": 1911,
     "world_rank_in_model": 37,
-    "gold": 0.0132,
-    "medal": 0.094
+    "gold": 0.0144,
+    "medal": 0.0984
+   },
+   {
+    "pid": "29662",
+    "name": "CRISOSTOMO Joana",
+    "nat": "POR",
+    "rating": 1904,
+    "at_games": 1913,
+    "world_rank_in_model": 28,
+    "gold": 0.0134,
+    "medal": 0.097
+   },
+   {
+    "pid": "2317",
+    "name": "AGBEGNENOU Clarisse",
+    "nat": "FRA",
+    "rating": 2107,
+    "at_games": 1961,
+    "world_rank_in_model": 8,
+    "gold": 0.0142,
+    "medal": 0.0964
    },
    {
     "pid": "18150",
@@ -2939,8 +2909,8 @@
     "rating": 1916,
     "at_games": 1908,
     "world_rank_in_model": 24,
-    "gold": 0.0124,
-    "medal": 0.0904
+    "gold": 0.0132,
+    "medal": 0.0951
    },
    {
     "pid": "19024",
@@ -2949,8 +2919,8 @@
     "rating": 1920,
     "at_games": 1895,
     "world_rank_in_model": 23,
-    "gold": 0.0115,
-    "medal": 0.0834
+    "gold": 0.0118,
+    "medal": 0.0851
    },
    {
     "pid": "80617",
@@ -2959,8 +2929,8 @@
     "rating": 1874,
     "at_games": 1883,
     "world_rank_in_model": 33,
-    "gold": 0.0099,
-    "medal": 0.0753
+    "gold": 0.0106,
+    "medal": 0.0773
    },
    {
     "pid": "40541",
@@ -2969,18 +2939,8 @@
     "rating": 1876,
     "at_games": 1868,
     "world_rank_in_model": 32,
-    "gold": 0.0085,
-    "medal": 0.0658
-   },
-   {
-    "pid": "61347",
-    "name": "BACKLUND Vilda",
-    "nat": "SWE",
-    "rating": 1779,
-    "at_games": 1857,
-    "world_rank_in_model": 41,
-    "gold": 0.008,
-    "medal": 0.0624
+    "gold": 0.0082,
+    "medal": 0.0689
    },
    {
     "pid": "22608",
@@ -2989,8 +2949,18 @@
     "rating": 1881,
     "at_games": 1856,
     "world_rank_in_model": 30,
-    "gold": 0.0071,
-    "medal": 0.06
+    "gold": 0.0062,
+    "medal": 0.05
+   },
+   {
+    "pid": "49431",
+    "name": "LI Jun",
+    "nat": "CHN",
+    "rating": 1782,
+    "at_games": 1808,
+    "world_rank_in_model": 40,
+    "gold": 0.0047,
+    "medal": 0.0468
    },
    {
     "pid": "43011",
@@ -3000,17 +2970,27 @@
     "at_games": 1813,
     "world_rank_in_model": 47,
     "gold": 0.0049,
-    "medal": 0.0426
+    "medal": 0.0461
    },
    {
-    "pid": "49431",
-    "name": "LI Jun",
-    "nat": "CHN",
-    "rating": 1782,
-    "at_games": 1808,
-    "world_rank_in_model": 40,
-    "gold": 0.0045,
-    "medal": 0.0406
+    "pid": "64728",
+    "name": "SILVA Nauana",
+    "nat": "BRA",
+    "rating": 1950,
+    "at_games": 1994,
+    "world_rank_in_model": 21,
+    "gold": 0.0069,
+    "medal": 0.041
+   },
+   {
+    "pid": "66009",
+    "name": "WOOD Sophie",
+    "nat": "GBR",
+    "rating": 1882,
+    "at_games": 1960,
+    "world_rank_in_model": 29,
+    "gold": 0.0066,
+    "medal": 0.041
    },
    {
     "pid": "39093",
@@ -3019,18 +2999,8 @@
     "rating": 1775,
     "at_games": 1801,
     "world_rank_in_model": 43,
-    "gold": 0.0041,
+    "gold": 0.0043,
     "medal": 0.0407
-   },
-   {
-    "pid": "44885",
-    "name": "TARKUS Merit",
-    "nat": "EST",
-    "rating": 1772,
-    "at_games": 1798,
-    "world_rank_in_model": 44,
-    "gold": 0.004,
-    "medal": 0.0376
    },
    {
     "pid": "63266",
@@ -3039,18 +3009,18 @@
     "rating": 1769,
     "at_games": 1796,
     "world_rank_in_model": 46,
-    "gold": 0.0046,
-    "medal": 0.0391
+    "gold": 0.0043,
+    "medal": 0.0386
    },
    {
-    "pid": "77475",
-    "name": "EDRIS Boushra",
-    "nat": "EGY",
-    "rating": 1681,
-    "at_games": 1794,
-    "world_rank_in_model": 73,
-    "gold": 0.0043,
-    "medal": 0.0389
+    "pid": "61347",
+    "name": "BACKLUND Vilda",
+    "nat": "SWE",
+    "rating": 1779,
+    "at_games": 1857,
+    "world_rank_in_model": 41,
+    "gold": 0.0042,
+    "medal": 0.0343
    },
    {
     "pid": "68516",
@@ -3059,8 +3029,28 @@
     "rating": 1758,
     "at_games": 1784,
     "world_rank_in_model": 54,
-    "gold": 0.0037,
-    "medal": 0.0351
+    "gold": 0.0035,
+    "medal": 0.0341
+   },
+   {
+    "pid": "44885",
+    "name": "TARKUS Merit",
+    "nat": "EST",
+    "rating": 1772,
+    "at_games": 1798,
+    "world_rank_in_model": 44,
+    "gold": 0.0027,
+    "medal": 0.0284
+   },
+   {
+    "pid": "76593",
+    "name": "KRAVCHUK Valeriia",
+    "nat": "UKR",
+    "rating": 1686,
+    "at_games": 1764,
+    "world_rank_in_model": 70,
+    "gold": 0.0025,
+    "medal": 0.0267
    },
    {
     "pid": "41787",
@@ -3070,30 +3060,20 @@
     "at_games": 1766,
     "world_rank_in_model": 39,
     "gold": 0.0026,
-    "medal": 0.0297
+    "medal": 0.0252
    },
    {
-    "pid": "76593",
-    "name": "KRAVCHUK Valeriia",
-    "nat": "UKR",
-    "rating": 1686,
-    "at_games": 1764,
-    "world_rank_in_model": 70,
-    "gold": 0.0029,
-    "medal": 0.028
+    "pid": "77475",
+    "name": "EDRIS Boushra",
+    "nat": "EGY",
+    "rating": 1681,
+    "at_games": 1794,
+    "world_rank_in_model": 73,
+    "gold": 0.0016,
+    "medal": 0.0158
    }
   ],
   "-70": [
-   {
-    "pid": "18049",
-    "name": "OZBAS Szofi",
-    "nat": "HUN",
-    "rating": 2299,
-    "at_games": 2308,
-    "world_rank_in_model": 1,
-    "gold": 0.252,
-    "medal": 0.614
-   },
    {
     "pid": "72416",
     "name": "ANDRIC Aleksandra",
@@ -3101,8 +3081,8 @@
     "rating": 2047,
     "at_games": 2177,
     "world_rank_in_model": 8,
-    "gold": 0.1191,
-    "medal": 0.411
+    "gold": 0.1198,
+    "medal": 0.379
    },
    {
     "pid": "21422",
@@ -3111,8 +3091,8 @@
     "rating": 2162,
     "at_games": 2137,
     "world_rank_in_model": 3,
-    "gold": 0.0923,
-    "medal": 0.352
+    "gold": 0.1068,
+    "medal": 0.3701
    },
    {
     "pid": "38009",
@@ -3121,8 +3101,8 @@
     "rating": 2176,
     "at_games": 2134,
     "world_rank_in_model": 2,
-    "gold": 0.0873,
-    "medal": 0.3409
+    "gold": 0.1046,
+    "medal": 0.362
    },
    {
     "pid": "64728",
@@ -3131,18 +3111,18 @@
     "rating": 2087,
     "at_games": 2131,
     "world_rank_in_model": 4,
-    "gold": 0.0841,
-    "medal": 0.3403
+    "gold": 0.1005,
+    "medal": 0.3499
    },
    {
-    "pid": "64099",
-    "name": "AUCHECORNE Melkia",
-    "nat": "FRA",
-    "rating": 2067,
-    "at_games": 2128,
-    "world_rank_in_model": 7,
-    "gold": 0.0856,
-    "medal": 0.3377
+    "pid": "18049",
+    "name": "OZBAS Szofi",
+    "nat": "HUN",
+    "rating": 2299,
+    "at_games": 2308,
+    "world_rank_in_model": 1,
+    "gold": 0.1499,
+    "medal": 0.3467
    },
    {
     "pid": "51204",
@@ -3151,8 +3131,8 @@
     "rating": 2081,
     "at_games": 2107,
     "world_rank_in_model": 5,
-    "gold": 0.073,
-    "medal": 0.3073
+    "gold": 0.0836,
+    "medal": 0.3129
    },
    {
     "pid": "50717",
@@ -3161,8 +3141,8 @@
     "rating": 1989,
     "at_games": 2049,
     "world_rank_in_model": 12,
-    "gold": 0.0474,
-    "medal": 0.2283
+    "gold": 0.0572,
+    "medal": 0.2421
    },
    {
     "pid": "59776",
@@ -3171,8 +3151,18 @@
     "rating": 1939,
     "at_games": 2017,
     "world_rank_in_model": 15,
-    "gold": 0.0392,
-    "medal": 0.1961
+    "gold": 0.0444,
+    "medal": 0.2079
+   },
+   {
+    "pid": "64099",
+    "name": "AUCHECORNE Melkia",
+    "nat": "FRA",
+    "rating": 2067,
+    "at_games": 2128,
+    "world_rank_in_model": 7,
+    "gold": 0.0487,
+    "medal": 0.1734
    },
    {
     "pid": "20102",
@@ -3181,18 +3171,8 @@
     "rating": 2079,
     "at_games": 1968,
     "world_rank_in_model": 6,
-    "gold": 0.0239,
-    "medal": 0.1401
-   },
-   {
-    "pid": "21512",
-    "name": "WILLEMS Gabriella",
-    "nat": "BEL",
-    "rating": 1980,
-    "at_games": 1921,
-    "world_rank_in_model": 13,
-    "gold": 0.0168,
-    "medal": 0.1053
+    "gold": 0.0299,
+    "medal": 0.1636
    },
    {
     "pid": "13682",
@@ -3201,8 +3181,8 @@
     "rating": 1964,
     "at_games": 1904,
     "world_rank_in_model": 14,
-    "gold": 0.014,
-    "medal": 0.0941
+    "gold": 0.018,
+    "medal": 0.1129
    },
    {
     "pid": "29418",
@@ -3211,8 +3191,8 @@
     "rating": 1852,
     "at_games": 1861,
     "world_rank_in_model": 24,
-    "gold": 0.0088,
-    "medal": 0.0689
+    "gold": 0.0132,
+    "medal": 0.0826
    },
    {
     "pid": "94265",
@@ -3221,8 +3201,8 @@
     "rating": 1800,
     "at_games": 1861,
     "world_rank_in_model": 31,
-    "gold": 0.0092,
-    "medal": 0.0677
+    "gold": 0.0126,
+    "medal": 0.0822
    },
    {
     "pid": "3539",
@@ -3231,18 +3211,8 @@
     "rating": 1917,
     "at_games": 1823,
     "world_rank_in_model": 17,
-    "gold": 0.0061,
-    "medal": 0.0511
-   },
-   {
-    "pid": "102181",
-    "name": "GLUHOVSKA Nikola",
-    "nat": "LAT",
-    "rating": 1806,
-    "at_games": 1806,
-    "world_rank_in_model": 28,
-    "gold": 0.0056,
-    "medal": 0.044
+    "gold": 0.0079,
+    "medal": 0.0623
    },
    {
     "pid": "26366",
@@ -3251,8 +3221,8 @@
     "rating": 1814,
     "at_games": 1806,
     "world_rank_in_model": 27,
-    "gold": 0.0054,
-    "medal": 0.0425
+    "gold": 0.0071,
+    "medal": 0.0544
    },
    {
     "pid": "7672",
@@ -3261,18 +3231,8 @@
     "rating": 1898,
     "at_games": 1804,
     "world_rank_in_model": 19,
-    "gold": 0.0051,
-    "medal": 0.044
-   },
-   {
-    "pid": "52323",
-    "name": "DEVALL Holly",
-    "nat": "GBR",
-    "rating": 1739,
-    "at_games": 1799,
-    "world_rank_in_model": 50,
-    "gold": 0.0052,
-    "medal": 0.0415
+    "gold": 0.0069,
+    "medal": 0.0541
    },
    {
     "pid": "14582",
@@ -3281,18 +3241,8 @@
     "rating": 1887,
     "at_games": 1793,
     "world_rank_in_model": 21,
-    "gold": 0.0048,
-    "medal": 0.0393
-   },
-   {
-    "pid": "67033",
-    "name": "ORUC Sinem",
-    "nat": "TUR",
-    "rating": 1672,
-    "at_games": 1784,
-    "world_rank_in_model": 65,
-    "gold": 0.0037,
-    "medal": 0.0356
+    "gold": 0.0063,
+    "medal": 0.0489
    },
    {
     "pid": "61379",
@@ -3301,8 +3251,18 @@
     "rating": 1721,
     "at_games": 1782,
     "world_rank_in_model": 53,
-    "gold": 0.0041,
-    "medal": 0.036
+    "gold": 0.0047,
+    "medal": 0.0428
+   },
+   {
+    "pid": "102181",
+    "name": "GLUHOVSKA Nikola",
+    "nat": "LAT",
+    "rating": 1806,
+    "at_games": 1806,
+    "world_rank_in_model": 28,
+    "gold": 0.0048,
+    "medal": 0.0399
    },
    {
     "pid": "64309",
@@ -3311,8 +3271,8 @@
     "rating": 1689,
     "at_games": 1767,
     "world_rank_in_model": 62,
-    "gold": 0.0041,
-    "medal": 0.032
+    "gold": 0.0045,
+    "medal": 0.0387
    },
    {
     "pid": "29455",
@@ -3321,8 +3281,98 @@
     "rating": 1770,
     "at_games": 1762,
     "world_rank_in_model": 35,
+    "gold": 0.004,
+    "medal": 0.0366
+   },
+   {
+    "pid": "21512",
+    "name": "WILLEMS Gabriella",
+    "nat": "BEL",
+    "rating": 1980,
+    "at_games": 1921,
+    "world_rank_in_model": 13,
+    "gold": 0.0055,
+    "medal": 0.0314
+   },
+   {
+    "pid": "56190",
+    "name": "RASOANAIVO RAZAFY Aina Laura",
+    "nat": "MAD",
+    "rating": 1660,
+    "at_games": 1721,
+    "world_rank_in_model": 67,
+    "gold": 0.0027,
+    "medal": 0.0275
+   },
+   {
+    "pid": "59192",
+    "name": "MOSCALU Serafima",
+    "nat": "ROU",
+    "rating": 1743,
+    "at_games": 1717,
+    "world_rank_in_model": 44,
+    "gold": 0.0024,
+    "medal": 0.0262
+   },
+   {
+    "pid": "67033",
+    "name": "ORUC Sinem",
+    "nat": "TUR",
+    "rating": 1672,
+    "at_games": 1784,
+    "world_rank_in_model": 65,
     "gold": 0.0033,
-    "medal": 0.0303
+    "medal": 0.0248
+   },
+   {
+    "pid": "40830",
+    "name": "MUN Song Hui",
+    "nat": "PRK",
+    "rating": 1717,
+    "at_games": 1743,
+    "world_rank_in_model": 54,
+    "gold": 0.0027,
+    "medal": 0.0242
+   },
+   {
+    "pid": "52323",
+    "name": "DEVALL Holly",
+    "nat": "GBR",
+    "rating": 1739,
+    "at_games": 1799,
+    "world_rank_in_model": 50,
+    "gold": 0.0029,
+    "medal": 0.0217
+   },
+   {
+    "pid": "51017",
+    "name": "GULBANI Nino",
+    "nat": "GEO",
+    "rating": 1630,
+    "at_games": 1691,
+    "world_rank_in_model": 75,
+    "gold": 0.0019,
+    "medal": 0.0156
+   },
+   {
+    "pid": "70705",
+    "name": "SYERINA ",
+    "nat": "INA",
+    "rating": 1734,
+    "at_games": 1744,
+    "world_rank_in_model": 51,
+    "gold": 0.0007,
+    "medal": 0.0071
+   },
+   {
+    "pid": "4225",
+    "name": "PEREZ Maria",
+    "nat": "PUR",
+    "rating": 1895,
+    "at_games": 1723,
+    "world_rank_in_model": 20,
+    "gold": 0.0001,
+    "medal": 0.0023
    }
   ],
   "-78": [
@@ -3333,18 +3383,8 @@
     "rating": 2264,
     "at_games": 2324,
     "world_rank_in_model": 2,
-    "gold": 0.2514,
-    "medal": 0.6427
-   },
-   {
-    "pid": "18524",
-    "name": "BELLANDI Alice",
-    "nat": "ITA",
-    "rating": 2349,
-    "at_games": 2307,
-    "world_rank_in_model": 1,
-    "gold": 0.2315,
-    "medal": 0.617
+    "gold": 0.2464,
+    "medal": 0.5563
    },
    {
     "pid": "75212",
@@ -3353,8 +3393,8 @@
     "rating": 2170,
     "at_games": 2214,
     "world_rank_in_model": 3,
-    "gold": 0.1372,
-    "medal": 0.4737
+    "gold": 0.1477,
+    "medal": 0.4544
    },
    {
     "pid": "42127",
@@ -3363,8 +3403,18 @@
     "rating": 2131,
     "at_games": 2157,
     "world_rank_in_model": 5,
-    "gold": 0.092,
-    "medal": 0.3801
+    "gold": 0.1068,
+    "medal": 0.3798
+   },
+   {
+    "pid": "18524",
+    "name": "BELLANDI Alice",
+    "nat": "ITA",
+    "rating": 2349,
+    "at_games": 2307,
+    "world_rank_in_model": 1,
+    "gold": 0.124,
+    "medal": 0.3182
    },
    {
     "pid": "21235",
@@ -3373,18 +3423,8 @@
     "rating": 2072,
     "at_games": 2047,
     "world_rank_in_model": 7,
-    "gold": 0.0431,
-    "medal": 0.2319
-   },
-   {
-    "pid": "67034",
-    "name": "GULENAY Tuana",
-    "nat": "TUR",
-    "rating": 1933,
-    "at_games": 2046,
-    "world_rank_in_model": 17,
-    "gold": 0.0411,
-    "medal": 0.2238
+    "gold": 0.0499,
+    "medal": 0.2457
    },
    {
     "pid": "43301",
@@ -3393,18 +3433,18 @@
     "rating": 2016,
     "at_games": 2025,
     "world_rank_in_model": 9,
-    "gold": 0.0359,
-    "medal": 0.2031
+    "gold": 0.0434,
+    "medal": 0.2202
    },
    {
-    "pid": "67131",
-    "name": "DZIDIC Korina",
-    "nat": "BIH",
-    "rating": 1863,
-    "at_games": 1975,
-    "world_rank_in_model": 24,
-    "gold": 0.0234,
-    "medal": 0.1513
+    "pid": "67034",
+    "name": "GULENAY Tuana",
+    "nat": "TUR",
+    "rating": 1933,
+    "at_games": 2046,
+    "world_rank_in_model": 17,
+    "gold": 0.0452,
+    "medal": 0.2145
    },
    {
     "pid": "45812",
@@ -3413,8 +3453,8 @@
     "rating": 1918,
     "at_games": 1961,
     "world_rank_in_model": 20,
-    "gold": 0.0199,
-    "medal": 0.1369
+    "gold": 0.0251,
+    "medal": 0.1515
    },
    {
     "pid": "36876",
@@ -3423,8 +3463,8 @@
     "rating": 1935,
     "at_games": 1945,
     "world_rank_in_model": 16,
-    "gold": 0.0175,
-    "medal": 0.1196
+    "gold": 0.0232,
+    "medal": 0.141
    },
    {
     "pid": "44971",
@@ -3433,18 +3473,8 @@
     "rating": 1918,
     "at_games": 1944,
     "world_rank_in_model": 19,
-    "gold": 0.0181,
-    "medal": 0.1231
-   },
-   {
-    "pid": "12074",
-    "name": "RODRIGUEZ Elvismar",
-    "nat": "VEN",
-    "rating": 2003,
-    "at_games": 1943,
-    "world_rank_in_model": 12,
-    "gold": 0.0185,
-    "medal": 0.1202
+    "gold": 0.0218,
+    "medal": 0.1367
    },
    {
     "pid": "43799",
@@ -3453,8 +3483,18 @@
     "rating": 1886,
     "at_games": 1930,
     "world_rank_in_model": 22,
-    "gold": 0.0161,
-    "medal": 0.1104
+    "gold": 0.0182,
+    "medal": 0.1211
+   },
+   {
+    "pid": "12074",
+    "name": "RODRIGUEZ Elvismar",
+    "nat": "VEN",
+    "rating": 2003,
+    "at_games": 1943,
+    "world_rank_in_model": 12,
+    "gold": 0.0187,
+    "medal": 0.1202
    },
    {
     "pid": "50191",
@@ -3463,8 +3503,8 @@
     "rating": 1847,
     "at_games": 1908,
     "world_rank_in_model": 28,
-    "gold": 0.0133,
-    "medal": 0.0969
+    "gold": 0.0137,
+    "medal": 0.0959
    },
    {
     "pid": "55301",
@@ -3473,8 +3513,8 @@
     "rating": 1823,
     "at_games": 1884,
     "world_rank_in_model": 32,
-    "gold": 0.0101,
-    "medal": 0.08
+    "gold": 0.0119,
+    "medal": 0.0881
    },
    {
     "pid": "39826",
@@ -3483,8 +3523,8 @@
     "rating": 1900,
     "at_games": 1858,
     "world_rank_in_model": 21,
-    "gold": 0.0081,
-    "medal": 0.0686
+    "gold": 0.0095,
+    "medal": 0.0748
    },
    {
     "pid": "20209",
@@ -3493,8 +3533,18 @@
     "rating": 1830,
     "at_games": 1822,
     "world_rank_in_model": 29,
-    "gold": 0.0059,
-    "medal": 0.0534
+    "gold": 0.0074,
+    "medal": 0.0613
+   },
+   {
+    "pid": "67131",
+    "name": "DZIDIC Korina",
+    "nat": "BIH",
+    "rating": 1863,
+    "at_games": 1975,
+    "world_rank_in_model": 24,
+    "gold": 0.01,
+    "medal": 0.0573
    },
    {
     "pid": "45474",
@@ -3503,8 +3553,8 @@
     "rating": 1783,
     "at_games": 1809,
     "world_rank_in_model": 35,
-    "gold": 0.0052,
-    "medal": 0.0483
+    "gold": 0.0064,
+    "medal": 0.054
    },
    {
     "pid": "20993",
@@ -3513,28 +3563,8 @@
     "rating": 1862,
     "at_games": 1768,
     "world_rank_in_model": 25,
-    "gold": 0.0034,
-    "medal": 0.0329
-   },
-   {
-    "pid": "56463",
-    "name": "AGUEB Arij",
-    "nat": "TUN",
-    "rating": 1692,
-    "at_games": 1753,
-    "world_rank_in_model": 51,
-    "gold": 0.0028,
-    "medal": 0.0275
-   },
-   {
-    "pid": "101722",
-    "name": "CRAMER Laonna",
-    "nat": "USA",
-    "rating": 1753,
-    "at_games": 1753,
-    "world_rank_in_model": 41,
-    "gold": 0.0027,
-    "medal": 0.0282
+    "gold": 0.0039,
+    "medal": 0.0384
    },
    {
     "pid": "19026",
@@ -3543,8 +3573,98 @@
     "rating": 1759,
     "at_games": 1751,
     "world_rank_in_model": 39,
-    "gold": 0.0027,
-    "medal": 0.0303
+    "gold": 0.0031,
+    "medal": 0.0332
+   },
+   {
+    "pid": "56463",
+    "name": "AGUEB Arij",
+    "nat": "TUN",
+    "rating": 1692,
+    "at_games": 1753,
+    "world_rank_in_model": 51,
+    "gold": 0.0029,
+    "medal": 0.0288
+   },
+   {
+    "pid": "58694",
+    "name": "DJENGUE MOUNE Georgika Wesly",
+    "nat": "CMR",
+    "rating": 1751,
+    "at_games": 1726,
+    "world_rank_in_model": 42,
+    "gold": 0.0022,
+    "medal": 0.0248
+   },
+   {
+    "pid": "18128",
+    "name": "WROBLEWSKA Eliza",
+    "nat": "POL",
+    "rating": 1730,
+    "at_games": 1705,
+    "world_rank_in_model": 46,
+    "gold": 0.0021,
+    "medal": 0.0224
+   },
+   {
+    "pid": "67778",
+    "name": "KUCHIMOVA Marjona",
+    "nat": "UZB",
+    "rating": 1614,
+    "at_games": 1709,
+    "world_rank_in_model": 70,
+    "gold": 0.0016,
+    "medal": 0.0182
+   },
+   {
+    "pid": "101722",
+    "name": "CRAMER Laonna",
+    "nat": "USA",
+    "rating": 1753,
+    "at_games": 1753,
+    "world_rank_in_model": 41,
+    "gold": 0.0017,
+    "medal": 0.0176
+   },
+   {
+    "pid": "63615",
+    "name": "RYLKEVICH Slaviana",
+    "nat": "BLR",
+    "rating": 1619,
+    "at_games": 1697,
+    "world_rank_in_model": 66,
+    "gold": 0.0016,
+    "medal": 0.0159
+   },
+   {
+    "pid": "64389",
+    "name": "KRAPU Emma",
+    "nat": "FIN",
+    "rating": 1609,
+    "at_games": 1670,
+    "world_rank_in_model": 72,
+    "gold": 0.0014,
+    "medal": 0.0149
+   },
+   {
+    "pid": "38420",
+    "name": "SWAN Maria",
+    "nat": "AUS",
+    "rating": 1640,
+    "at_games": 1666,
+    "world_rank_in_model": 59,
+    "gold": 0.001,
+    "medal": 0.0146
+   },
+   {
+    "pid": "44331",
+    "name": "COLON Sairy",
+    "nat": "PUR",
+    "rating": 1626,
+    "at_games": 1669,
+    "world_rank_in_model": 63,
+    "gold": 0.0009,
+    "medal": 0.0112
    }
   ],
   "+78": [
@@ -3555,8 +3675,8 @@
     "rating": 2131,
     "at_games": 2244,
     "world_rank_in_model": 1,
-    "gold": 0.2838,
-    "medal": 0.6532
+    "gold": 0.2651,
+    "medal": 0.598
    },
    {
     "pid": "64072",
@@ -3565,8 +3685,8 @@
     "rating": 2084,
     "at_games": 2179,
     "world_rank_in_model": 2,
-    "gold": 0.2003,
-    "medal": 0.5556
+    "gold": 0.196,
+    "medal": 0.524
    },
    {
     "pid": "56234",
@@ -3575,8 +3695,8 @@
     "rating": 2002,
     "at_games": 2045,
     "world_rank_in_model": 7,
-    "gold": 0.0871,
-    "medal": 0.3518
+    "gold": 0.0895,
+    "medal": 0.3473
    },
    {
     "pid": "66539",
@@ -3585,28 +3705,8 @@
     "rating": 1882,
     "at_games": 1995,
     "world_rank_in_model": 16,
-    "gold": 0.0635,
-    "medal": 0.2804
-   },
-   {
-    "pid": "86246",
-    "name": "NIU Xinran",
-    "nat": "CHN",
-    "rating": 1903,
-    "at_games": 1964,
-    "world_rank_in_model": 14,
-    "gold": 0.0519,
-    "medal": 0.2455
-   },
-   {
-    "pid": "69719",
-    "name": "SOARES Ana",
-    "nat": "BRA",
-    "rating": 1851,
-    "at_games": 1964,
-    "world_rank_in_model": 17,
-    "gold": 0.0495,
-    "medal": 0.2381
+    "gold": 0.059,
+    "medal": 0.2665
    },
    {
     "pid": "19039",
@@ -3615,8 +3715,28 @@
     "rating": 1948,
     "at_games": 1940,
     "world_rank_in_model": 10,
-    "gold": 0.0417,
-    "medal": 0.2118
+    "gold": 0.0384,
+    "medal": 0.2014
+   },
+   {
+    "pid": "86246",
+    "name": "NIU Xinran",
+    "nat": "CHN",
+    "rating": 1903,
+    "at_games": 1964,
+    "world_rank_in_model": 14,
+    "gold": 0.0412,
+    "medal": 0.1971
+   },
+   {
+    "pid": "69719",
+    "name": "SOARES Ana",
+    "nat": "BRA",
+    "rating": 1851,
+    "at_games": 1964,
+    "world_rank_in_model": 17,
+    "gold": 0.0392,
+    "medal": 0.1875
    },
    {
     "pid": "68156",
@@ -3625,8 +3745,8 @@
     "rating": 1825,
     "at_games": 1920,
     "world_rank_in_model": 22,
-    "gold": 0.033,
-    "medal": 0.187
+    "gold": 0.0324,
+    "medal": 0.1802
    },
    {
     "pid": "13713",
@@ -3635,8 +3755,8 @@
     "rating": 1945,
     "at_games": 1902,
     "world_rank_in_model": 11,
-    "gold": 0.0303,
-    "medal": 0.1694
+    "gold": 0.0293,
+    "medal": 0.1618
    },
    {
     "pid": "59731",
@@ -3645,8 +3765,8 @@
     "rating": 1843,
     "at_games": 1886,
     "world_rank_in_model": 20,
-    "gold": 0.028,
-    "medal": 0.1575
+    "gold": 0.0241,
+    "medal": 0.1464
    },
    {
     "pid": "41951",
@@ -3655,8 +3775,8 @@
     "rating": 1847,
     "at_games": 1874,
     "world_rank_in_model": 18,
-    "gold": 0.0232,
-    "medal": 0.1409
+    "gold": 0.0231,
+    "medal": 0.1359
    },
    {
     "pid": "82489",
@@ -3665,8 +3785,8 @@
     "rating": 1728,
     "at_games": 1858,
     "world_rank_in_model": 34,
-    "gold": 0.0198,
-    "medal": 0.1273
+    "gold": 0.0162,
+    "medal": 0.1004
    },
    {
     "pid": "50768",
@@ -3675,28 +3795,8 @@
     "rating": 1761,
     "at_games": 1822,
     "world_rank_in_model": 29,
-    "gold": 0.0159,
-    "medal": 0.0995
-   },
-   {
-    "pid": "79346",
-    "name": "TEVENINO Teipoteani",
-    "nat": "PYF",
-    "rating": 1780,
-    "at_games": 1789,
-    "world_rank_in_model": 26,
-    "gold": 0.011,
-    "medal": 0.0804
-   },
-   {
-    "pid": "29374",
-    "name": "KAMPS Marit",
-    "nat": "NED",
-    "rating": 1773,
-    "at_games": 1783,
-    "world_rank_in_model": 27,
-    "gold": 0.0108,
-    "medal": 0.0759
+    "gold": 0.0133,
+    "medal": 0.0935
    },
    {
     "pid": "36082",
@@ -3705,8 +3805,8 @@
     "rating": 1747,
     "at_games": 1756,
     "world_rank_in_model": 32,
-    "gold": 0.0084,
-    "medal": 0.0614
+    "gold": 0.0067,
+    "medal": 0.0566
    },
    {
     "pid": "70351",
@@ -3715,8 +3815,8 @@
     "rating": 1675,
     "at_games": 1753,
     "world_rank_in_model": 38,
-    "gold": 0.0083,
-    "medal": 0.0604
+    "gold": 0.0065,
+    "medal": 0.0539
    },
    {
     "pid": "41132",
@@ -3725,8 +3825,8 @@
     "rating": 1709,
     "at_games": 1736,
     "world_rank_in_model": 36,
-    "gold": 0.0065,
-    "medal": 0.0527
+    "gold": 0.0057,
+    "medal": 0.0536
    },
    {
     "pid": "16065",
@@ -3735,8 +3835,8 @@
     "rating": 1787,
     "at_games": 1728,
     "world_rank_in_model": 24,
-    "gold": 0.0058,
-    "medal": 0.0487
+    "gold": 0.0059,
+    "medal": 0.0498
    },
    {
     "pid": "36901",
@@ -3745,18 +3845,8 @@
     "rating": 1696,
     "at_games": 1723,
     "world_rank_in_model": 37,
-    "gold": 0.0052,
-    "medal": 0.0472
-   },
-   {
-    "pid": "92233",
-    "name": "XU Shi-Yu",
-    "nat": "TPE",
-    "rating": 1577,
-    "at_games": 1689,
-    "world_rank_in_model": 62,
-    "gold": 0.0037,
-    "medal": 0.0365
+    "gold": 0.0042,
+    "medal": 0.039
    },
    {
     "pid": "31371",
@@ -3765,18 +3855,8 @@
     "rating": 1652,
     "at_games": 1661,
     "world_rank_in_model": 44,
-    "gold": 0.0034,
-    "medal": 0.0303
-   },
-   {
-    "pid": "93666",
-    "name": "FRAPPIER Jahnelle",
-    "nat": "MRI",
-    "rating": 1651,
-    "at_games": 1651,
-    "world_rank_in_model": 45,
-    "gold": 0.0027,
-    "medal": 0.0246
+    "gold": 0.0028,
+    "medal": 0.0251
    },
    {
     "pid": "51081",
@@ -3785,18 +3865,18 @@
     "rating": 1598,
     "at_games": 1642,
     "world_rank_in_model": 56,
-    "gold": 0.0024,
-    "medal": 0.0239
+    "gold": 0.002,
+    "medal": 0.0244
    },
    {
-    "pid": "71727",
-    "name": "ENKHBAYAR Enkhzul",
-    "nat": "MGL",
-    "rating": 1581,
-    "at_games": 1625,
-    "world_rank_in_model": 60,
-    "gold": 0.0019,
-    "medal": 0.0198
+    "pid": "92233",
+    "name": "XU Shi-Yu",
+    "nat": "TPE",
+    "rating": 1577,
+    "at_games": 1689,
+    "world_rank_in_model": 62,
+    "gold": 0.0023,
+    "medal": 0.0216
    },
    {
     "pid": "85243",
@@ -3805,14 +3885,54 @@
     "rating": 1544,
     "at_games": 1622,
     "world_rank_in_model": 73,
+    "gold": 0.0016,
+    "medal": 0.0195
+   },
+   {
+    "pid": "29374",
+    "name": "KAMPS Marit",
+    "nat": "NED",
+    "rating": 1773,
+    "at_games": 1783,
+    "world_rank_in_model": 27,
     "gold": 0.0019,
-    "medal": 0.0199
+    "medal": 0.0154
+   },
+   {
+    "pid": "71727",
+    "name": "ENKHBAYAR Enkhzul",
+    "nat": "MGL",
+    "rating": 1581,
+    "at_games": 1625,
+    "world_rank_in_model": 60,
+    "gold": 0.0008,
+    "medal": 0.0113
+   },
+   {
+    "pid": "79346",
+    "name": "TEVENINO Teipoteani",
+    "nat": "PYF",
+    "rating": 1780,
+    "at_games": 1789,
+    "world_rank_in_model": 26,
+    "gold": 0.0011,
+    "medal": 0.0084
+   },
+   {
+    "pid": "93666",
+    "name": "FRAPPIER Jahnelle",
+    "nat": "MRI",
+    "rating": 1651,
+    "at_games": 1651,
+    "world_rank_in_model": 45,
+    "gold": 0.0003,
+    "medal": 0.0037
    }
   ]
  },
  "israel": {
-  "expected_medals": 0.87,
-  "at_least_one": 0.629,
+  "expected_medals": 0.89,
+  "at_least_one": 0.633,
   "athletes": [
    {
     "weight": "-60",
@@ -3823,8 +3943,8 @@
     "fights": 48,
     "last": "2026-12-18",
     "israel_no1": true,
-    "gold": 0.092,
-    "medal": 0.34
+    "gold": 0.086,
+    "medal": 0.317
    },
    {
     "weight": "-52",
@@ -3835,8 +3955,8 @@
     "fights": 224,
     "last": "2026-12-18",
     "israel_no1": true,
-    "gold": 0.003,
-    "medal": 0.036
+    "gold": 0.004,
+    "medal": 0.046
    },
    {
     "weight": "-57",
@@ -3848,7 +3968,7 @@
     "last": "2026-12-18",
     "israel_no1": true,
     "gold": 0.004,
-    "medal": 0.036
+    "medal": 0.039
    },
    {
     "weight": "-63",
@@ -3859,8 +3979,8 @@
     "fights": 59,
     "last": "2026-12-18",
     "israel_no1": true,
-    "gold": 0.038,
-    "medal": 0.197
+    "gold": 0.04,
+    "medal": 0.212
    },
    {
     "weight": "-63",
@@ -3871,8 +3991,8 @@
     "fights": 186,
     "last": "2026-04-16",
     "israel_no1": false,
-    "gold": 0.009,
-    "medal": 0.077
+    "gold": 0.005,
+    "medal": 0.034
    },
    {
     "weight": "-70",
@@ -3883,8 +4003,8 @@
     "fights": 111,
     "last": "2026-12-18",
     "israel_no1": true,
-    "gold": 0.005,
-    "medal": 0.043
+    "gold": 0.007,
+    "medal": 0.054
    },
    {
     "weight": "-78",
@@ -3895,8 +4015,8 @@
     "fights": 152,
     "last": "2026-12-18",
     "israel_no1": true,
-    "gold": 0.006,
-    "medal": 0.053
+    "gold": 0.007,
+    "medal": 0.061
    },
    {
     "weight": "+78",
@@ -3907,8 +4027,8 @@
     "fights": 188,
     "last": "2026-12-18",
     "israel_no1": true,
-    "gold": 0.03,
-    "medal": 0.169
+    "gold": 0.029,
+    "medal": 0.162
    },
    {
     "weight": "+78",
@@ -3919,8 +4039,8 @@
     "fights": 57,
     "last": "2026-08-28",
     "israel_no1": false,
-    "gold": 0.021,
-    "medal": 0.13
+    "gold": 0.016,
+    "medal": 0.095
    }
   ]
  }

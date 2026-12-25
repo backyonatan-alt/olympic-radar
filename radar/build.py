@@ -444,7 +444,7 @@ GOAL = 8               # medals at Los Angeles, the Olympic Committee's strategi
 
 def counts():
     """The chance of exactly 0, 1, 2... medals: every medal chance on the radar is its own coin, thrown together."""
-    ps = [j['medal'] for j in D['judoka'] if j['no1']] + ([N['me']['medal']] if N else [])
+    ps = D['now']['ps'] + ([N['me']['medal']] if N else [])
     if F: ps += [F['me']['medal'], max(0, F['now']['exp'] - F['me']['medal'])]          # Dolgopyat, and the other Israelis on floor together
     if W: ps += [W['w'], W['m']]
     for X in (G, K):
@@ -921,6 +921,8 @@ def judoka(L, j):
         note += f'<p class="gap">{T["gap_low"].format(o=j["wrl"], m=j["frank"], l=len(last) - w10, n=len(last))}</p>'
     elif j['wrl'] and j['frank'] <= 12 and j['wrl'] >= j['frank'] + 8 and w10 >= 6:
         note += f'<p class="gap">{T["gap_high"].format(o=j["wrl"], m=j["frank"], w=w10, n=len(last))}</p>'
+    if j['no1'] and j.get('go'):
+        note += f'<p class="note">{T["j_go"].format(p=pct(j["go"]))}</p>'
     if j.get('age') and abs(j['age_pts']) >= 5:
         note += f'<p class="note">{T["j_age_up" if j["age_pts"] > 0 else "j_age_down"].format(a=j["age"], n=abs(j["age_pts"]))}</p>'
     body = f'''<p class="kick"><a href="{P.href('w/' + wslug(j['w']) + '/')}">{P.weight(j['w'])}</a> · {P.rank(j)}</p>

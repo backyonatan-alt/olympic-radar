@@ -3,21 +3,23 @@ import random
 from elo import p_win
 
 
-def simulate(field, n=20000, seed=1, sigma=0.0, walk=0.0, seed_sd=None):
+def simulate(field, n=20000, seed=1, sigma=0.0, walk=0.0, seed_sd=None, size=None):
     """field: list of (pid, rating). Returns {pid: [p_gold, p_silver, p_bronze, p_medal]}.
     sigma: each judoka's rating gets a fresh random shift (normal, this many points) in every simulated
     Games, for how much form can move before the day. Seeding stays on the plain ratings.
     walk: a second shift, how far a rating drifts until the Games. seed_sd: when set, the top eight are drawn anew in
-    every run from the drifted ratings plus this much noise, because the official ranking that sets the seeds is not the rating."""
+    every run from the drifted ratings plus this much noise, because the official ranking that sets the seeds is not the rating.
+    size: when set, field is (pid, rating, chance to go, country), best first, and every run draws who is there: one per country,
+    this many at most (attend.py)."""
     rng = random.Random(seed)
-    N = len(field)
+    N = size or len(field); everyone = field
     S = 8
     while S < N:
         S *= 2
     q = S // 4
     ranked = sorted(field, key=lambda x: -x[1])
     seeds, rest = ranked[:8], ranked[8:]
-    out = {pid: [0, 0, 0] for pid, _ in field}
+    out = {x[0]: [0, 0, 0] for x in field}
 
     form = {}
 
@@ -39,6 +41,13 @@ def simulate(field, n=20000, seed=1, sigma=0.0, walk=0.0, seed_sd=None):
         return slots[0], lost_final
 
     for _ in range(n):
+        if size:
+            field, there = [], set(); form.clear()
+            for pid, r, go, nat in everyone:
+                if nat not in there and rng.random() < go:
+                    there.add(nat); field.append((pid, r))
+                    if len(field) == N: break
+            ranked = sorted(field, key=lambda x: -x[1]); seeds, rest = ranked[:8], ranked[8:]
         for pid, _r in field:
             form[pid] = rng.gauss(0, sigma) if sigma else 0.0
         if walk or seed_sd is not None:

@@ -26,3 +26,7 @@ The cloud workspace needs the "data-stories hub data" environment to reach data.
 ## Mixed team
 
 `team.py` (model and backtest) and `team_data.py` (writes `radar/team.json`, page `/judo/team/`). Six places per country filled from the individual ratings, first to four wins, 16 teams. `team_matches.csv` and `team_medals.csv` hold all 11 mixed team events at the Worlds and Olympics since 2017, from Wikipedia: the IJF API has no team results. Brier 19 months ahead 0.111, equal chance 0.186. The odds count inside judo.
+
+## Who gets there (25 Dec 2026)
+`attend.py`: in every simulated Games each judoka goes with a chance, by place in the weight, months since the last fight and whether a compatriot is rated higher. One per country. `attendtest.py` fits it on all Worlds and Olympics since 2014, by days left, and tests it 19 months ahead on events the fit has not seen: Brier for each country's best 0.0244 to 0.0229, better in 11 of 11 events since 2017; Tokyo and Paris 0.0250 to 0.0237. Of those the old way gave 50% or more before Tokyo and Paris (65% on average) 47% won a medal, and 63% were there. At the Worlds the favourites are still rated too high, more of them skip it.
+Tested the same day and left out: a long break as a weaker or less certain judoka (no gain), age in the chance to go (no gain once the other three are in). Age in the ratings passed the same out-of-sample test: better in 12 of 12 events since 2016.

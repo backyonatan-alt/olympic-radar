@@ -43,9 +43,9 @@ def walk(on, games=LA):
     return math.sqrt(DRIFT * max(0, (games - on).days))
 
 
-def play(field, sims, on, games=LA, seed=7):
-    """field: (pid, projected rating). The simulated Games, as seen from the day `on`."""
-    return simulate(field, sims, seed=seed, sigma=FORM, walk=walk(on, games), seed_sd=SEED)
+def play(field, sims, on, games=LA, seed=7, size=None):
+    """field: (pid, projected rating), or attend.py's candidates and a size. The simulated Games, as seen from the day `on`."""
+    return simulate(field, sims, seed=seed, sigma=FORM, walk=walk(on, games), seed_sd=SEED, size=size)
 
 
 def main():

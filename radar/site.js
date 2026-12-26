@@ -106,5 +106,10 @@ document.addEventListener('click',function(e){var t=e.target,sec=document.queryS
   if(tag){var c=sec.querySelector('.chips [data-k="'+tag.dataset.k+'"]');if(c)c.click();return}
   if(b||(open&&!t.closest('.pkl'))){sec.classList.toggle('open',b?!open:false);sec.querySelector('.cmpb').setAttribute('aria-expanded',String(sec.classList.contains('open')))}});
 document.addEventListener('keydown',function(e){var sec=document.querySelector('.pick.open');if(sec&&e.key==='Escape'){sec.classList.remove('open');var b=sec.querySelector('.cmpb');b.setAttribute('aria-expanded','false');b.focus()}});
-window.radarDraw=all;
+/* a computer: "how it works" on a sport's dashboard opens and closes on its title */
+function hw(){[].forEach.call(document.querySelectorAll('.ds>.hws>h2'),function(h){if(h._hw)return;h._hw=1;h.tabIndex=0;h.setAttribute('role','button');h.setAttribute('aria-expanded','false')})}
+document.addEventListener('click',function(e){var h=e.target.closest&&e.target.closest('.ds>.hws>h2');if(!h||!matchMedia('(min-width:1200px)').matches)return;var o=h.parentNode.classList.toggle('open');h.setAttribute('aria-expanded',String(o))});
+document.addEventListener('keydown',function(e){var h=e.target.matches&&e.target.matches('.ds>.hws>h2')?e.target:null;if(h&&(e.key==='Enter'||e.key===' ')){e.preventDefault();h.click()}});
+hw();
+window.radarDraw=function(){all();hw()};
 })();

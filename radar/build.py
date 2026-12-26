@@ -305,6 +305,29 @@ def with_share(ban, share):
     return ban[:-len('</div>')] + wa.replace('class="wa"', 'class="wa bw"') + '</div>'
 
 
+def sport_dash(body):
+    """A sport's page as a dashboard on a computer. The parts stay in their phone order; each one that carries a g-… class
+    is placed on a three-column grid: the number and the next competitions on one side, a1 over a2 in the middle, b1 over b2
+    on the other side, x1, x2… as full rows below, then how it works (closed until pressed) and the way back. A missing
+    part gives its place to its neighbour, so every row is filled and the cards line up."""
+    has = set(re.findall(r'class="g-(\w+)', body))
+    body = re.sub(r'<section>(?=<h2>[^<]*</h2><ol class="steps">)', '<section class="hws">', body)
+    i = body.index('\n<p class="lede">')
+    wa = re.search(r'<a class="wa".*?</a>', body, re.S)
+    ban = body[:i][:-len('</div>')] + (wa.group(0).replace('class="wa"', 'class="wa bw"') if wa else '') + '</div>'
+    body = ban + body[i:]
+    j = body.rindex('<a class="more"')
+    body = body[:j] + '<a class="more bk"' + body[j + len('<a class="more"'):]
+    nx_ = 'nx' if 'class="card new nx"' in body else 'ban'
+    a2 = 'a2' if 'a2' in has else 'a1'
+    b1 = 'b1' if 'b1' in has else 'a1'
+    b2 = 'b2' if 'b2' in has else b1 if 'b1' in has else a2
+    rows = [f'"ban a1 {b1}"', f'"{nx_} {a2} {b2}"'] + [f'"{x} {x} {x}"' for x in sorted(has) if x[0] == 'x']
+    if 'class="hws"' in body: rows.append('"hws hws hws"')
+    rows.append('"bk bk bk"')
+    return f'<div class="dx ds" style="--ga:{esc(" ".join(rows))}">{body}</div>'
+
+
 def trend_title(T, tr):
     """From 4.2 medals to 3.0: the first value and today's. One number when they read the same."""
     a, b = n1(tr[0][1]), n1(tr[-1][1])
@@ -710,13 +733,13 @@ def floor(L):
     body = f'''{banner(P, nx(F['now']['exp']), T['exp_lab'], T['one_lab'].format(p=pct(F['now']['one'])), T['f_h1'], T['updated'].format(ev=esc(fev(P, last)), d=P.date(last['d'])), 'floor')}
 <p class="lede">{T['f_lede']}</p>
 {next_sport(P, 'floor')}
-<section><h2>{T['f_trend_h']}</h2><p class="sub">{T['f_trend_sub']}</p>{chart}</section>
-<section><h2>{T['f_board_h']}</h2><p class="sub">{T['f_board_sub']}</p>{board}</section>
+<section class="g-a1"><h2>{T['f_trend_h']}</h2><p class="sub">{T['f_trend_sub']}</p>{chart}</section>
+<section class="g-b1"><h2>{T['f_board_h']}</h2><p class="sub">{T['f_board_sub']}</p>{board}</section>
 {P.share(T['f_share'].format(p=pct(me['medal'])), 'floor', T['f_share_q'], T['f_share_s'])}
-<section><h2>{T['f_scores_h']}</h2><p class="sub">{T['f_scores_sub']}</p>{scores}</section>
+<section class="g-a2"><h2>{T['f_scores_h']}</h2><p class="sub">{T['f_scores_sub']}</p>{scores}</section>
 <section><h2>{T['f_how_h']}</h2><ol class="steps">{steps}</ol><h3>{T['limits_h']}</h3><ul class="lim">{lim}</ul><p class="note">{T['f_src']}</p></section>
 <a class="more" href="{P.href()}">{T['f_back']}</a>'''
-    P.write(T['f_h1'], T['f_lede'], body, image=PRE[L] + 'floor/preview.png')
+    P.write(T['f_h1'], T['f_lede'], sport_dash(body), image=PRE[L] + 'floor/preview.png')
 
 
 NATIONS = {'CHN': ('China', 'סין'), 'BRA': ('Brazil', 'ברזיל'), 'ESP': ('Spain', 'ספרד'), 'BUL': ('Bulgaria', 'בולגריה'), 'ISR': ('Israel', 'ישראל'),
@@ -745,21 +768,21 @@ def one_event(L, X, k, path, first, who, col, last_h, last_sub, last_table):
     body = f'''{banner(P, nx(X['now']['exp']), T['exp_lab'], T['one_lab'].format(p=pct(X['now']['one'])), T[k + '_h1'], T['updated'].format(ev=esc(fev(P, e)), d=P.date(e['d'])), P.sport)}
 <p class="lede">{T[k + '_lede']}</p>
 {next_sport(P, path.strip('/'))}
-<section><h2>{T[k + '_trend_h']}</h2><p class="sub">{T[k + '_trend_sub']}</p>{chart}</section>
-<section><h2>{T[k + '_board_h']}</h2><p class="sub">{T[k + '_board_sub']}</p>{board}</section>
+<section class="g-a1"><h2>{T[k + '_trend_h']}</h2><p class="sub">{T[k + '_trend_sub']}</p>{chart}</section>
+<section class="g-b1"><h2>{T[k + '_board_h']}</h2><p class="sub">{T[k + '_board_sub']}</p>{board}</section>
 {solo(P) if k == 'rg' and X.get('solo') else ''}
 {P.share(T[k + '_share'].format(p=pct(me['medal'])), path.strip('/'), T[k + '_share_q'], T[k + '_share_s'])}
-<section><h2>{last_h}</h2><p class="sub">{last_sub}</p>{last_table(P)}</section>
+<section class="g-a2"><h2>{last_h}</h2><p class="sub">{last_sub}</p>{last_table(P)}</section>
 <section><h2>{T['f_how_h']}</h2><ol class="steps">{steps}</ol><h3>{T['limits_h']}</h3><ul class="lim">{lim}</ul><p class="note">{T[k + '_src']}</p></section>
 <a class="more" href="{P.href()}">{T['f_back']}</a>'''
-    P.write(T[k + '_h1'], T[k + '_lede'], body, image=PRE[L] + path + 'preview.png')
+    P.write(T[k + '_h1'], T[k + '_lede'], sport_dash(body), image=PRE[L] + path + 'preview.png')
 
 
 def solo(P):
     """The individual all-around, second event of the rhythmic page."""
     T = P.T; rows = ''.join(f'<tr class="{"me" if b["me"] else ""}"><td>{P.flag(b["nat"])}{esc(P.name(b)) if b["me"] else bdi(b["en"])} <small>{b["nat"]}</small></td><td class="num">{b["w"] or ""}</td>'
                             f'<td class="num">{pct(b["final"])}</td><td class="num">{pct(b["medal"])}</td></tr>' for b in G['solo_board'])
-    return (f'<section><h2>{T["rs_h"]}</h2><p class="sub">{T["rs_sub"]}</p>' + odds_rows(P, [(esc(P.name(g)), T['rs_line'].format(f=pct(g['final']), n=g['w']), g['medal']) for g in G['solo']], 0.2)
+    return (f'<section class="g-x1 solo"><h2>{T["rs_h"]}</h2><p class="sub">{T["rs_sub"]}</p>' + odds_rows(P, [(esc(P.name(g)), T['rs_line'].format(f=pct(g['final']), n=g['w']), g['medal']) for g in G['solo']], 0.2)
             + f'<h3>{T["rs_board_h"]}</h3><p class="sub">{T["rs_board_sub"]}</p><table class="tbl"><tr><th>{T["c_gymf"]}</th><th class="num">{T["c_worlds"]}</th><th class="num">{T["c_final"]}</th><th class="num">{T["c_medal"]}</th></tr>{rows}</table>'
             + f'<p class="note">{T["rs_how"]}</p></section>')
 
@@ -798,21 +821,21 @@ def extra(L, x):
     if len(X['trend']) > 3:
         pts = [[t['d'], t['medal'], t['label'][L]] for t in X['trend']]; top = max(p[1] for p in pts); step = 0.02 if top <= 0.1 else 0.05 if top <= 0.2 else 0.1
         ch = P.chart(dict(label=T[k + '_trend_h'], x1=X['as_of'], y=yaxis(0, round(-(-top // step) * step, 2), step, 'pct'), s=[dict(p=pts, smooth=True)], ann=[dict(i=0, text=P.month(pts[0][0]), anchor='start', dx=-2, **(dict(below=1) if k == 'jp' else {}))]))
-        line = f'<section><h2>{T[k + "_trend_h"]}</h2><p class="sub">{T[k + "_trend_sub"]}</p>{ch}</section>'
+        line = f'<section class="g-a1"><h2>{T[k + "_trend_h"]}</h2><p class="sub">{T[k + "_trend_sub"]}</p>{ch}</section>'
     ppl = ''
     if len(X['people']) > 1:
-        ppl = f'<section><h2>{T[k + "_who_h"]}</h2><p class="sub">{T[k + "_who_sub"]}</p>' + odds_rows(P, [(esc(P.name(q)), q['sub'][L], q['medal']) for q in X['people']], 0.2) + '</section>'
+        ppl = f'<section class="g-{"b1" if line else "b1"}"><h2>{T[k + "_who_h"]}</h2><p class="sub">{T[k + "_who_sub"]}</p>' + odds_rows(P, [(esc(P.name(q)), q['sub'][L], q['medal']) for q in X['people']], 0.2) + '</section>'
     body = f'''{banner(P, nx(X['now']['exp']), T['exp_lab'], T['one_lab'].format(p=pct(X['now']['one'])), T[k + '_h1'], T['updated'].format(ev=esc(e['label'][L]), d=P.date(e['d'])), x['sp'])}
 <p class="lede">{T[k + '_lede']}</p>
 {next_sport(P, x['fix'])}
 {ppl}
-<section><h2>{T[k + '_board_h']}</h2><p class="sub">{T[k + '_board_sub']}</p>{A_}</section>
+<section class="g-{'b2' if line and ppl else 'b1' if line else 'a1'}"><h2>{T[k + '_board_h']}</h2><p class="sub">{T[k + '_board_sub']}</p>{A_}</section>
 {line}
 {P.share(T[k + '_share'].format(p=pct(X['now']['one'])), x['path'].strip('/'), T[k + '_share_q'], T[k + '_share_s'])}
-<section><h2>{T[k + '_res_h']}</h2><p class="sub">{T[k + '_res_sub']}</p>{B_}</section>
+<section class="g-{'a2' if line or ppl else 'b1'}"><h2>{T[k + '_res_h']}</h2><p class="sub">{T[k + '_res_sub']}</p>{B_}</section>
 {how_it_works(T, k)}
 <a class="more" href="{P.href()}">{T['f_back']}</a>'''
-    P.write(T[k + '_h1'], T[k + '_lede'], body, image=PRE[L] + x['path'] + 'preview.png')
+    P.write(T[k + '_h1'], T[k + '_lede'], sport_dash(body), image=PRE[L] + x['path'] + 'preview.png')
 
 
 def rhythmic(L):
@@ -870,13 +893,13 @@ def marathon(L):
     body = f'''{banner(P, nx(M['now']['exp']), T['exp_lab'], T['one_lab'].format(p=pct(M['now']['one'])), T['r_h1'], T['updated'].format(ev=esc(fev(P, last)), d=P.date(last['d'])), 'run')}
 <p class="lede">{T['r_lede']}</p>
 {next_sport(P, 'marathon')}
-<section><h2>{T['r_who_h']}</h2><p class="sub">{T['r_who_sub']}</p>{who}</section>
+<section class="g-b1"><h2>{T['r_who_h']}</h2><p class="sub">{T['r_who_sub']}</p>{who}</section>
 {P.share(T['r_share'].format(p=pct(M['now']['one'])), 'marathon', T['r_share_q'], T['r_share_s'])}
-<section><h2>{T['r_hist_h']}</h2><p class="sub">{T['r_hist_sub']}</p>{groups_table(T, 'r', M['groups'], T['r_none'])}</section>
-<section><h2>{T['r_res_h']}</h2><p class="sub">{T['r_res_sub']}</p><table class="tbl rs"><tr><th>{T['r_c_s']}</th>{head}</tr>{res}</table></section>
+<section class="g-a2"><h2>{T['r_hist_h']}</h2><p class="sub">{T['r_hist_sub']}</p>{groups_table(T, 'r', M['groups'], T['r_none'])}</section>
+<section class="g-a1"><h2>{T['r_res_h']}</h2><p class="sub">{T['r_res_sub']}</p><table class="tbl rs"><tr><th>{T['r_c_s']}</th>{head}</tr>{res}</table></section>
 {how_it_works(T, 'r')}
 <a class="more" href="{P.href()}">{T['f_back']}</a>'''
-    P.write(T['r_h1'], T['r_lede'], body, image=PRE[L] + 'marathon/preview.png')
+    P.write(T['r_h1'], T['r_lede'], sport_dash(body), image=PRE[L] + 'marathon/preview.png')
 
 
 def swimming(L):
@@ -888,13 +911,13 @@ def swimming(L):
     body = f'''{banner(P, nx(A['now']['exp']), T['exp_lab'], T['one_lab'].format(p=pct(A['now']['one'])), T['sw_h1'], T['updated_y'].format(d=P.date(A['as_of'])), 'swim')}
 <p class="lede">{T['sw_lede']}</p>
 {next_sport(P, 'swimming')}
-<section><h2>{T['sw_who_h']}</h2><p class="sub">{T['sw_who_sub']}</p>{who}</section>
-<section><h2>{T['sw_hist_h']}</h2><p class="sub">{T['sw_hist_sub']}</p>{groups_table(T, 'sw', A['groups'])}</section>
+<section class="g-b1"><h2>{T['sw_who_h']}</h2><p class="sub">{T['sw_who_sub']}</p>{who}</section>
+<section class="g-a2"><h2>{T['sw_hist_h']}</h2><p class="sub">{T['sw_hist_sub']}</p>{groups_table(T, 'sw', A['groups'])}</section>
 {P.share(T['sw_share'].format(p=pct(A['now']['one'])), 'swimming', T['sw_share_q'], T['sw_share_s'])}
-<section><h2>{T['sw_res_h']}</h2><p class="sub">{T['sw_res_sub']}</p><table class="tbl sc"><tr><th>{T['sw_c_s']}</th>{''.join(f'<th class="num">{y}</th>' for y in yrs)}</tr>{res}</table></section>
+<section class="g-a1"><h2>{T['sw_res_h']}</h2><p class="sub">{T['sw_res_sub']}</p><table class="tbl sc"><tr><th>{T['sw_c_s']}</th>{''.join(f'<th class="num">{y}</th>' for y in yrs)}</tr>{res}</table></section>
 {how_it_works(T, 'sw')}
 <a class="more" href="{P.href()}">{T['f_back']}</a>'''
-    P.write(T['sw_h1'], T['sw_lede'], body, image=PRE[L] + 'swimming/preview.png')
+    P.write(T['sw_h1'], T['sw_lede'], sport_dash(body), image=PRE[L] + 'swimming/preview.png')
 
 
 def team(L):
@@ -909,12 +932,12 @@ def team(L):
                    f'<td class="num">{pct(b["gold"])}</td><td class="num">{pct(b["medal"])}</td></tr>' for b in show)
     body = f'''{banner(P, nx(N['now']['exp']), T['exp_lab'], T['one_lab'].format(p=pct(N['now']['one'])), T['t_h1'], T['updated'].format(ev=esc(P.ev(D['last_event'])), d=P.date(D['as_of'])), 'judo')}
 <p class="lede">{T['t_lede']}</p>
-<section><h2>{T['t_six_h']}</h2><p class="sub">{T['t_six_sub']}</p><table class="tbl"><tr><th>{T['t_place']}</th><th>{T['c_name']}</th></tr>{six}</table></section>
-<section><h2>{T['t_board_h']}</h2><p class="sub">{T['t_board_sub']}</p><table class="tbl"><tr><th>{T['t_team']}</th><th class="num">{T['c_gold']}</th><th class="num">{T['c_medal']}</th></tr>{rows}</table></section>
+<section class="g-a1"><h2>{T['t_six_h']}</h2><p class="sub">{T['t_six_sub']}</p><table class="tbl"><tr><th>{T['t_place']}</th><th>{T['c_name']}</th></tr>{six}</table></section>
+<section class="g-b1"><h2>{T['t_board_h']}</h2><p class="sub">{T['t_board_sub']}</p><table class="tbl"><tr><th>{T['t_team']}</th><th class="num">{T['c_gold']}</th><th class="num">{T['c_medal']}</th></tr>{rows}</table></section>
 {P.share(T['t_share'].format(p=pct(me['medal'])), 'judo-team', T['t_share_q'], T['share_s'])}
 {how_it_works(T, 't', n=N['test']['hi_n'], k=N['test']['hi_medals'])}
 <a class="more" href="{P.href('judo/')}">{T['back_home']}</a>'''
-    P.write(T['t_h1'], T['t_lede'], body, image=PRE[L] + 'judo/preview.png')
+    P.write(T['t_h1'], T['t_lede'], sport_dash(body), image=PRE[L] + 'judo/preview.png')
 
 
 def sailing(L):
@@ -951,15 +974,15 @@ def sailing(L):
     body = f'''{banner(P, nx(W['now']['exp']), T['exp_lab'], T['one_lab'].format(p=pct(W['now']['one'])), T['s_h1'], T['updated'].format(ev=esc(fev(P, last)), d=P.date(last['d'])), 'sail')}
 <p class="lede">{T['s_lede']}</p>
 {next_sport(P, 'windsurfing')}
-<section><h2>{T['s_w_h']}</h2><p class="sub">{T['s_if_w']}</p>{rows('W')}{tie}</section>
-<section><h2>{T['s_m_h']}</h2><p class="sub">{T['s_if_m']}</p>{rows('M')}</section>
-<section><h2>{T['s_trend_h']}</h2><p class="sub">{T['s_trend_sub']}</p>{key}{chart}</section>
+<section class="g-b1"><h2>{T['s_w_h']}</h2><p class="sub">{T['s_if_w']}</p>{rows('W')}{tie}</section>
+<section class="g-b2"><h2>{T['s_m_h']}</h2><p class="sub">{T['s_if_m']}</p>{rows('M')}</section>
+<section class="g-a1"><h2>{T['s_trend_h']}</h2><p class="sub">{T['s_trend_sub']}</p>{key}{chart}</section>
 {P.share(T['s_share'].format(v=nx(now['exp']), w=pct(W['w']), m=pct(W['m'])), 'sailing', T['s_share_q'], T['s_share_s'])}
-<section><h2>{T['s_hist_h']}</h2><p class="sub">{T['s_hist_sub']}</p><table class="tbl"><tr><th>{T['s_c_form']}</th><th class="num">{T['s_c_n']}</th><th class="num">{T['s_c_medals']}</th></tr>{hist}</table></section>
-<section><h2>{T['s_res_h']}</h2><p class="sub">{T['s_res_sub']}</p><table class="tbl rs"><tr><th>{T['s_c_s']}</th>{head}</tr>{res}</table></section>
+<section class="g-x1"><h2>{T['s_hist_h']}</h2><p class="sub">{T['s_hist_sub']}</p><table class="tbl"><tr><th>{T['s_c_form']}</th><th class="num">{T['s_c_n']}</th><th class="num">{T['s_c_medals']}</th></tr>{hist}</table></section>
+<section class="g-a2"><h2>{T['s_res_h']}</h2><p class="sub">{T['s_res_sub']}</p><table class="tbl rs"><tr><th>{T['s_c_s']}</th>{head}</tr>{res}</table></section>
 <section><h2>{T['f_how_h']}</h2><ol class="steps">{steps}</ol><h3>{T['limits_h']}</h3><ul class="lim">{lim}</ul><p class="note">{T['s_src']}</p></section>
 <a class="more" href="{P.href()}">{T['f_back']}</a>'''
-    P.write(T['s_h1'], T['s_lede'], body, image=PRE[L] + 'sailing/preview.png')
+    P.write(T['s_h1'], T['s_lede'], sport_dash(body), image=PRE[L] + 'sailing/preview.png')
 
 
 def judoka(L, j):

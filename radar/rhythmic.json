@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "last_event": {
   "id": "18608",
   "d": "2026-10-04",
@@ -144,8 +144,8 @@
  },
  "worlds": "17544",
  "now": {
-  "exp": 0.3871,
-  "one": 0.3568
+  "exp": 0.387,
+  "one": 0.3567
  },
  "solo": [
   {
@@ -154,7 +154,7 @@
    "nat": "ISR",
    "me": true,
    "w": 7,
-   "final": 0.39,
+   "final": 0.3899,
    "medal": 0.0688
   },
   {
@@ -163,8 +163,8 @@
    "nat": "ISR",
    "me": true,
    "w": 17,
-   "final": 0.2607,
-   "medal": 0.0315
+   "final": 0.2606,
+   "medal": 0.0314
   }
  ],
  "solo_board": [
@@ -175,7 +175,7 @@
    "me": false,
    "w": 1,
    "final": 0.9182,
-   "medal": 0.6053
+   "medal": 0.6054
   },
   {
    "en": "Stiliana Nikolova",
@@ -184,7 +184,7 @@
    "me": false,
    "w": 2,
    "final": 0.8498,
-   "medal": 0.458
+   "medal": 0.4579
   },
   {
    "en": "Sofia Raffaeli",
@@ -193,7 +193,7 @@
    "me": false,
    "w": 3,
    "final": 0.7929,
-   "medal": 0.3698
+   "medal": 0.3695
   },
   {
    "en": "Taisiia Onofriichuk",
@@ -201,8 +201,8 @@
    "nat": "UKR",
    "me": false,
    "w": 4,
-   "final": 0.7891,
-   "medal": 0.3426
+   "final": 0.7892,
+   "medal": 0.3428
   },
   {
    "en": "Takhmina Ikromova",
@@ -210,8 +210,8 @@
    "nat": "UZB",
    "me": false,
    "w": 13,
-   "final": 0.7305,
-   "medal": 0.2771
+   "final": 0.7306,
+   "medal": 0.2769
   },
   {
    "en": "Akmaral Yerekesheva",
@@ -228,8 +228,8 @@
    "nat": "CHN",
    "me": false,
    "w": 10,
-   "final": 0.5149,
-   "medal": 0.1158
+   "final": 0.515,
+   "medal": 0.1157
   },
   {
    "en": "Zilu Wang",
@@ -238,7 +238,7 @@
    "me": false,
    "w": 15,
    "final": 0.4471,
-   "medal": 0.0902
+   "medal": 0.0903
   },
   {
    "en": "Alina Harnasko",
@@ -246,8 +246,8 @@
    "nat": "BLR",
    "me": false,
    "w": 9,
-   "final": 0.4106,
-   "medal": 0.07
+   "final": 0.4105,
+   "medal": 0.0701
   },
   {
    "en": "Daniela Munits",
@@ -255,7 +255,7 @@
    "nat": "ISR",
    "me": true,
    "w": 7,
-   "final": 0.39,
+   "final": 0.3899,
    "medal": 0.0688
   },
   {
@@ -264,15 +264,15 @@
    "nat": "ISR",
    "me": true,
    "w": 17,
-   "final": 0.2607,
-   "medal": 0.0315
+   "final": 0.2606,
+   "medal": 0.0314
   }
  ],
  "me": {
   "nat": "ISR",
   "medal": 0.2868,
-  "final": 0.6817,
-  "gold": 0.099,
+  "final": 0.6816,
+  "gold": 0.0989,
   "n": 6,
   "w": 14,
   "place": 5
@@ -282,21 +282,21 @@
    "nat": "CHN",
    "medal": 0.5672,
    "final": 0.8877,
-   "gold": 0.1954,
+   "gold": 0.1955,
    "n": 9,
    "w": 7
   },
   {
    "nat": "BRA",
-   "medal": 0.4277,
+   "medal": 0.4276,
    "final": 0.8016,
-   "gold": 0.1489,
+   "gold": 0.1488,
    "n": 7,
    "w": 3
   },
   {
    "nat": "ESP",
-   "medal": 0.3796,
+   "medal": 0.3797,
    "final": 0.7412,
    "gold": 0.1632,
    "n": 5,
@@ -304,25 +304,25 @@
   },
   {
    "nat": "BUL",
-   "medal": 0.3749,
+   "medal": 0.3751,
    "final": 0.754,
-   "gold": 0.136,
+   "gold": 0.1359,
    "n": 6,
    "w": 6
   },
   {
    "nat": "ISR",
    "medal": 0.2868,
-   "final": 0.6817,
-   "gold": 0.099,
+   "final": 0.6816,
+   "gold": 0.0989,
    "n": 6,
    "w": 14
   },
   {
    "nat": "UKR",
-   "medal": 0.1495,
+   "medal": 0.1496,
    "final": 0.536,
-   "gold": 0.0392,
+   "gold": 0.0393,
    "n": 7,
    "w": 5
   },
@@ -337,8 +337,8 @@
   {
    "nat": "JPN",
    "medal": 0.134,
-   "final": 0.4957,
-   "gold": 0.0408,
+   "final": 0.4958,
+   "gold": 0.0409,
    "n": 11,
    "w": 2
   },
@@ -354,13 +354,13 @@
    "nat": "POL",
    "medal": 0.0964,
    "final": 0.4446,
-   "gold": 0.0239,
+   "gold": 0.0238,
    "n": 3,
    "w": 9
   },
   {
    "nat": "BLR",
-   "medal": 0.089,
+   "medal": 0.0891,
    "final": 0.4718,
    "gold": 0.014,
    "n": 6,
@@ -369,15 +369,15 @@
   {
    "nat": "RUS",
    "medal": 0.0872,
-   "final": 0.4314,
-   "gold": 0.0191,
+   "final": 0.4312,
+   "gold": 0.0192,
    "n": 2,
    "w": 12
   },
   {
    "nat": "KAZ",
-   "medal": 0.0803,
-   "final": 0.4165,
+   "medal": 0.0801,
+   "final": 0.4166,
    "gold": 0.0177,
    "n": 7,
    "w": 13
@@ -386,7 +386,7 @@
    "nat": "UZB",
    "medal": 0.0652,
    "final": 0.3832,
-   "gold": 0.0133,
+   "gold": 0.0134,
    "n": 10,
    "w": 22
   }

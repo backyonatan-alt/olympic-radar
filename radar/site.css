@@ -268,6 +268,7 @@ section h3{font-size:16px;margin:18px 0 4px}
 /* phone: one row to swipe, running off the edge of the screen so it is clear there is more */
 @media(max-width:480px){.chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-20px;padding:1px 20px}.chips::-webkit-scrollbar{display:none}.chips button{font-size:14px;padding:0 10px;height:38px}}
 @media(min-width:721px){.chips{display:grid;grid-template-columns:repeat(6,auto);gap:6px 4px}.chips button{justify-content:center;padding:0 5px;gap:4px;font-size:13px}.chips i{width:8px;height:8px}}
+@media(min-width:721px){.chips.jn{display:flex;flex-wrap:wrap}.chips.jn button{padding:0 8px}}
 /* the main page: one column on a phone and a tablet, in this order */
 .dash{display:flex;flex-direction:column}
 .g3,.col{display:contents}
@@ -306,8 +307,8 @@ section h3{font-size:16px;margin:18px 0 4px}
  :is(.dash,.dx) .bigsub b{font-size:18px}:is(.dash,.dx) .bigsub span{font-size:14px}
  :is(.dash,.dx) .ban .bw{display:inline-block;margin-top:14px;font-size:14px;padding:8px 16px}
  /* the main chart opens with the total alone. "Compare sports" opens a small list, and the picked sports show as tags */
- .dash .pick{--ch:330;position:relative}
- .dash .cmp{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0 2px;min-height:34px}
+ :is(.dash,.dx) .pick{--ch:330;position:relative}
+ :is(.dash,.dx) .cmp{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0 2px;min-height:34px}
  .cmpb{font:600 13.5px/1 Heebo,sans-serif;border:1px solid #cfd4dd;border-radius:9px;height:34px;padding:0 12px;background:#fff;color:var(--ink);display:inline-flex;gap:8px;align-items:center;cursor:pointer}
  .cmpb::after{content:"";width:6px;height:6px;border:solid var(--sub);border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px)}
  .cmpb:hover,.pick.open .cmpb{border-color:var(--blue)}
@@ -317,16 +318,16 @@ section h3{font-size:16px;margin:18px 0 4px}
  .tag i::before,.tag i::after{content:"";position:absolute;inset:4px -1px auto;height:1.6px;background:var(--ink);transform:rotate(45deg)}
  .tag i::after{transform:rotate(-45deg)}
  .tag:hover i{opacity:1}
- .dash .pkl{display:none;position:absolute;z-index:5;top:86px;inset-inline-start:18px;width:230px;background:#fff;border:1px solid #cfd4dd;border-radius:12px;box-shadow:0 10px 30px rgba(20,30,50,.16);padding:8px}
- .dash .pick.open .pkl{display:block}
- .dash .chips{display:flex;flex-direction:column;gap:2px;margin:0}
- .dash .chips button{justify-content:flex-start;gap:9px;height:32px;padding:0 8px;border:0;border-radius:8px;background:none;color:var(--ink);font-size:14px;font-weight:600;width:100%}
- .dash .chips button:hover{background:#f1f3f6}
- .dash .chips .sn,.dash .chips b{display:none}.dash .chips .fn{display:inline}
- .dash .chips i{width:16px;height:16px;border-radius:4px;border:2px solid var(--blue);background:#fff;flex:none;display:grid;place-items:center}
- .dash .chips [aria-pressed=true]{background:color-mix(in srgb,var(--blue) 11%,#fff);color:var(--ink)}
- .dash .chips [aria-pressed=true] i{background:var(--blue)}
- .dash .chips [aria-pressed=true] i::before{content:"";width:8px;height:4px;border:solid #fff;border-width:0 0 2px 2px;transform:rotate(-45deg) translate(1px,-1px)}
+ :is(.dash,.dx) .pkl{display:none;position:absolute;z-index:5;top:86px;inset-inline-start:18px;width:230px;background:#fff;border:1px solid #cfd4dd;border-radius:12px;box-shadow:0 10px 30px rgba(20,30,50,.16);padding:8px}
+ :is(.dash,.dx) .pick.open .pkl{display:block}
+ :is(.dash,.dx) .chips{display:flex;flex-direction:column;gap:2px;margin:0}
+ :is(.dash,.dx) .chips button{justify-content:flex-start;gap:9px;height:32px;padding:0 8px;border:0;border-radius:8px;background:none;color:var(--ink);font-size:14px;font-weight:600;width:100%}
+ :is(.dash,.dx) .chips button:hover{background:#f1f3f6}
+ :is(.dash,.dx) .chips .sn,:is(.dash,.dx) .chips b{display:none}:is(.dash,.dx) .chips .fn{display:inline}
+ :is(.dash,.dx) .chips i{width:16px;height:16px;border-radius:4px;border:2px solid var(--blue);background:#fff;flex:none;display:grid;place-items:center}
+ :is(.dash,.dx) .chips [aria-pressed=true]{background:color-mix(in srgb,var(--blue) 11%,#fff);color:var(--ink)}
+ :is(.dash,.dx) .chips [aria-pressed=true] i{background:var(--blue)}
+ :is(.dash,.dx) .chips [aria-pressed=true] i::before{content:"";width:8px;height:4px;border:solid #fff;border-width:0 0 2px 2px;transform:rotate(-45deg) translate(1px,-1px)}
  /* every sport once: a plain list under the number, each row opens that sport's radar */
  .dash .spw h2{margin-bottom:6px}
  .dash .sp,.dash .sp:has(a:nth-child(3)){display:flex;flex-direction:column;gap:0;margin:0}
@@ -358,14 +359,26 @@ section h3{font-size:16px;margin:18px 0 4px}
  .dx>.nx{display:block}
  .dx .nw{padding:8px 0;gap:9px}.dx .nw b{font-size:15px}.dx .nw small{font-size:12.8px}
  .dx .dot{width:30px;height:30px}.dx .dot svg{width:18px;height:18px}
- .dj{grid-template-columns:minmax(0,3fr) minmax(0,3.05fr) minmax(0,3.05fr) minmax(0,3.6fr);grid-template-areas:"ban tr tr lst" "nx mvd evd lst" "wgs wgs wgs wgs"}
+ .dj{grid-template-columns:minmax(0,3fr) minmax(0,6.1fr) minmax(0,3.4fr);grid-template-areas:"ban tr lst" "nx evd lst" "wgs wgs wgs"}
  .dj>.ban{grid-area:ban}.dj>.nx{grid-area:nx}.dj>.tr{grid-area:tr}.dj>.mvd{grid-area:mvd}.dj>.evd{grid-area:evd}.dj>.lst{grid-area:lst}.dj>.wgs{grid-area:wgs}
  .dj .lst>.note,.dj .row .ifx,.dj .evs .isn{display:none}
  .dj .row .st{display:inline;font-style:normal;font-weight:700;color:var(--blue);margin-inline-start:3px;cursor:help}
  .dj .row{grid-template-columns:minmax(0,1fr) 84px 46px;padding:9px 0}
  .dj .row:last-child,.dj .evs a:last-child{border-bottom:0}
  .dj .rows{margin-top:4px}
- .dj .wg{grid-template-columns:repeat(7,minmax(0,1fr))}
+ .dj>.mvd{display:none}
+ .dj .pick>.sub{display:none}
+ .dj .row .bar{display:none}
+ .dj .row{grid-template-columns:minmax(0,1fr) 46px;padding:7px 0}
+ .dj .row .nm{font-size:15px}.dj .row small{font-size:12.5px}.dj .row .p{font-size:17px}
+ .dj .evs a{padding:8px 0}.dj .evs a:nth-child(n+5){display:none}.dj .evs a:nth-child(4){border-bottom:0}
+ .dj .wgs{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;background:none;border:0;padding:0 2px}
+ .dj .wgs h2{font-size:14px;margin:0}
+ .dj .wg{display:flex;flex-wrap:wrap;gap:4px 14px;margin:0}
+ .dj .wg a{border:0;padding:0;border-radius:0}
+ .dj .wg small{display:none}
+ .dj .wg b{font-size:14px;color:var(--blue);font-weight:700}
+ .dj .wg a:hover b{text-decoration:underline}
  .da{grid-template-columns:minmax(0,3fr) minmax(0,5.2fr) minmax(0,4.6fr);grid-template-areas:"ah tr riv" "anx res riv" "fts fts fts" "bk bk bk"}
  .da>.ah{grid-area:ah;background:var(--tint);border-color:transparent;padding:18px 20px}
  .da>.tr{grid-area:tr}.da>.anx{grid-area:anx}.da>.res{grid-area:res}.da>.riv{grid-area:riv}.da>.fts{grid-area:fts}.da>.bk{grid-area:bk}

@@ -533,6 +533,31 @@ def picker(P, tr, exp):
             f'<div class="pkl"><div class="chips" role="group" aria-label="{T["pk_hint"]}">{chips}</div></div>{trend_chart(P, tr, T["trend_label"])}</div><p class="note pn" hidden></p></section>')
 
 
+JCOL = ['#c2560c', '#7a3fb0', '#b3246b', '#0b7487', '#47566b', '#c03a3a', '#4a46b8', '#5e7212', '#7b4a2d', '#8a6400', '#1d5fb4', '#a03fa0', '#2a8f8f']
+
+
+def judo_picker(P, tr):
+    """The judo line with a breakdown by judoka, built like the main page's breakdown by sport: the total and every judoka
+    turn on and off separately. A judoka's line is the chance of a medal after each competition. With the total on, it reads
+    as expected medals on the same scale; alone, as a chance in percent. A colour belongs to a judoka, not to a place in the list."""
+    T = P.T
+    col = {sl: JCOL[i % len(JCOL)] for i, sl in enumerate(sorted(j['slug'] for j in D['judoka']))}
+    out = []
+    for j in D['judoka']:
+        oh, nm = j['odds_hist'], P.name(j)
+        pts = [[o['d'], round(o['medal'], 4), T['after_paris'] if o['e'] == '2653' else P.ev(ALL_EV[o['e']])] for o in oh]
+        if pts[-1][1] != round(j['medal'], 4) or pts[-1][0] < D['as_of']: pts.append([D['as_of'], round(j['medal'], 4), T['f_now']])
+        a, b = pct(oh[0]['medal']), pct(j['medal'])
+        out.append(dict(k=j['slug'], name=nm, sh=nm, h=T['jp_h' if a != b else 'jp_flat'].format(name=nm, a=a, b=b), v=b, now=j['medal'], p=pts, few=False,
+                        col=col[j['slug']], note='' if j['no1'] else nm + ': ' + T['if_f' if j['sex'] == 'W' else 'if_m'] + '.'))
+    chips = f'<button type="button" class="pk-all" data-k="" aria-pressed="true"><i></i>{T["pk_all"]} <b>{nx(D["now"]["exp"])}</b></button>' + ''.join(
+        f'<button type="button" data-k="{x["k"]}" style="--blue:{x["col"]}" aria-pressed="false"><i></i><span class="sn">{esc(x["sh"])}</span><span class="fn">{esc(x["name"])}</span> <b>{x["v"]}</b></button>' for x in out)
+    cfg = dict(sports=out, h=T['jp_many'], sub=T['jp_sub'], all=T['pk_all'], both=T['jp_both'], label=T['jp_sub'], vf='num2', vf1='pct')
+    return (f'<section class="pick tr" data-pick="{esc(json.dumps(cfg, ensure_ascii=False))}"><h2 aria-live="polite">{trend_title(T, tr)}</h2><p class="sub">{T["jd_trend_sub"]}</p>'
+            f'<div class="pkb"><div class="cmp"><button type="button" class="cmpb" aria-expanded="false">{T["jp_cmp"]}</button><span class="tags"></span></div>'
+            f'<div class="pkl"><div class="chips jn" role="group" aria-label="{T["jp_hint"]}">{chips}</div></div>{trend_chart(P, tr, T["jd_trend_label"])}</div><p class="note pn" hidden></p></section>')
+
+
 OTHERS = [(X, k) for X, k in ((F, 'floor'), (G, 'rg'), (W, 'sail'), (K, 'keirin'), (A, 'swim'), (M, 'run'), *((x['X'], x['sp']) for x in EXTRA)) if X]
 
 
@@ -601,7 +626,7 @@ def judo(L):
     body = f'''<div class="dx dj">{ban}
 <p class="lede">{T['jd_lede']}</p>
 {next_sport(P, 'judo')}
-<section class="tr"><h2>{trend_title(T, tr)}</h2><p class="sub">{T['jd_trend_sub']}</p>{trend_chart(P, tr, T['jd_trend_label'])}</section>
+{judo_picker(P, tr)}
 <section class="card mvd"><h2>{T['moved_h'].format(ev=esc(P.ev(last)))}</h2>
 <div class="mv"><span class="n"><b>{T['moved_meter']}</b></span>{P.change(last['exp0'], last['exp1'], 'n2')}</div>
 {mv}<a class="more" href="{P.href('e/' + last['id'] + '/')}">{T['all_fights']}</a></section>

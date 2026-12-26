@@ -999,7 +999,7 @@ def judoka(L, j):
         blocks += f'<div class="person"><h3>{title}</h3><p class="meta">{meta}</p>{fights_table(P, by_e[eid])}</div>'
     res = ''.join(f'<tr><td class="num" style="text-align:start">{P.date(ALL_EV[p[1]]["d"] if p[1] in ALL_EV else p[0])}</td><td>'
                   + (f'<a href="{P.href("e/" + p[1] + "/")}">{esc(P.ev(ALL_EV[p[1]]))}</a>' if p[1] in EVENTS else esc(P.ev(ALL_EV[p[1]])) if p[1] in ALL_EV else '')
-                  + f'</td><td class="num pl{" md" if p[3] and str(p[3]).isdigit() and int(p[3]) <= 3 else ""}">{p[3]}</td></tr>' for p in j['placings'][:12])
+                  + f'</td><td class="num rpl{" rmd" if p[3] and str(p[3]).isdigit() and int(p[3]) <= 3 else ""}">{p[3]}</td></tr>' for p in j['placings'][:12])
     note = '' if j['no1'] else f'<p class="note keep">{T["if_f" if f else "if_m"]}.</p>'
     # written by the build from the numbers, so it appears and goes away by itself: a note when the official
     # ranking and the model disagree a lot, with the last ten fights as the reason

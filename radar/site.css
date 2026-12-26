@@ -355,7 +355,7 @@ section h3{font-size:16px;margin:18px 0 4px}
  .dx{display:grid;gap:16px;align-items:stretch}
  .dx>*{margin:0;background:#fff;border:1px solid var(--grid);border-radius:14px;padding:16px 18px;min-width:0}
  .dx h2{font-size:19px;margin-top:0}
- .dx>.share,.dx>.lede,.dx .sub,.dx .hws{display:none}
+ .dx>.share,.dx>.lede,.dx .sub,.dj .hws{display:none}
  .dx>.nx{display:block}
  .dx .nw{padding:8px 0;gap:9px}.dx .nw b{font-size:15px}.dx .nw small{font-size:12.8px}
  .dx .dot{width:30px;height:30px}.dx .dot svg{width:18px;height:18px}
@@ -406,6 +406,31 @@ section h3{font-size:16px;margin:18px 0 4px}
  .da .res .rpl{grid-area:p;width:34px;height:34px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-weight:800;font-size:15px;text-align:center!important}
  .da .res .rpl.rmd{background:var(--blue);color:#fff}
  .da .res .rpl:empty{background:none}
+ /* every other sport: the same grid, each page says where its parts go (sport_dash in build.py) */
+ .ds{grid-template-columns:minmax(0,3fr) minmax(0,6.1fr) minmax(0,3.4fr);grid-template-areas:var(--ga)}
+ .ds>.ban{grid-area:ban}.ds>.nx{grid-area:nx}.ds>.g-a1{grid-area:a1}.ds>.g-a2{grid-area:a2}.ds>.g-b1{grid-area:b1}.ds>.g-b2{grid-area:b2}
+ .ds>.g-x1{grid-area:x1}.ds>.g-x2{grid-area:x2}.ds>.hws{grid-area:hws}.ds>.bk{grid-area:bk;background:none;border:0;padding:0 2px}
+ .ds .tbl{width:100%;margin-top:4px}
+ .ds .row{grid-template-columns:minmax(0,1fr) 46px;padding:8px 0}
+ .ds .row .bar{display:none}
+ .ds .row:last-child{border-bottom:0}
+ .ds .rows{margin-top:4px}
+ .ds .row .nm{font-size:15px}.ds .row small{font-size:12.5px}
+ .ds>section>.note{font-size:12.8px}
+ .ds .solo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:0 28px;align-items:start}
+ .ds .solo>h2,.ds .solo>.note{grid-column:1/-1}
+ .ds .solo>h3{display:none}
+ .ds .solo>.rows{grid-column:1}.ds .solo>.tbl{grid-column:2;grid-row:2}
+ /* how it works: closed until its title is pressed */
+ .ds>.hws{padding:12px 18px}
+ .ds>.hws>h2{margin:0;font-size:15px;cursor:pointer;display:flex;align-items:center;gap:8px;color:var(--blue)}
+ .ds>.hws>h2::after{content:"";width:7px;height:7px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-2px)}
+ .ds>.hws.open>h2::after{transform:rotate(-135deg) translate(-2px,-1px)}
+ .ds>.hws>h2:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+ .ds>.hws:not(.open)>:not(h2){display:none}
+ .ds>.hws.open{columns:2;column-gap:36px}
+ .ds>.hws.open>h2{column-span:all;margin-bottom:10px}
+ .ds>.hws.open h3{margin-top:0}
  /* how it works: one line above the footer */
  .fh{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;font-size:14px;padding:4px 2px 0}
  .fh a.more{margin:0;font-size:14px}

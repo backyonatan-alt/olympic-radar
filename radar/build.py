@@ -348,6 +348,7 @@ def news(P):
     link = lambda sp, path: f'a class="nw s-{sp}" href="{P.href(path)}"' if path else f'div class="nw s-{sp}"'
     rows = ''.join(f'<{link(sp, path)}><span class="dot">{icon(sp)}</span><span class="n"><b>{a}</b><small>{s}</small></span>{c}</{"a" if path else "div"}>'
                    for _, sp, a, s, c, path in items)
+    rows = re.sub(r'<br>([^<]*)</small>', r'<span class="dt"><br>\1</span></small>', rows)          # the date, which a computer shows on the same line
     return f'<section class="card new nws"><h2>{T["new_h"]}</h2>{rows}</section>'
 
 
@@ -426,7 +427,7 @@ def next_card(P, rows):
         sp, path, _ = NEXT_OF[k]
         who = next_who(P, k, e) if link or e.get('isr') else ''        # a sport's own page lists its people just below
         body = (f'<span class="dot">{icon(sp)}</span><span class="n"><b>{esc(next_title(P, k, e))}</b>'
-                f'<small>{P.T["sp_" + sp] + " · " if link else ""}{next_when(P, e)}{"<br>" + who if who else ""}</small></span>')
+                f'<small>{"<span class=spn>" + P.T["sp_" + sp] + " · </span>" if link else ""}{next_when(P, e)}{"<span class=fw><br>" + who + "</span>" if who else ""}</small></span>')
         out += f'<a class="nw s-{sp}" href="{P.href(path)}">{body}</a>' if link else f'<div class="nw s-{sp}">{body}</div>'
     return f'<section class="card new nx"><h2>{P.T["nx_h"]}</h2>{out}</section>' if out else ''
 
@@ -495,11 +496,14 @@ def past(P, exp):
             f'<div class="pc" role="img" aria-label="{esc(aria)}">{cols}</div>' + ''.join(f'<p class="note">{x}</p>' for x in T['past_n']) + '</section>')
 
 
+PK_NAME = {'judo': 'nav_judo', 'floor': 'nav_floor', 'sail': 'sp_sail', 'high': 'sp_high', 'beach': 'nav_beach', 'horse': 'sp_horse', 'lax': 'sp_lax', 'keirin': 'sp_keirin'}
+
+
 def picker(P, tr, exp):
     """The line chart with a breakdown by sport: one row of buttons, the total and every sport with its number today. Each
     one turns its own line on or off, so the total and any sports can be on together. A line starts at the sport's first real value and is never drawn before it."""
     T = P.T
-    name = {'judo': 'nav_judo', 'floor': 'nav_floor', 'sail': 'sp_sail', 'high': 'sp_high', 'beach': 'nav_beach', 'horse': 'sp_horse', 'lax': 'sp_lax', 'keirin': 'sp_keirin'}
+    name = PK_NAME
     zero = lambda v: '0' if v < 0.005 else nx(v)
     out = []
     for X, k in ((D, 'judo'), *OTHERS):
@@ -515,10 +519,10 @@ def picker(P, tr, exp):
         out.append(dict(k=k, name=nm, sh=T['nav_' + k] if k != 'sail' else nm, h=h, v=b, now=now, p=pts, few=few, note=T['pk_note'].get(k, '')))
     out.sort(key=lambda x: -x['now'])
     chips = f'<button type="button" class="pk-all" data-k="" aria-pressed="true"><i></i>{T["pk_all"]} <b>{n1(exp)}</b></button>' + ''.join(
-        f'<button type="button" class="s-{x["k"]}" data-k="{x["k"]}" aria-pressed="false"><i></i>{x["sh"]} <b>{x["v"]}</b></button>' for x in out)
+        f'<button type="button" class="s-{x["k"]}" data-k="{x["k"]}" aria-pressed="false"><i></i><span class="sn">{x["sh"]}</span><span class="fn">{x["name"]}</span> <b>{x["v"]}</b></button>' for x in out)
     cfg = dict(sports=out, h=T['pk_many'], sub=T['pk_sub'], all=T['pk_all'], both=T['pk_both'], label=T['pk_sub'])
     return (f'<section class="pick" data-pick="{esc(json.dumps(cfg, ensure_ascii=False))}"><h2 aria-live="polite">{trend_title(T, tr)}</h2><p class="sub">{T["trend_sub"]}</p>'
-            f'<div class="chips" role="group" aria-label="{T["pk_hint"]}">{chips}</div>{trend_chart(P, tr, T["trend_label"])}<p class="note pn" hidden></p></section>')
+            f'<div class="pkb"><div class="pkl"><p class="pkt">{T["pk_tick"]}</p><div class="chips" role="group" aria-label="{T["pk_hint"]}">{chips}</div></div>{trend_chart(P, tr, T["trend_label"])}</div><p class="note pn" hidden></p></section>')
 
 
 OTHERS = [(X, k) for X, k in ((F, 'floor'), (G, 'rg'), (W, 'sail'), (K, 'keirin'), (A, 'swim'), (M, 'run'), *((x['X'], x['sp']) for x in EXTRA)) if X]
@@ -552,9 +556,14 @@ def home(L):
     ban = banner(P, n1(exp), T['exp_lab'], T['one_lab'].format(p=pct(one)), T['h1'], T['updated'].format(ev=esc(ev), d=P.date(day)), 'judo', *(k for _, k in OTHERS))
     share = P.share(T['share_home'].format(v=n1(exp), p=pct(one)), 'home', T['share_q'], T['m_share_s'])
     how_ = f'''<section class="howm"><h2>{T['how_h']}</h2><p class="lede">{T['m_how']}</p><p class="note">{T['trend_note']}</p><div class="two"><a class="more s-judo" href="{P.href('how/')}">{T['m_how_j']}</a>{fl}</div></section>'''
+    wa = re.search(r'<a class="wa".*?</a>', share, re.S).group(0)
+    ban = ban[:-len('</div>')] + wa.replace('class="wa"', 'class="wa bw"') + '</div>'          # a computer shows the share button with the number
+    names = [('judo', 'how/')] + [(k, path) for X, k, path, t in ((F, 'floor', 'floor/', 0), (G, 'rg', 'rhythmic/', 0), (W, 'sail', 'sailing/', 0), (K, 'keirin', 'cycling/', 0),
+             (A, 'swim', 'swimming/', 0), (M, 'run', 'marathon/', 0), *((x['X'], x['sp'], x['path'], 0) for x in EXTRA)) if X]
+    foot = (f'<div class="fh"><b>{T["how_h"]}:</b>' + ''.join(f'<a class="more s-{k}" href="{P.href(path)}">{T["pk_n"].get(k) or T[PK_NAME.get(k, "nav_" + k)]}</a>' for k, path in names) + '</div>')
     row = lambda c, *cols: f'<div class="g3 {c}">' + ''.join('<div class="col">' + '\n'.join(x) + '</div>' for x in cols) + '</div>'
-    body = ('<div class="dash">' + row('', (ban, sports(P)), (picker(P, tr, exp), how_many(P, exp)), (news(P), next_up(P)))
-            + row('eq', (candidates(P),), (past(P, exp),), (how_, share)) + '</div>')
+    body = ('<div class="dash">' + row('', (ban, how_many(P, exp)), (picker(P, tr, exp), past(P, exp)), (news(P), candidates(P)))
+            + row('one', (next_up(P),)) + row('ph', (sports(P), how_, share)) + foot + '</div>')
     P.write(T['title_home'], T['desc_home'], body)
 
 

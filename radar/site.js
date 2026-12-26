@@ -92,12 +92,12 @@ document.addEventListener('click',function(e){var b=e.target.closest&&e.target.c
       L=on.map(function(s){return{p:s.p,name:s.name,sh:wide?s.name:s.sh,smooth:!s.few,step:s.few,dots:s.few,col:blue(B.filter(function(x){return x.dataset.k===s.k})[0])}});
     if(tot)L.unshift({p:T0.s[0].p,name:C.all,sh:C.all,smooth:true,w:3.5,col:blue(B[0])});
     L.forEach(function(s){s.p.forEach(function(q){mx=Math.max(mx,q[1])})});
-    var many=L.length>1,nt=on.filter(function(s){return s.note}).map(function(s){return s.note});
-    box.setAttribute('data-chart',JSON.stringify({label:C.label,x0:T0.s[0].p[0][0],x1:T0.x1,vf:'nx',y:tot?T0.y:axis(mx),r:many?(wide?172:116):44,h:L.length>5?300:0,s:L}));
+    var ax=axis(mx);if(C.vf1)ax.fmt=C.vf1;var many=L.length>1,nt=on.filter(function(s){return s.note}).map(function(s){return s.note});
+    box.setAttribute('data-chart',JSON.stringify({label:C.label,x0:T0.s[0].p[0][0],x1:T0.x1,vf:tot?(C.vf||'nx'):(C.vf1||'nx'),y:tot?T0.y:ax,r:many?(wide?172:116):44,h:L.length>5?300:0,s:L}));
     h.textContent=tot?sec._all.h:many?C.h:on[0].h;sub.textContent=tot?C.both:C.sub;note.textContent=nt.join(' ');note.hidden=!nt.length}
   /* a shorter title must not pull the buttons up from under the finger */
   var cb=sec.querySelector('.cmpb'),tg=sec.querySelector('.tags');
-  if(cb&&cb.offsetParent){tg.innerHTML=on.map(function(x){return '<button type="button" class="tag s-'+x.k+'" data-k="'+x.k+'">'+x.name+'<i></i></button>'}).join('')}       /* a computer: the picked sports show as tags next to the button */
+  if(cb&&cb.offsetParent){tg.innerHTML=on.map(function(x){return '<button type="button" class="tag s-'+x.k+'"'+(x.col?' style="--blue:'+x.col+'"':'')+' data-k="'+x.k+'">'+x.name+'<i></i></button>'}).join('')}       /* a computer: the picked sports show as tags next to the button */
   else{sub.style.paddingBottom=0;sub.style.paddingBottom=Math.max(0,sec._all.y-(B[0].parentNode.offsetTop-sec.offsetTop))+'px'}
   draw(box);if(window.gtag)gtag('event','chart_sports',{sports:on.map(function(s){return s.k}).concat(tot?['all']:[]).join(','),page_lang:document.documentElement.lang})});
 /* a computer: the list of sports is closed until "compare sports" is pressed; a tag takes its sport off the chart */

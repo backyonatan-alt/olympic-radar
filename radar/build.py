@@ -522,7 +522,8 @@ def picker(P, tr, exp):
         f'<button type="button" class="s-{x["k"]}" data-k="{x["k"]}" aria-pressed="false"><i></i><span class="sn">{x["sh"]}</span><span class="fn">{x["name"]}</span> <b>{x["v"]}</b></button>' for x in out)
     cfg = dict(sports=out, h=T['pk_many'], sub=T['pk_sub'], all=T['pk_all'], both=T['pk_both'], label=T['pk_sub'])
     return (f'<section class="pick" data-pick="{esc(json.dumps(cfg, ensure_ascii=False))}"><h2 aria-live="polite">{trend_title(T, tr)}</h2><p class="sub">{T["trend_sub"]}</p>'
-            f'<div class="pkb"><div class="pkl"><p class="pkt">{T["pk_tick"]}</p><div class="chips" role="group" aria-label="{T["pk_hint"]}">{chips}</div></div>{trend_chart(P, tr, T["trend_label"])}</div><p class="note pn" hidden></p></section>')
+            f'<div class="pkb"><div class="cmp"><button type="button" class="cmpb" aria-expanded="false">{T["pk_cmp"]}</button><span class="tags"></span></div>'
+            f'<div class="pkl"><div class="chips" role="group" aria-label="{T["pk_hint"]}">{chips}</div></div>{trend_chart(P, tr, T["trend_label"])}</div><p class="note pn" hidden></p></section>')
 
 
 OTHERS = [(X, k) for X, k in ((F, 'floor'), (G, 'rg'), (W, 'sail'), (K, 'keirin'), (A, 'swim'), (M, 'run'), *((x['X'], x['sp']) for x in EXTRA)) if X]
@@ -562,8 +563,8 @@ def home(L):
              (A, 'swim', 'swimming/', 0), (M, 'run', 'marathon/', 0), *((x['X'], x['sp'], x['path'], 0) for x in EXTRA)) if X]
     foot = (f'<div class="fh"><b>{T["how_h"]}:</b>' + ''.join(f'<a class="more s-{k}" href="{P.href(path)}">{T["pk_n"].get(k) or T[PK_NAME.get(k, "nav_" + k)]}</a>' for k, path in names) + '</div>')
     row = lambda c, *cols: f'<div class="g3 {c}">' + ''.join('<div class="col">' + '\n'.join(x) + '</div>' for x in cols) + '</div>'
-    body = ('<div class="dash">' + row('', (ban, how_many(P, exp)), (picker(P, tr, exp), past(P, exp)), (news(P), candidates(P)))
-            + row('one', (next_up(P),)) + row('ph', (sports(P), how_, share)) + foot + '</div>')
+    body = ('<div class="dash">' + row('', (ban, sports(P)), (picker(P, tr, exp), f'<div class="duo">{how_many(P, exp)}{past(P, exp)}</div>'), (news(P), candidates(P)))
+            + row('one', (next_up(P),)) + row('ph', (how_, share)) + foot + '</div>')
     P.write(T['title_home'], T['desc_home'], body)
 
 

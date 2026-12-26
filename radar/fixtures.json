@@ -8,7 +8,7 @@
    "rank": "African Open",
    "tier": "CO",
    "city": "Casablanca",
-   "entries": 141,
+   "entries": 142,
    "isr": []
   },
   {
@@ -19,8 +19,12 @@
    "rank": "European Open",
    "tier": "CO",
    "city": "Sofia",
-   "entries": 78,
-   "isr": []
+   "entries": 100,
+   "isr": [
+    "29532",
+    "67211",
+    "68985"
+   ]
   },
   {
    "id": "3395",

@@ -394,6 +394,18 @@ section h3{font-size:16px;margin:18px 0 4px}
  .da .person{margin:0;background:#fff;border:1px solid var(--grid);border-radius:14px;padding:16px 18px;min-width:0}
  .da>.bk{background:none;border:0;padding:0 2px}
  .da .tbl{width:100%}
+ /* results on a judoka's dashboard: a list, the competition first, its date under it, the place in a round mark */
+ .da .res .tbl,.da .res tbody{display:block}
+ .da .res tr:first-child{display:none}
+ .da .res tr{display:grid;grid-template-columns:minmax(0,1fr) 34px;grid-template-areas:"n p" "d p";align-items:center;gap:0 12px;padding:8px 0;border-top:1px solid var(--grid)}
+ .da .res td{border:0;padding:0;text-align:start!important;direction:inherit}
+ .da .res td:nth-child(1){grid-area:d;color:var(--sub);font-size:12.8px}
+ .da .res td:nth-child(2){grid-area:n;font-weight:700;font-size:15px}
+ .da .res td:nth-child(2) a{text-decoration:none;color:var(--ink)}
+ .da .res td:nth-child(2) a:hover{text-decoration:underline}
+ .da .res .pl{grid-area:p;width:34px;height:34px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-weight:800;font-size:15px;text-align:center!important}
+ .da .res .pl.md{background:var(--blue);color:#fff}
+ .da .res .pl:empty{background:none}
  /* how it works: one line above the footer */
  .fh{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;font-size:14px;padding:4px 2px 0}
  .fh a.more{margin:0;font-size:14px}

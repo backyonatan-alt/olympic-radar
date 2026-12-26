@@ -217,7 +217,8 @@ class Page:
         img = BASE + '/' + (image or PRE[L] + 'preview.png')
         ga = '' if PREVIEW else (f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA}"></script>\n<script>window.dataLayer=window.dataLayer||[];'
                                  f"function gtag(){{dataLayer.push(arguments)}}gtag('js',new Date());gtag('config','{GA}');</script>\n")
-        chrome = f'''<div class="pg s-{self.sport}"><header class="top"><div class="wrap"><a class="brand" href="{self.href()}"><i></i>{T['brand']}</a><span class="ctx">{T['ctx_home']}</span><a class="lang" href="{self.to(PRE[o] + self.path)}" lang="{o}">{T['other']}</a></div></header>
+        wide = ' wide' if self.sport == 'main' or 'class="dx ' in body else ''          # a dashboard over the full width on a computer
+        chrome = f'''<div class="pg s-{self.sport}{wide}"><header class="top"><div class="wrap"><a class="brand" href="{self.href()}"><i></i>{T['brand']}</a><span class="ctx">{T['ctx_home']}</span><a class="lang" href="{self.to(PRE[o] + self.path)}" lang="{o}">{T['other']}</a></div></header>
 {self.nav()}
 <main><div class="wrap">
 {body}
@@ -280,22 +281,28 @@ def fights_table(P, fights):
 def judoka_row(P, j):
     T = P.T
     sub = f'{P.weight(j["w"], False)} · {P.rank(j)}'
-    extra = '' if j['no1'] else f'<small>{T["if_f" if j["sex"] == "W" else "if_m"]}</small>'
+    extra = '' if j['no1'] else f'<small class="ifx">{T["if_f" if j["sex"] == "W" else "if_m"]}</small>'
     return (f'<a class="row{"" if j["no1"] else " alt"}" href="{P.href("j/" + j["slug"] + "/")}"><span><span class="nm">{esc(P.name(j))}</span>'
-            f'<small>{sub}</small>{extra}</span><span class="bar"><i style="width:{min(100, j["medal"] / 0.5 * 100):.1f}%"></i></span>'
+            f'<small>{sub}{"" if j["no1"] else "<i class=st title=" + chr(34) + esc(T["if_f" if j["sex"] == "W" else "if_m"]) + chr(34) + ">*</i>"}</small>{extra}</span><span class="bar"><i style="width:{min(100, j["medal"] / 0.5 * 100):.1f}%"></i></span>'
             f'<span class="p">{pct(j["medal"])}</span></a>')
 
 
 def event_row(P, e):
     n = len(e['people'])
-    return (f'<a href="{P.href("e/" + e["id"] + "/")}"><span class="nm">{esc(P.ev(e))}<small>{P.span(e)} · '
-            f'{P.T["isr_1"] if n == 1 else P.T["isr_n"].format(n=n)}</small></span>{P.change(e["exp0"], e["exp1"], "n2")}</a>')
+    return (f'<a href="{P.href("e/" + e["id"] + "/")}"><span class="nm">{esc(P.ev(e))}<small>{P.span(e)}<span class="isn"> · '
+            f'{P.T["isr_1"] if n == 1 else P.T["isr_n"].format(n=n)}</span></small></span>{P.change(e["exp0"], e["exp1"], "n2")}</a>')
 
 
 def banner(P, big, lab, sub, h1, kick, *arts):
     """The tinted top of each radar: the question, the number and the sport's picture."""
     return (f'<div class="ban"><p class="kick">{kick}</p><h1>{h1}</h1><div class="hero"><div class="num"><div class="big">{big}</div>'
             f'<div class="bigsub"><b>{lab}</b><span>{sub}</span></div></div>{P.art(*arts)}</div></div>')
+
+
+def with_share(ban, share):
+    """A computer shows the share button with the number, inside the tinted box."""
+    wa = re.search(r'<a class="wa".*?</a>', share, re.S).group(0)
+    return ban[:-len('</div>')] + wa.replace('class="wa"', 'class="wa bw"') + '</div>'
 
 
 def trend_title(T, tr):
@@ -557,8 +564,7 @@ def home(L):
     ban = banner(P, n1(exp), T['exp_lab'], T['one_lab'].format(p=pct(one)), T['h1'], T['updated'].format(ev=esc(ev), d=P.date(day)), 'judo', *(k for _, k in OTHERS))
     share = P.share(T['share_home'].format(v=n1(exp), p=pct(one)), 'home', T['share_q'], T['m_share_s'])
     how_ = f'''<section class="howm"><h2>{T['how_h']}</h2><p class="lede">{T['m_how']}</p><p class="note">{T['trend_note']}</p><div class="two"><a class="more s-judo" href="{P.href('how/')}">{T['m_how_j']}</a>{fl}</div></section>'''
-    wa = re.search(r'<a class="wa".*?</a>', share, re.S).group(0)
-    ban = ban[:-len('</div>')] + wa.replace('class="wa"', 'class="wa bw"') + '</div>'          # a computer shows the share button with the number
+    ban = with_share(ban, share)
     names = [('judo', 'how/')] + [(k, path) for X, k, path, t in ((F, 'floor', 'floor/', 0), (G, 'rg', 'rhythmic/', 0), (W, 'sail', 'sailing/', 0), (K, 'keirin', 'cycling/', 0),
              (A, 'swim', 'swimming/', 0), (M, 'run', 'marathon/', 0), *((x['X'], x['sp'], x['path'], 0) for x in EXTRA)) if X]
     foot = (f'<div class="fh"><b>{T["how_h"]}:</b>' + ''.join(f'<a class="more s-{k}" href="{P.href(path)}">{T["pk_n"].get(k) or T[PK_NAME.get(k, "nav_" + k)]}</a>' for k, path in names) + '</div>')
@@ -589,20 +595,23 @@ def judo(L):
         il = [j for j in D['judoka'] if j['w'] == w and j['no1']]
         ilt = f'<small class="il">{esc(P.name(il[0]))} {pct(il[0]["medal"])}</small>' if il else ''
         wg += (f'<a href="{P.href("w/" + wslug(w) + "/")}"><b>{P.weight(w)}</b><small><span class="hide-s">{T["lead"]}: </span>{P.flag(f[0]["nat"])}{bdi(f[0]["name"])}{"" if f[0]["nat"] in ISO else " " + f[0]["nat"]}</small>{ilt}</a>')
-    body = f'''{banner(P, nx(D['now']['exp']), T['exp_lab'], T['one_lab'].format(p=pct(D['now']['one'])), T['jd_h1'], T['updated'].format(ev=esc(P.ev(D['last_event'])), d=P.date(D['as_of'])), 'judo')}
+    share = P.share(T['jd_share_home'].format(v=n1(now['exp']), p=pct(now['one'])), 'judo', T['share_q'], T['share_s'])
+    ban = with_share(banner(P, nx(D['now']['exp']), T['exp_lab'], T['one_lab'].format(p=pct(D['now']['one'])), T['jd_h1'], T['updated'].format(ev=esc(P.ev(D['last_event'])), d=P.date(D['as_of'])), 'judo'), share)
+    # One column on a phone, in this order. On a computer the same parts are placed on a grid, like the main page (.dj in site.css).
+    body = f'''<div class="dx dj">{ban}
 <p class="lede">{T['jd_lede']}</p>
 {next_sport(P, 'judo')}
-<section><h2>{trend_title(T, tr)}</h2><p class="sub">{T['jd_trend_sub']}</p>{trend_chart(P, tr, T['jd_trend_label'])}</section>
-<section class="card"><h2>{T['moved_h'].format(ev=esc(P.ev(last)))}</h2>
+<section class="tr"><h2>{trend_title(T, tr)}</h2><p class="sub">{T['jd_trend_sub']}</p>{trend_chart(P, tr, T['jd_trend_label'])}</section>
+<section class="card mvd"><h2>{T['moved_h'].format(ev=esc(P.ev(last)))}</h2>
 <div class="mv"><span class="n"><b>{T['moved_meter']}</b></span>{P.change(last['exp0'], last['exp1'], 'n2')}</div>
 {mv}<a class="more" href="{P.href('e/' + last['id'] + '/')}">{T['all_fights']}</a></section>
-<section><h2>{T['list_h']}</h2><p class="sub">{T['list_sub']}</p>
+<section class="lst"><h2>{T['list_h']}</h2><p class="sub">{T['list_sub']}</p>
 <div class="rows">{''.join(judoka_row(P, j) for j in D['judoka'])}</div><p class="note">{T['list_note']}</p></section>
-{P.share(T['jd_share_home'].format(v=n1(now['exp']), p=pct(now['one'])), 'judo', T['share_q'], T['share_s'])}
-<section><h2>{T['events_h']}</h2><p class="sub">{T['events_sub']}</p>
+{share}
+<section class="evd"><h2>{T['events_h']}</h2><p class="sub">{T['events_sub']}</p>
 <div class="evs">{''.join(event_row(P, e) for e in D['events'][::-1][:5])}</div><a class="more" href="{P.href('e/')}">{T['all_events']}</a></section>
-<section><h2>{T['weights_h']}</h2><p class="sub">{T['weights_sub']}</p><div class="wg">{wg}</div></section>
-<section><h2>{T['how_h']}</h2><ol class="steps">{steps}</ol><a class="more" href="{P.href('how/')}">{T['how_more']}</a></section>'''
+<section class="wgs"><h2>{T['weights_h']}</h2><p class="sub">{T['weights_sub']}</p><div class="wg">{wg}</div></section>
+<section class="hws"><h2>{T['how_h']}</h2><ol class="steps">{steps}</ol><a class="more" href="{P.href('how/')}">{T['how_more']}</a></section></div>'''
     P.write(T['jd_title_home'], T['jd_desc_home'], body, image=PRE[L] + 'judo/preview.png')
 
 
@@ -966,7 +975,7 @@ def judoka(L, j):
     res = ''.join(f'<tr><td class="num" style="text-align:start">{P.date(ALL_EV[p[1]]["d"] if p[1] in ALL_EV else p[0])}</td><td>'
                   + (f'<a href="{P.href("e/" + p[1] + "/")}">{esc(P.ev(ALL_EV[p[1]]))}</a>' if p[1] in EVENTS else esc(P.ev(ALL_EV[p[1]])) if p[1] in ALL_EV else '')
                   + f'</td><td class="num">{p[3]}</td></tr>' for p in j['placings'][:12])
-    note = '' if j['no1'] else f'<p class="note">{T["if_f" if f else "if_m"]}.</p>'
+    note = '' if j['no1'] else f'<p class="note keep">{T["if_f" if f else "if_m"]}.</p>'
     # written by the build from the numbers, so it appears and goes away by itself: a note when the official
     # ranking and the model disagree a lot, with the last ten fights as the reason
     last = j['fights'][-10:]
@@ -979,18 +988,23 @@ def judoka(L, j):
         note += f'<p class="note">{T["j_go"].format(p=pct(j["go"]))}</p>'
     if j.get('age') and abs(j['age_pts']) >= 5:
         note += f'<p class="note">{T["j_age_up" if j["age_pts"] > 0 else "j_age_down"].format(a=j["age"], n=abs(j["age_pts"]))}</p>'
-    body = f'''<p class="kick"><a href="{P.href('w/' + wslug(j['w']) + '/')}">{P.weight(j['w'])}</a> · {P.rank(j)}</p>
+    share = P.share(T['share_j'].format(name=nm, p=pct(j['medal'])), j['slug'], T['share_jq'].format(name=nm), T['share_s'])
+    wa = re.search(r'<a class="wa".*?</a>', share, re.S).group(0).replace('class="wa"', 'class="wa bw"')
+    nxt = next_card(P, [('judo', e, False) for e in coming('judo')[:3]]).replace('class="card new nx"', 'class="card new nx anx"')
+    # One column on a phone, in this order. On a computer the same parts are placed on a grid (.da in site.css); the next competitions show only there.
+    body = f'''<div class="dx da"><div class="ah"><p class="kick"><a href="{P.href('w/' + wslug(j['w']) + '/')}">{P.weight(j['w'])}</a> · {P.rank(j)}</p>
 <h1>{esc(nm)}</h1>
 <div class="jh"><div class="big">{pct(j['medal'])}</div><div class="bigsub"><b>{T['j_medal']}</b><span>{T['j_gold'].format(p=pct(j['gold']))} · {T['j_record'].format(w=j['record'][0], n=j['record'][1])}</span></div></div>
-{'' if 'class="gap"' in note else '<p class="lede">' + (T['j_two'].format(o=j['wrl'], m=j['frank']) if j['wrl'] else T['j_two_un'].format(m=j['frank'])) + '</p>'}{note}
-<section><h2>{ot}</h2><p class="sub">{T['j_odds_sub'].format(d=P.month(oh[0]['d']))}</p>{c1}</section>
-{P.share(T['share_j'].format(name=nm, p=pct(j['medal'])), j['slug'], T['share_jq'].format(name=nm), T['share_s'])}
-<section><h2>{T['riv_f' if f else 'riv_m']}</h2><p class="sub">{T['riv_sub_f' if f else 'riv_sub']}</p>
+{'' if 'class="gap"' in note else '<p class="lede">' + (T['j_two'].format(o=j['wrl'], m=j['frank']) if j['wrl'] else T['j_two_un'].format(m=j['frank'])) + '</p>'}{note}{wa}</div>
+<section class="tr"><h2>{ot}</h2><p class="sub">{T['j_odds_sub'].format(d=P.month(oh[0]['d']))}</p>{c1}</section>
+{share}
+{nxt}
+<section class="riv"><h2>{T['riv_f' if f else 'riv_m']}</h2><p class="sub">{T['riv_sub_f' if f else 'riv_sub']}</p>
 <table class="tbl"><tr><th>{T['c_name']}</th><th class="num">{T['c_wrl']}</th><th class="num">{T['c_rating']}</th><th class="num">{T['c_medal']}</th><th class="num">{T['c_h2h']}</th></tr>{riv}</table>
 <a class="more" href="{P.href('w/' + wslug(j['w']) + '/')}">{T['full_board']}</a></section>
-<section><h2>{T['fights_h']}</h2>{blocks}</section>
-<section><h2>{T['res_h']}</h2><table class="tbl"><tr><th>{T['c_date']}</th><th>{T['c_event']}</th><th class="num">{T['c_place']}</th></tr>{res}</table></section>
-<a class="more" href="{P.href('judo/')}">{T['back_home']}</a>'''
+<section class="fts"><h2>{T['fights_h']}</h2>{blocks}</section>
+<section class="res"><h2>{T['res_h']}</h2><table class="tbl"><tr><th>{T['c_date']}</th><th>{T['c_event']}</th><th class="num">{T['c_place']}</th></tr>{res}</table></section>
+<a class="more bk" href="{P.href('judo/')}">{T['back_home']}</a></div>'''
     P.write(T['j_title'].format(name=nm), T['j_desc'].format(name=nm, w=P.weight(j['w']), p=pct(j['medal'])), body,
             image=f'{PRE[L]}j/{j["slug"]}/preview.png')
 

@@ -275,14 +275,15 @@ section h3{font-size:16px;margin:18px 0 4px}
 .dash .pick{order:1}.dash .hm{order:2}.dash .past{order:3}.dash .nx{order:4}.dash .nws{order:5}.dash .cand{order:6}.dash .spw{order:7}.dash .share{order:8}.dash .howm{order:9}
 .cmp,.chips .fn,.fh,.ban .bw{display:none}
 .duo{display:contents}
+.anx,.ah .bw,.row .st{display:none}
 /* and on a computer a dashboard over the full width: three columns of cards, then the coming competitions in one strip */
 @media(min-width:1200px){
- .top .wrap,.tabs .wrap,.s-main .wrap{max-width:1560px;padding:0 24px}
+ .top .wrap,.tabs .wrap,.wide .subnav .wrap,.wide .wrap{max-width:1560px;padding:0 24px}
  .tabs .wrap{display:flex;justify-content:space-between}
  .tabs a{padding:9px 6px 8px}
- .s-main{background:#f4f6f9;min-height:100vh}
- .s-main .top{background:#fff}
- .s-main main{padding:18px 0 26px}
+ .wide{background:#f4f6f9;min-height:100vh}
+ .wide .top,.wide .tabs{background:#fff}
+ .wide main{padding:18px 0 26px}
  .dash{gap:16px}
  .g3{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,6.1fr) minmax(0,3.4fr);gap:16px}
  .g3.one{display:block}.g3.ph{display:none}
@@ -294,16 +295,16 @@ section h3{font-size:16px;margin:18px 0 4px}
  .dash .pick>.sub,.dash .hm .sub,.dash .cand .sub,.dash .cand>.note,.dash .past>.note,.dash .nx .fw,.dash .nx .spn{display:none}
  .dash .nws .dt{display:none}
  /* the number */
- .dash .ban{background:var(--tint);border-color:transparent;padding:18px 20px}
- .dash .ban .kick{font-size:12.5px;font-weight:600;margin-bottom:10px}
- .dash .ban h1{font-size:21px}
- .dash .ban .hero{margin-top:10px}
- .dash .ban .num{display:block;padding-bottom:0}
- .dash .ban .big{font-size:112px}
- .dash .ban .art{display:none}
- .dash .ban .bigsub{margin-top:12px}
- .dash .bigsub b{font-size:18px}.dash .bigsub span{font-size:14px}
- .dash .ban .bw{display:inline-block;margin-top:14px;font-size:14px;padding:8px 16px}
+ :is(.dash,.dx) .ban{background:var(--tint);border-color:transparent;padding:18px 20px}
+ :is(.dash,.dx) .ban .kick{font-size:12.5px;font-weight:600;margin-bottom:10px}
+ :is(.dash,.dx) .ban h1{font-size:21px}
+ :is(.dash,.dx) .ban .hero{margin-top:10px}
+ :is(.dash,.dx) .ban .num{display:block;padding-bottom:0}
+ :is(.dash,.dx) .ban .big{font-size:112px}
+ :is(.dash,.dx) .ban .art{display:none}
+ :is(.dash,.dx) .ban .bigsub{margin-top:12px}
+ :is(.dash,.dx) .bigsub b{font-size:18px}:is(.dash,.dx) .bigsub span{font-size:14px}
+ :is(.dash,.dx) .ban .bw{display:inline-block;margin-top:14px;font-size:14px;padding:8px 16px}
  /* the main chart opens with the total alone. "Compare sports" opens a small list, and the picked sports show as tags */
  .dash .pick{--ch:330;position:relative}
  .dash .cmp{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0 2px;min-height:34px}
@@ -349,8 +350,39 @@ section h3{font-size:16px;margin:18px 0 4px}
  .dash .nx{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0 18px}
  .dash .nx h2{grid-column:1/-1}
  .dash .nx .nw:nth-of-type(n+6){display:none}
+ /* the judo page and a judoka's page: the same parts as on a phone, placed on a grid. Every card fills its cell, so the edges line up */
+ .dx{display:grid;gap:16px;align-items:stretch}
+ .dx>*{margin:0;background:#fff;border:1px solid var(--grid);border-radius:14px;padding:16px 18px;min-width:0}
+ .dx h2{font-size:19px;margin-top:0}
+ .dx>.share,.dx>.lede,.dx .sub,.dx .hws{display:none}
+ .dx>.nx{display:block}
+ .dx .nw{padding:8px 0;gap:9px}.dx .nw b{font-size:15px}.dx .nw small{font-size:12.8px}
+ .dx .dot{width:30px;height:30px}.dx .dot svg{width:18px;height:18px}
+ .dj{grid-template-columns:minmax(0,3fr) minmax(0,3.05fr) minmax(0,3.05fr) minmax(0,3.6fr);grid-template-areas:"ban tr tr lst" "nx mvd evd lst" "wgs wgs wgs wgs"}
+ .dj>.ban{grid-area:ban}.dj>.nx{grid-area:nx}.dj>.tr{grid-area:tr}.dj>.mvd{grid-area:mvd}.dj>.evd{grid-area:evd}.dj>.lst{grid-area:lst}.dj>.wgs{grid-area:wgs}
+ .dj .lst>.note,.dj .row .ifx,.dj .evs .isn{display:none}
+ .dj .row .st{display:inline;font-style:normal;font-weight:700;color:var(--blue);margin-inline-start:3px;cursor:help}
+ .dj .row{grid-template-columns:minmax(0,1fr) 84px 46px;padding:9px 0}
+ .dj .row:last-child,.dj .evs a:last-child{border-bottom:0}
+ .dj .rows{margin-top:4px}
+ .dj .wg{grid-template-columns:repeat(7,minmax(0,1fr))}
+ .da{grid-template-columns:minmax(0,3fr) minmax(0,5.2fr) minmax(0,4.6fr);grid-template-areas:"ah tr riv" "anx res riv" "fts fts fts" "bk bk bk"}
+ .da>.ah{grid-area:ah;background:var(--tint);border-color:transparent;padding:18px 20px}
+ .da>.tr{grid-area:tr}.da>.anx{grid-area:anx}.da>.res{grid-area:res}.da>.riv{grid-area:riv}.da>.fts{grid-area:fts}.da>.bk{grid-area:bk}
+ .da .ah h1{font-size:30px;margin-top:6px}
+ .da .jh{display:block;margin-top:10px}
+ .da .jh .big{font-size:104px;line-height:1}
+ .da .jh .bigsub{margin-top:12px}
+ .da .ah .lede,.da .ah .note:not(.keep){display:none}
+ .da .ah .note.keep,.da .ah .gap{font-size:13px;margin-top:12px}
+ .da .ah .bw{display:inline-block;margin-top:16px;font-size:14px;padding:8px 16px}
+ .da>.fts{background:none;border:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+ .da>.fts h2{grid-column:1/-1;margin:8px 2px -4px}
+ .da .person{margin:0;background:#fff;border:1px solid var(--grid);border-radius:14px;padding:16px 18px;min-width:0}
+ .da>.bk{background:none;border:0;padding:0 2px}
+ .da .tbl{width:100%}
  /* how it works: one line above the footer */
  .fh{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;font-size:14px;padding:4px 2px 0}
  .fh a.more{margin:0;font-size:14px}
 }
-@media(min-width:1200px) and (max-width:1399px){.dash .pc{grid-template-columns:repeat(4,minmax(0,1fr))}.dash .pc .b div{width:26px}.dash .pc b{font-size:15px}.dash .pc span{font-size:13px}.dash .cols{gap:3px}.dash .cols b{font-size:12.5px}.dash .row{grid-template-columns:minmax(0,1fr) 46px}.dash .row .bar{display:none}}
+@media(min-width:1200px) and (max-width:1399px){.da .riv tr>:nth-child(3){display:none}.dj .row{grid-template-columns:minmax(0,1fr) 46px}.dj .row .bar{display:none}.dash .pc{grid-template-columns:repeat(4,minmax(0,1fr))}.dash .pc .b div{width:26px}.dash .pc b{font-size:15px}.dash .pc span{font-size:13px}.dash .cols{gap:3px}.dash .cols b{font-size:12.5px}.dash .row{grid-template-columns:minmax(0,1fr) 46px}.dash .row .bar{display:none}}

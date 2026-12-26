@@ -253,3 +253,66 @@ section h3{font-size:16px;margin:18px 0 4px}
 .pc .won i{background:var(--blue)}
 .pc span{display:block;text-align:center;font-weight:700;font-size:14.5px;line-height:1.35;padding-top:7px;white-space:nowrap}
 .pc small{display:block;font-weight:400;font-size:13px;color:var(--sub)}
+/* the main line, sport by sport */
+.chips{display:flex;flex-wrap:wrap;gap:6px 5px;margin-top:12px}
+.chips button{font:400 13.5px/1 Heebo,sans-serif;color:var(--ink);background:#fff;border:1px solid #cfd4dd;border-radius:999px;padding:0 8px;height:34px;flex:none;white-space:nowrap;display:inline-flex;align-items:center;gap:5px;cursor:pointer}
+.chips i{width:10px;height:10px;border-radius:50%;background:var(--blue)}
+.chips b{font-weight:800;direction:ltr}
+.chips button:hover{border-color:var(--blue)}
+.chips [aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.chips [aria-pressed=true] i{background:#fff}
+.chips button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.tip div{white-space:nowrap}
+.tip div b{font-size:13px}
+.tip i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-inline-end:5px}
+/* phone: one row to swipe, running off the edge of the screen so it is clear there is more */
+@media(max-width:480px){.chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-20px;padding:1px 20px}.chips::-webkit-scrollbar{display:none}.chips button{font-size:14px;padding:0 10px;height:38px}}
+@media(min-width:721px){.chips{display:grid;grid-template-columns:repeat(6,auto);gap:6px 4px}.chips button{justify-content:center;padding:0 5px;gap:4px;font-size:13px}.chips i{width:8px;height:8px}}
+/* the main page: one column on a phone and a tablet, in this order */
+.dash{display:flex;flex-direction:column}
+.g3,.col{display:contents}
+.dash>*,.dash .ban{order:0}
+.dash .pick{order:1}.dash .hm{order:2}.dash .past{order:3}.dash .nx{order:4}.dash .nws{order:5}.dash .cand{order:6}.dash .spw{order:7}.dash .share{order:8}.dash .howm{order:9}
+/* and on a computer a dashboard over the full width, three columns of cards */
+@media(min-width:1200px){
+ .top .wrap,.tabs .wrap,.s-main .wrap{max-width:1560px;padding:0 24px}
+ .tabs .wrap{display:flex;justify-content:space-between}
+ .tabs a{padding:9px 6px 8px}
+ .s-main{background:#f4f6f9;min-height:100vh}
+ .s-main .top{background:#fff}
+ .s-main main{padding:18px 0 30px}
+ .dash{gap:16px}
+ .g3{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,6.1fr) minmax(0,3.4fr);gap:16px}
+ .g3.eq{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,1fr)}
+ .col{display:flex;flex-direction:column;gap:16px;min-width:0}
+ .col>*{order:0!important;margin:0;background:#fff;border:1px solid var(--grid);border-radius:14px;padding:16px 18px;min-width:0}
+ .col>:last-child{flex:1}
+ .col>.share{flex:none}.col>.howm{flex:1}
+ .dash h2{font-size:19px}
+ .dash .ban{background:var(--tint);border-color:transparent}
+ .dash .ban h1{font-size:22px}
+ .dash .ban .hero{margin-top:14px}
+ .dash .ban .num{padding-bottom:0}
+ .dash .ban .art{display:none}
+ .dash .bigsub b{font-size:17px}.dash .bigsub span{font-size:14px}
+ .dash .pick{--ch:300}
+ .dash .chips{gap:5px 3px}
+ .dash .chips button{font-size:12.4px;padding:0 3px;height:31px;gap:3px}
+ .dash .chips i{width:7px;height:7px}
+ .dash .cols{margin-top:10px}
+ .dash .gap{font-size:13.5px}
+ .dash .sp,.dash .sp:has(a:nth-child(3)){display:flex;flex-direction:column;gap:0;margin-top:6px}
+ .dash .sp a{order:var(--o);display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:0 10px;background:none;border-radius:0;border-top:1px solid var(--grid);padding:6px 0}
+ .dash .sp .art,.dash .sp i,.dash .xm{display:none}
+ .dash .sp a:hover b{text-decoration:underline}
+ .dash .sp b{font-size:15px}
+ .dash .sp .n{font-size:23px;margin:0;grid-column:2;grid-row:1/3}
+ .dash .sp small{font-size:12.5px;grid-column:1}
+ .dash .nw{padding:7px 0;gap:9px}
+ .dash .nw b{font-size:15px}.dash .nw small{font-size:12.8px}.dash .nw .d{font-size:14.5px}
+ .dash .dot{width:30px;height:30px}.dash .dot svg{width:18px;height:18px}
+ .dash .row{padding:9px 0}
+}
+@media(min-width:1200px) and (max-width:1399px){.dash .chips{display:flex}.dash .chips button{padding:0 7px}}
+@media(min-width:1200px){.dash .spw{display:flex;flex-direction:column}.dash .sp{flex:1}.dash .sp a{flex:1;align-content:center}}
+@media(min-width:1200px) and (max-width:1399px){.dash .pick{--ch:440}.dash .g3.eq{grid-template-columns:repeat(3,minmax(0,1fr))}.dash .row{grid-template-columns:minmax(0,2.4fr) minmax(0,1fr) 46px}}

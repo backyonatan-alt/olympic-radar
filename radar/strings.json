@@ -785,7 +785,24 @@
   "past_n": [
    "הרצנו את המודל של היום רק על תוצאות מלפני כל אולימפיאדה. בשני הצדדים אותם שבעה ענפים: ג׳ודו, קרקע, גלישת רוח, התעמלות אמנותית, שחייה, מרתון וקפיצה לגובה. בטוקיו הייתה עוד מדליה, ארד בטאקוונדו, ענף שהרדאר לא מכסה. לוס אנג׳לס היא המספר של היום, עם עוד ארבעה ענפים.",
    "הבדיקה מחמיאה קצת למודל: את הענפים וחלק מההגדרות בחרנו כשכבר ידענו איך השנים האלה נגמרו."
-  ]
+  ],
+  "pk_all": "סה״כ",
+  "pk_hint": "בחירת הקווים בגרף",
+  "pk_h": "{name}: מ-{a} מדליות ל-{b}",
+  "pk_flat": "{name}: {b} מדליות, כמו אחרי פריז",
+  "pk_one": "{name}: {b} מדליות צפויות",
+  "pk_many": "הענפים זה מול זה",
+  "pk_sub": "מדליות צפויות לישראל לפי ענף",
+  "pk_n": {
+   "floor": "קרקע",
+   "beach": "כדורעף חופים",
+   "rg": "אמנותית"
+  },
+  "pk_note": {
+   "keirin": "אופני מסלול: יש מספיק תוצאות רק מאוקטובר 2025.",
+   "lax": "לקרוס: יש מספיק תוצאות רק מנובמבר 2026."
+  },
+  "pk_both": "מדליות צפויות לישראל, בסך הכול ולפי ענף"
  },
  "en": {
   "brand": "Israel Olympics Radar",
@@ -798,7 +815,7 @@
   "exp_lab": "expected medals",
   "one_lab": "{p} chance of at least one medal",
   "trend_flat": "{b} medals: the forecast has barely moved",
-  "trend_sub": "Israel's expected medals, all sports together, after every competition",
+  "trend_sub": "Israel's expected medals after every competition",
   "trend_label": "Israel's expected medals in Los Angeles after every competition",
   "after_paris": "After Paris",
   "now": "Today",
@@ -1573,6 +1590,21 @@
   "past_n": [
    "We ran today's model on results from before each Olympics only. Both sides count the same seven sports: judo, floor, windsurfing, rhythmic gymnastics, swimming, marathon and high jump. Tokyo had one more medal, a bronze in taekwondo, which the radar does not cover. Los Angeles is today's number, with four more sports.",
    "The test flatters the model a little: we chose the sports and some of the settings already knowing how those years ended."
-  ]
+  ],
+  "pk_all": "Total",
+  "pk_hint": "Choose the lines on the chart",
+  "pk_h": "{name}: from {a} medals to {b}",
+  "pk_flat": "{name}: {b} medals, same as after Paris",
+  "pk_one": "{name}: {b} expected medals",
+  "pk_many": "Sports side by side",
+  "pk_sub": "Israel's expected medals by sport",
+  "pk_n": {
+   "beach": "Beach volleyball"
+  },
+  "pk_note": {
+   "keirin": "Track cycling: enough results only from October 2025.",
+   "lax": "Lacrosse: enough results only from November 2026."
+  },
+  "pk_both": "Israel's expected medals, in total and by sport"
  }
 }

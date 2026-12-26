@@ -348,7 +348,7 @@ def news(P):
     link = lambda sp, path: f'a class="nw s-{sp}" href="{P.href(path)}"' if path else f'div class="nw s-{sp}"'
     rows = ''.join(f'<{link(sp, path)}><span class="dot">{icon(sp)}</span><span class="n"><b>{a}</b><small>{s}</small></span>{c}</{"a" if path else "div"}>'
                    for _, sp, a, s, c, path in items)
-    return f'<section class="card new"><h2>{T["new_h"]}</h2>{rows}</section>'
+    return f'<section class="card new nws"><h2>{T["new_h"]}</h2>{rows}</section>'
 
 
 NECK = 0.05            # two sailors closer than this for the same place are both named
@@ -374,7 +374,7 @@ def candidates(P, n=6):
     c.sort(key=lambda x: -x[0])
     rows = ''.join(f'<a class="row cd s-{sp}" href="{P.href(path)}"><span class="who"><span class="dot">{icon(sp)}</span><span><span class="nm">{nm}</span><small>{sub}</small></span></span>'
                    f'<span class="bar"><i style="width:{m / max(0.5, c[0][0]) * 100:.1f}%"></i></span><span class="p">{pct(m)}</span></a>' for m, sp, nm, sub, path in c[:n])
-    return (f'<section><h2>{T["cand_h"]}</h2><p class="sub">{T["cand_sub"]}</p><div class="rows">{rows}</div>'
+    return (f'<section class="cand"><h2>{T["cand_h"]}</h2><p class="sub">{T["cand_sub"]}</p><div class="rows">{rows}</div>'
             f'<p class="note">{T["cand_note"]}</p></section>')
 
 
@@ -427,7 +427,7 @@ def next_card(P, rows):
         body = (f'<span class="dot">{icon(sp)}</span><span class="n"><b>{esc(next_title(P, k, e))}</b>'
                 f'<small>{P.T["sp_" + sp] + " · " if link else ""}{next_when(P, e)}{who}</small></span>')
         out += f'<a class="nw s-{sp}" href="{P.href(path)}">{body}</a>' if link else f'<div class="nw s-{sp}">{body}</div>'
-    return f'<section class="card new"><h2>{P.T["nx_h"]}</h2>{out}</section>' if out else ''
+    return f'<section class="card new nx"><h2>{P.T["nx_h"]}</h2>{out}</section>' if out else ''
 
 
 def next_up(P):
@@ -472,7 +472,7 @@ def how_many(P, exp):
     cols = ''.join(f'<div class="c{" on" if i == top else ""}"><b>{pct(x)}</b><i style="height:{x / max(v) * 120:.0f}px"></i><span>{i if i < LAST else f"{LAST}+"}</span></div>' for i, x in enumerate(v))
     g = sum(c[GOAL:]); g = T['hm_under'] if g < 0.01 else pct(g)
     h = T['hm_h'].format(n=top) if top not in (1, LAST) else T['hm_h1' if top == 1 else 'hm_h_last'].format(n=LAST)
-    return (f'<section><h2>{h}</h2><p class="sub">{T["hm_sub"]}</p><div class="cols" role="img" aria-label="{esc(T["hm_sub"])}">{cols}</div>'
+    return (f'<section class="hm"><h2>{h}</h2><p class="sub">{T["hm_sub"]}</p><div class="cols" role="img" aria-label="{esc(T["hm_sub"])}">{cols}</div>'
             f'<p class="axis">{T["hm_axis"]}</p><p class="gap">{T["hm_goal"].format(p=ltr(g), n=GOAL)}</p></section>')
 
 
@@ -492,6 +492,32 @@ def past(P, exp):
     return (f'<section class="past"><p class="kick">{T["past_k"]}</p><h2>{T["past_h"]}</h2><p class="sub">{T["past_sub"]}</p>'
             f'<div class="pk"><span><i></i>{T["past_m"]}</span><span class="won"><i></i>{T["past_w"]}</span></div>'
             f'<div class="pc" role="img" aria-label="{esc(aria)}">{cols}</div>' + ''.join(f'<p class="note">{x}</p>' for x in T['past_n']) + '</section>')
+
+
+def picker(P, tr, exp):
+    """The line chart with a breakdown by sport: one row of buttons, the total and every sport with its number today. Each
+    one turns its own line on or off, so the total and any sports can be on together. A line starts at the sport's first real value and is never drawn before it."""
+    T = P.T
+    name = {'judo': 'nav_judo', 'floor': 'nav_floor', 'sail': 'sp_sail', 'high': 'sp_high', 'beach': 'nav_beach', 'horse': 'sp_horse', 'lax': 'sp_lax', 'keirin': 'sp_keirin'}
+    zero = lambda v: '0' if v < 0.005 else nx(v)
+    out = []
+    for X, k in ((D, 'judo'), *OTHERS):
+        pts = []
+        for i, t in enumerate(X['trend']):
+            lab = P.ev(ALL_EV[t['e']]) if k == 'judo' else fev(P, X['events'][t['e']] if 'e' in t and 'label' not in t else t)
+            pts.append([t['d'], round(t['exp'], 4), T['after_paris'] if i == 0 and t['d'] < '2024-08-15' else lab])
+        now = round(X['now']['exp'], 4)
+        if pts[-1][1] != now or pts[-1][0] < D['as_of']: pts.append([D['as_of'], now, T['f_now']])
+        few = len(X['trend']) <= 11          # few competitions: straight steps with a dot at each, no curve between them
+        a, b, nm = zero(pts[0][1]), zero(now), T['pk_n'].get(k) or T[name.get(k, 'nav_' + k)]
+        h = T['pk_one'].format(name=nm, b=b) if len(X['trend']) == 1 else T['pk_h' if a != b else 'pk_flat'].format(name=nm, a=a, b=b)
+        out.append(dict(k=k, name=nm, sh=T['nav_' + k] if k != 'sail' else nm, h=h, v=b, now=now, p=pts, few=few, note=T['pk_note'].get(k, '')))
+    out.sort(key=lambda x: -x['now'])
+    chips = f'<button type="button" class="pk-all" data-k="" aria-pressed="true"><i></i>{T["pk_all"]} <b>{n1(exp)}</b></button>' + ''.join(
+        f'<button type="button" class="s-{x["k"]}" data-k="{x["k"]}" aria-pressed="false"><i></i>{x["sh"]} <b>{x["v"]}</b></button>' for x in out)
+    cfg = dict(sports=out, h=T['pk_many'], sub=T['pk_sub'], all=T['pk_all'], both=T['pk_both'], label=T['pk_sub'])
+    return (f'<section class="pick" data-pick="{esc(json.dumps(cfg, ensure_ascii=False))}"><h2 aria-live="polite">{trend_title(T, tr)}</h2><p class="sub">{T["trend_sub"]}</p>'
+            f'<div class="chips" role="group" aria-label="{T["pk_hint"]}">{chips}</div>{trend_chart(P, tr, T["trend_label"])}<p class="note pn" hidden></p></section>')
 
 
 OTHERS = [(X, k) for X, k in ((F, 'floor'), (G, 'rg'), (W, 'sail'), (K, 'keirin'), (A, 'swim'), (M, 'run'), *((x['X'], x['sp']) for x in EXTRA)) if X]
@@ -520,16 +546,14 @@ def home(L):
     fl = ''.join(f'<a class="more s-{k}" href="{P.href(path)}">{T[t]}</a>' for X, k, path, t in (
         (F, 'floor', 'floor/', 'm_how_f'), (G, 'rg', 'rhythmic/', 'm_how_rg'), (W, 'sail', 'sailing/', 'm_how_s'), (K, 'keirin', 'cycling/', 'm_how_keirin'),
         (A, 'swim', 'swimming/', 'm_how_swim'), (M, 'run', 'marathon/', 'm_how_run'), *((x['X'], x['sp'], x['path'], 'm_how_' + x['sp']) for x in EXTRA)) if X)
-    body = f'''{banner(P, n1(exp), T['exp_lab'], T['one_lab'].format(p=pct(one)), T['h1'], T['updated'].format(ev=esc(ev), d=P.date(day)), 'judo', *(k for _, k in OTHERS))}
-<section><h2>{trend_title(T, tr)}</h2><p class="sub">{T['trend_sub']}</p>{trend_chart(P, tr, T['trend_label'])}</section>
-{how_many(P, exp)}
-{past(P, exp)}
-{next_up(P)}
-{news(P)}
-{candidates(P)}
-{sports(P)}
-{P.share(T['share_home'].format(v=n1(exp), p=pct(one)), 'home', T['share_q'], T['m_share_s'])}
-<section><h2>{T['how_h']}</h2><p class="lede">{T['m_how']}</p><p class="note">{T['trend_note']}</p><div class="two"><a class="more s-judo" href="{P.href('how/')}">{T['m_how_j']}</a>{fl}</div></section>'''
+    # On a computer the parts sit in columns, like a dashboard. On a phone the columns dissolve and the parts follow each
+    # other in the order set in site.css (.dash).
+    ban = banner(P, n1(exp), T['exp_lab'], T['one_lab'].format(p=pct(one)), T['h1'], T['updated'].format(ev=esc(ev), d=P.date(day)), 'judo', *(k for _, k in OTHERS))
+    share = P.share(T['share_home'].format(v=n1(exp), p=pct(one)), 'home', T['share_q'], T['m_share_s'])
+    how_ = f'''<section class="howm"><h2>{T['how_h']}</h2><p class="lede">{T['m_how']}</p><p class="note">{T['trend_note']}</p><div class="two"><a class="more s-judo" href="{P.href('how/')}">{T['m_how_j']}</a>{fl}</div></section>'''
+    row = lambda c, *cols: f'<div class="g3 {c}">' + ''.join('<div class="col">' + '\n'.join(x) + '</div>' for x in cols) + '</div>'
+    body = ('<div class="dash">' + row('', (ban, sports(P)), (picker(P, tr, exp), how_many(P, exp)), (news(P), next_up(P)))
+            + row('eq', (candidates(P),), (past(P, exp),), (how_, share)) + '</div>')
     P.write(T['title_home'], T['desc_home'], body)
 
 
@@ -601,9 +625,9 @@ def sports(P):
         return ''
     T = P.T
     def tile(k, path, name, v, sub):
-        return (f'<a class="s-{k}" href="{P.href(path)}">{P.art(k)}<b>{name}</b><span class="n">{nx(v)}</span>'
-                f'<small>{T["sp_exp"]} · {sub}</small><i>{T["sp_open"]}</i></a>')
-    return (f'<section><h2>{T["sp_h"]}</h2><div class="sp">'
+        return (f'<a class="s-{k}" style="--o:{-round(v * 1000)}" href="{P.href(path)}">{P.art(k)}<b>{name}</b><span class="n">{nx(v)}</span>'
+                f'<small><span class="xm">{T["sp_exp"]} · </span>{sub}</small><i>{T["sp_open"]}</i></a>')
+    return (f'<section class="spw"><h2>{T["sp_h"]}</h2><div class="sp">'
             + tile('judo', 'judo/', T['sp_judo'], D['now']['exp'], T['sp_judo_sub'].format(n=len(D['judoka'])))
             + tile('floor', 'floor/', T['sp_floor'], F['now']['exp'], T['sp_floor_sub'].format(p=pct(F['me']['medal'])))
             + (tile('rg', 'rhythmic/', T['sp_rg'], G['now']['exp'], T['sp_rg_sub'].format(p=pct(G['me']['medal']))) if G else '')

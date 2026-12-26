@@ -384,7 +384,7 @@ NEXT_OF = {'judo': ('judo', 'judo/', D), 'floor': ('floor', 'floor/', F), 'rhyth
 
 def coming(k):
     """The next competitions of a sport. In judo a small Open only counts when Israelis are entered in it."""
-    return [e for e in FIX.get(k, []) if e['d'] >= str(date.today()) and (k != 'judo' or e.get('isr') or e['tier'] != 'CO')] if NEXT_OF[k][2] else []
+    return [e for e in FIX.get(k, []) if e['d'] >= str(date.today()) and (k != 'judo' or e['tier'] != 'CO' or any(j['pid'] in e.get('isr', []) for j in D['judoka']))] if NEXT_OF[k][2] else []
 
 
 def next_title(P, k, e):
@@ -409,6 +409,7 @@ def next_who(P, k, e):
     if k == 'judo':
         L = [j for j in D['judoka'] if j['pid'] in e.get('isr', [])]
         if L: return T['nx_ent'].format(names=esc(', '.join(P.name(j) for j in L)))
+        if e.get('isr'): return ''        # the list is open and none of the judoka on the radar is on it
         L = [j for j in D['judoka'] if j['no1']][:3]
     elif k == 'windsurfing':
         L = []
@@ -423,9 +424,9 @@ def next_card(P, rows):
     out = ''
     for k, e, link in rows:
         sp, path, _ = NEXT_OF[k]
-        who = '<br>' + next_who(P, k, e) if link or e.get('isr') else ''        # a sport's own page lists its people just below
+        who = next_who(P, k, e) if link or e.get('isr') else ''        # a sport's own page lists its people just below
         body = (f'<span class="dot">{icon(sp)}</span><span class="n"><b>{esc(next_title(P, k, e))}</b>'
-                f'<small>{P.T["sp_" + sp] + " · " if link else ""}{next_when(P, e)}{who}</small></span>')
+                f'<small>{P.T["sp_" + sp] + " · " if link else ""}{next_when(P, e)}{"<br>" + who if who else ""}</small></span>')
         out += f'<a class="nw s-{sp}" href="{P.href(path)}">{body}</a>' if link else f'<div class="nw s-{sp}">{body}</div>'
     return f'<section class="card new nx"><h2>{P.T["nx_h"]}</h2>{out}</section>' if out else ''
 

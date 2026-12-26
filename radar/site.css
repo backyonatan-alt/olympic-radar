@@ -240,3 +240,16 @@ section h3{font-size:16px;margin:18px 0 4px}
 @media(max-width:480px){.top .ctx{display:none}.top .lang{margin-inline-start:auto}}
 
 @media(min-width:481px){.tabs .wrap{display:grid;grid-template-columns:repeat(6,1fr)}.tabs a{justify-content:center;padding:7px 5px 6px}}
+/* the model against past Olympics: two columns per Games */
+.pk{display:flex;gap:18px;margin-top:14px;font-size:14.5px}
+.pk i{display:inline-block;width:13px;height:13px;border-radius:3px;background:var(--bar);margin-inline-end:6px;vertical-align:-2px}
+.pk .won i{background:var(--blue)}
+.pc{display:grid;grid-template-columns:repeat(4,1fr);margin-top:12px}
+.pc .b{display:flex;justify-content:center;align-items:flex-end;gap:3px;height:200px;border-bottom:1px solid var(--ink)}
+.pc .b div{width:34px;text-align:center;line-height:1.3}
+.pc b{font-weight:800;font-size:18px;color:var(--sub)}
+.pc .won b{color:var(--ink)}
+.pc .b i{display:block;background:var(--bar);border-radius:3px 3px 0 0}
+.pc .won i{background:var(--blue)}
+.pc span{display:block;text-align:center;font-weight:700;font-size:14.5px;line-height:1.35;padding-top:7px;white-space:nowrap}
+.pc small{display:block;font-weight:400;font-size:13px;color:var(--sub)}

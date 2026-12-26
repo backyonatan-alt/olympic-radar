@@ -758,7 +758,34 @@
   "lx_c_team": "נבחרת",
   "j_age_up": "גיל: {a}. לפי הממוצע בגיל הזה, המודל מוסיף לדירוג {n} נקודות עד לוס אנג׳לס.",
   "j_age_down": "גיל: {a}. לפי הממוצע בגיל הזה, המודל מוריד מהדירוג {n} נקודות עד לוס אנג׳לס.",
-  "j_go": "הסיכוי להתחרות בלוס אנג׳לס, לפי המודל: {p}. הסיכוי למדליה כבר כולל אותו."
+  "j_go": "הסיכוי להתחרות בלוס אנג׳לס, לפי המודל: {p}. הסיכוי למדליה כבר כולל אותו.",
+  "past_k": "ואיך הוא היה מצליח בעבר?",
+  "past_h": "קרוב בריו ובטוקיו, נמוך מדי בפריז",
+  "past_sub": "מדליות של ישראל: למה המודל היה מצפה 19 חודשים לפני כל אולימפיאדה, ומה קרה בסוף",
+  "past_m": "המודל ציפה",
+  "past_w": "זכינו",
+  "past_g": [
+   [
+    "ריו",
+    "2016"
+   ],
+   [
+    "טוקיו",
+    "2020"
+   ],
+   [
+    "פריז",
+    "2024"
+   ],
+   [
+    "לוס אנג׳לס",
+    "2028"
+   ]
+  ],
+  "past_n": [
+   "הרצנו את המודל של היום רק על תוצאות מלפני כל אולימפיאדה. בשני הצדדים אותם שבעה ענפים: ג׳ודו, קרקע, גלישת רוח, התעמלות אמנותית, שחייה, מרתון וקפיצה לגובה. בטוקיו הייתה עוד מדליה, ארד בטאקוונדו, ענף שהרדאר לא מכסה. לוס אנג׳לס היא המספר של היום, עם עוד ארבעה ענפים.",
+   "הבדיקה מחמיאה קצת למודל: את הענפים וחלק מההגדרות בחרנו כשכבר ידענו איך השנים האלה נגמרו."
+  ]
  },
  "en": {
   "brand": "Israel Olympics Radar",
@@ -1519,6 +1546,33 @@
   "lx_c_team": "Team",
   "j_age_up": "Age: {a}. Going by the average at this age, the model adds {n} points to the rating by Los Angeles.",
   "j_age_down": "Age: {a}. Going by the average at this age, the model takes {n} points off the rating by Los Angeles.",
-  "j_go": "Chance of competing in Los Angeles, by the model: {p}. The medal chance already includes it."
+  "j_go": "Chance of competing in Los Angeles, by the model: {p}. The medal chance already includes it.",
+  "past_k": "How would it have done before?",
+  "past_h": "Close in Rio and Tokyo, far too low in Paris",
+  "past_sub": "Israel's medals: what the model would have expected 19 months before each Olympics, and what happened",
+  "past_m": "Model expected",
+  "past_w": "Medals won",
+  "past_g": [
+   [
+    "Rio",
+    "2016"
+   ],
+   [
+    "Tokyo",
+    "2020"
+   ],
+   [
+    "Paris",
+    "2024"
+   ],
+   [
+    "Los Angeles",
+    "2028"
+   ]
+  ],
+  "past_n": [
+   "We ran today's model on results from before each Olympics only. Both sides count the same seven sports: judo, floor, windsurfing, rhythmic gymnastics, swimming, marathon and high jump. Tokyo had one more medal, a bronze in taekwondo, which the radar does not cover. Los Angeles is today's number, with four more sports.",
+   "The test flatters the model a little: we chose the sports and some of the settings already knowing how those years ended."
+  ]
  }
 }

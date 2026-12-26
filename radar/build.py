@@ -476,6 +476,24 @@ def how_many(P, exp):
             f'<p class="axis">{T["hm_axis"]}</p><p class="gap">{T["hm_goal"].format(p=ltr(g), n=GOAL)}</p></section>')
 
 
+PAST = opt('past.json')         # today's model, given only the results from before Rio, Tokyo and Paris. Made once, see past/README.md
+
+
+def past(P, exp):
+    """Two columns per Olympics: what the model would have expected and what Israel won. Los Angeles is the live number."""
+    T = P.T
+    if not PAST: return ''
+    rows = [(g, PAST[g]['exp'], PAST[g]['won']) for g in ('2016', '2021', '2024')] + [('2028', exp, None)]
+    top = max(max(e, w or 0) for _, e, w in rows)
+    col = lambda v, t, k: f'<div class="{k}"><b>{t}</b><i style="height:{v / top * 170:.0f}px"></i></div>'
+    cols = ''.join(f'<div class="g"><div class="b">{col(e, n1(e), "m")}{col(w, w, "won") if w is not None else ""}</div><span>{c}<small>{y}</small></span></div>'
+                   for (g, e, w), (c, y) in zip(rows, T['past_g']))
+    aria = '. '.join(f'{c} {y}: {T["past_m"]} {n1(e)}' + (f', {T["past_w"]} {w}' if w is not None else '') for (g, e, w), (c, y) in zip(rows, T['past_g']))
+    return (f'<section class="past"><p class="kick">{T["past_k"]}</p><h2>{T["past_h"]}</h2><p class="sub">{T["past_sub"]}</p>'
+            f'<div class="pk"><span><i></i>{T["past_m"]}</span><span class="won"><i></i>{T["past_w"]}</span></div>'
+            f'<div class="pc" role="img" aria-label="{esc(aria)}">{cols}</div>' + ''.join(f'<p class="note">{x}</p>' for x in T['past_n']) + '</section>')
+
+
 OTHERS = [(X, k) for X, k in ((F, 'floor'), (G, 'rg'), (W, 'sail'), (K, 'keirin'), (A, 'swim'), (M, 'run'), *((x['X'], x['sp']) for x in EXTRA)) if X]
 
 
@@ -505,6 +523,7 @@ def home(L):
     body = f'''{banner(P, n1(exp), T['exp_lab'], T['one_lab'].format(p=pct(one)), T['h1'], T['updated'].format(ev=esc(ev), d=P.date(day)), 'judo', *(k for _, k in OTHERS))}
 <section><h2>{trend_title(T, tr)}</h2><p class="sub">{T['trend_sub']}</p>{trend_chart(P, tr, T['trend_label'])}</section>
 {how_many(P, exp)}
+{past(P, exp)}
 {next_up(P)}
 {news(P)}
 {candidates(P)}

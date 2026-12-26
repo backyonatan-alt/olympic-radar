@@ -96,7 +96,15 @@ document.addEventListener('click',function(e){var b=e.target.closest&&e.target.c
     box.setAttribute('data-chart',JSON.stringify({label:C.label,x0:T0.s[0].p[0][0],x1:T0.x1,vf:'nx',y:tot?T0.y:axis(mx),r:many?(wide?172:116):44,h:L.length>5?300:0,s:L}));
     h.textContent=tot?sec._all.h:many?C.h:on[0].h;sub.textContent=tot?C.both:C.sub;note.textContent=nt.join(' ');note.hidden=!nt.length}
   /* a shorter title must not pull the buttons up from under the finger */
-  sub.style.paddingBottom=0;sub.style.paddingBottom=Math.max(0,sec._all.y-(B[0].parentNode.offsetTop-sec.offsetTop))+'px';
+  var cb=sec.querySelector('.cmpb'),tg=sec.querySelector('.tags');
+  if(cb&&cb.offsetParent){tg.innerHTML=on.map(function(x){return '<button type="button" class="tag s-'+x.k+'" data-k="'+x.k+'">'+x.name+'<i></i></button>'}).join('')}       /* a computer: the picked sports show as tags next to the button */
+  else{sub.style.paddingBottom=0;sub.style.paddingBottom=Math.max(0,sec._all.y-(B[0].parentNode.offsetTop-sec.offsetTop))+'px'}
   draw(box);if(window.gtag)gtag('event','chart_sports',{sports:on.map(function(s){return s.k}).concat(tot?['all']:[]).join(','),page_lang:document.documentElement.lang})});
+/* a computer: the list of sports is closed until "compare sports" is pressed; a tag takes its sport off the chart */
+document.addEventListener('click',function(e){var t=e.target,sec=document.querySelector('.pick');if(!sec||!t.closest)return;
+  var b=t.closest('.cmpb'),tag=t.closest('.tags .tag'),open=sec.classList.contains('open');
+  if(tag){var c=sec.querySelector('.chips [data-k="'+tag.dataset.k+'"]');if(c)c.click();return}
+  if(b||(open&&!t.closest('.pkl'))){sec.classList.toggle('open',b?!open:false);sec.querySelector('.cmpb').setAttribute('aria-expanded',String(sec.classList.contains('open')))}});
+document.addEventListener('keydown',function(e){var sec=document.querySelector('.pick.open');if(sec&&e.key==='Escape'){sec.classList.remove('open');var b=sec.querySelector('.cmpb');b.setAttribute('aria-expanded','false');b.focus()}});
 window.radarDraw=all;
 })();

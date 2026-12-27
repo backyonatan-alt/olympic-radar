@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-26",
+ "as_of": "2026-12-27",
  "last_event": {
   "id": "17247",
   "d": "2026-10-17",
@@ -269,16 +269,16 @@
   }
  },
  "now": {
-  "exp": 0.3127,
-  "one": 0.3023
+  "exp": 0.3128,
+  "one": 0.3024
  },
  "me": {
   "gid": "37118",
   "name": "Artem DOLGOPYAT",
   "nat": "ISR",
-  "medal": 0.275,
-  "final": 0.4747,
-  "gold": 0.0954,
+  "medal": 0.2751,
+  "final": 0.4748,
+  "gold": 0.0955,
   "score": 14.15,
   "n": 24,
   "place": 3,
@@ -291,8 +291,8 @@
    "name": "Jake JARMAN",
    "nat": "GBR",
    "medal": 0.3674,
-   "final": 0.5524,
-   "gold": 0.1398,
+   "final": 0.5523,
+   "gold": 0.1397,
    "score": 14.19,
    "n": 10
   },
@@ -300,9 +300,9 @@
    "gid": "41146",
    "name": "Carlos Edriel YULO",
    "nat": "PHI",
-   "medal": 0.3071,
+   "medal": 0.307,
    "final": 0.5139,
-   "gold": 0.1311,
+   "gold": 0.131,
    "score": 14.16,
    "n": 17
   },
@@ -310,9 +310,9 @@
    "gid": "37118",
    "name": "Artem DOLGOPYAT",
    "nat": "ISR",
-   "medal": 0.275,
-   "final": 0.4747,
-   "gold": 0.0954,
+   "medal": 0.2751,
+   "final": 0.4748,
+   "gold": 0.0955,
    "score": 14.15,
    "n": 24,
    "place": 3,
@@ -323,8 +323,8 @@
    "gid": "68655",
    "name": "Shoma TSUKIYAMA",
    "nat": "JPN",
-   "medal": 0.2438,
-   "final": 0.4427,
+   "medal": 0.2437,
+   "final": 0.4425,
    "gold": 0.0812,
    "score": 14.02,
    "n": 4
@@ -334,8 +334,8 @@
    "name": "Arsenii DUKHNO",
    "nat": "RUS",
    "medal": 0.2424,
-   "final": 0.4501,
-   "gold": 0.0924,
+   "final": 0.4499,
+   "gold": 0.0923,
    "score": 13.93,
    "n": 4
   },
@@ -353,9 +353,9 @@
    "gid": "89229",
    "name": "Harry HEPWORTH",
    "nat": "GBR",
-   "medal": 0.1277,
+   "medal": 0.1278,
    "final": 0.2988,
-   "gold": 0.0364,
+   "gold": 0.0363,
    "score": 13.82,
    "n": 13
   },
@@ -365,7 +365,7 @@
    "nat": "USA",
    "medal": 0.1231,
    "final": 0.3167,
-   "gold": 0.0437,
+   "gold": 0.0436,
    "score": 13.76,
    "n": 5
   },
@@ -373,9 +373,9 @@
    "gid": "73376",
    "name": "Sunghyun RYU",
    "nat": "KOR",
-   "medal": 0.1229,
+   "medal": 0.1228,
    "final": 0.2974,
-   "gold": 0.0282,
+   "gold": 0.0281,
    "score": 13.86,
    "n": 13
   },
@@ -384,8 +384,8 @@
    "name": "Milad KARIMI",
    "nat": "KAZ",
    "medal": 0.1103,
-   "final": 0.3095,
-   "gold": 0.0529,
+   "final": 0.3096,
+   "gold": 0.053,
    "score": 13.66,
    "n": 30
   },
@@ -393,8 +393,8 @@
    "gid": "54796",
    "name": "Yahor SHARAMKOU",
    "nat": "BLR",
-   "medal": 0.0867,
-   "final": 0.2616,
+   "medal": 0.0866,
+   "final": 0.2617,
    "gold": 0.0301,
    "score": 13.7,
    "n": 22
@@ -404,7 +404,7 @@
    "name": "Karl Jahrel Eldrew YULO",
    "nat": "PHI",
    "medal": 0.0814,
-   "final": 0.2554,
+   "final": 0.2553,
    "gold": 0.0267,
    "score": 13.54,
    "n": 13

@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-26",
+ "as_of": "2026-12-27",
  "last_event": {
   "d": "2026-11-09",
   "label": {
@@ -11,7 +11,7 @@
   {
    "he": "נבחרת הנשים",
    "en": "Israel's women",
-   "medal": 0.1926
+   "medal": 0.1927
   }
  ],
  "news": {
@@ -25,17 +25,17 @@
    "en": "Gold"
   },
   "m0": 0.1599,
-  "m1": 0.1926
+  "m1": 0.1927
  },
  "now": {
-  "exp": 0.1926,
-  "one": 0.1926
+  "exp": 0.1927,
+  "one": 0.1927
  },
  "me": {
   "name": "Israel",
   "me": true,
   "los": 0.7494,
-  "medal": 0.1926,
+  "medal": 0.1927,
   "gold": 0.0169
  },
  "board": [
@@ -44,34 +44,34 @@
    "me": false,
    "los": 1.0,
    "medal": 0.9228,
-   "gold": 0.4978
+   "gold": 0.4977
   },
   {
    "name": "Canada",
    "me": false,
    "los": 0.9936,
-   "medal": 0.8722,
+   "medal": 0.8721,
    "gold": 0.36
   },
   {
    "name": "Great Britain",
    "me": false,
-   "los": 0.9236,
-   "medal": 0.4788,
-   "gold": 0.0732
+   "los": 0.9235,
+   "medal": 0.4789,
+   "gold": 0.0733
   },
   {
    "name": "Australia",
    "me": false,
-   "los": 0.8545,
+   "los": 0.8544,
    "medal": 0.312,
-   "gold": 0.0354
+   "gold": 0.0355
   },
   {
    "name": "Israel",
    "me": true,
    "los": 0.7494,
-   "medal": 0.1926,
+   "medal": 0.1927,
    "gold": 0.0169
   },
   {
@@ -84,21 +84,21 @@
   {
    "name": "Puerto Rico",
    "me": false,
-   "los": 0.3125,
+   "los": 0.3124,
    "medal": 0.0286,
    "gold": 0.0014
   },
   {
    "name": "Czech Republic",
    "me": false,
-   "los": 0.2072,
+   "los": 0.2073,
    "medal": 0.0146,
    "gold": 0.0005
   },
   {
    "name": "Korea",
    "me": false,
-   "los": 0.118,
+   "los": 0.1182,
    "medal": 0.006,
    "gold": 0.0001
   }

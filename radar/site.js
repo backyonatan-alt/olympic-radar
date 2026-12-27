@@ -106,6 +106,14 @@ document.addEventListener('click',function(e){var t=e.target,sec=document.queryS
   if(tag){var c=sec.querySelector('.chips [data-k="'+tag.dataset.k+'"]');if(c)c.click();return}
   if(b||(open&&!t.closest('.pkl'))){sec.classList.toggle('open',b?!open:false);sec.querySelector('.cmpb').setAttribute('aria-expanded',String(sec.classList.contains('open')))}});
 document.addEventListener('keydown',function(e){var sec=document.querySelector('.pick.open');if(sec&&e.key==='Escape'){sec.classList.remove('open');var b=sec.querySelector('.cmpb');b.setAttribute('aria-expanded','false');b.focus()}});
+/* the "i" next to Paris's 7 opens a small list that floats over the chart; the x, a tap outside, the "i" again or Escape closes it */
+function pp(o,foc){var sec=document.querySelector('.past'),b=sec&&sec.querySelector('.ppi'),box=sec&&sec.querySelector('.pp');if(!b||!box)return;
+  box.hidden=!o;sec.classList.toggle('open',o);b.setAttribute('aria-expanded',String(o));
+  if(o)box.style.top=(b.getBoundingClientRect().bottom-sec.getBoundingClientRect().top+8)+'px';
+  if(foc)(o?box.querySelector('.ppx'):b).focus();if(o&&window.gtag)gtag('event','paris_info',{page_lang:document.documentElement.lang})}
+document.addEventListener('click',function(e){var t=e.target,sec=document.querySelector('.past');if(!sec||!t.closest)return;var open=sec.classList.contains('open');
+  if(t.closest('.ppi'))pp(!open,!open);else if(open&&(t.closest('.ppx')||!t.closest('.pp')))pp(false,!!t.closest('.ppx'))});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.querySelector('.past.open'))pp(false,true)});
 /* a computer: "how it works" on a sport's dashboard opens and closes on its title */
 function hw(){[].forEach.call(document.querySelectorAll('.ds>.hws>h2'),function(h){if(h._hw)return;h._hw=1;h.tabIndex=0;h.setAttribute('role','button');h.setAttribute('aria-expanded','false')})}
 document.addEventListener('click',function(e){var h=e.target.closest&&e.target.closest('.ds>.hws>h2');if(!h||!matchMedia('(min-width:1200px)').matches)return;var o=h.parentNode.classList.toggle('open');h.setAttribute('aria-expanded',String(o))});

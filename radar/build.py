@@ -549,13 +549,23 @@ def past(P, exp):
     if not PAST: return ''
     rows = [(g, PAST[g]['exp'], PAST[g]['won']) for g in ('2016', '2021', '2024')] + [('2028', exp, None)]
     top = max(max(e, w or 0) for _, e, w in rows)
-    col = lambda v, t, k: f'<div class="{k}"><b>{t}</b><i style="height:{v / top * 170:.0f}px"></i></div>'
-    cols = ''.join(f'<div class="g"><div class="b">{col(e, n1(e), "m")}{col(w, w, "won") if w is not None else ""}</div><span>{c}<small>{y}</small></span></div>'
+    PP = opt('past_paris.json')
+    info = f'<button type="button" class="ppi" aria-expanded="false" aria-controls="pp" aria-label="{esc(T["pp_i"])}" title="{esc(T["pp_i"])}">i</button>' if PP else ''
+    col = lambda v, t, k, x='': f'<div class="{k}"><b>{t}{x}</b><i style="height:{v / top * 170:.0f}px"></i></div>'
+    cols = ''.join(f'<div class="g"><div class="b">{col(e, n1(e), "m")}{col(w, w, "won", info if g == "2024" else "") if w is not None else ""}</div><span>{c}<small>{y}</small></span></div>'
                    for (g, e, w), (c, y) in zip(rows, T['past_g']))
     aria = '. '.join(f'{c} {y}: {T["past_m"]} {n1(e)}' + (f', {T["past_w"]} {w}' if w is not None else '') for (g, e, w), (c, y) in zip(rows, T['past_g']))
+    pp = ''
+    if PP:      # the "i" next to Paris's 7 opens a small floating list: the seven medals and the chance the model gave each
+        top_p = max(m['p'] for m in PP['medals'])
+        li = ''.join(f'<li><i class="md {m["medal"]}" title="{T["bs_" + m["medal"]]}"></i><b>{m[P.L]}</b><span><i style="width:{m["p"] / .5 * 100:.0f}%"></i></span><em>{pct(m["p"])}</em></li>'
+                     for m in sorted(PP['medals'], key=lambda m: -m['p']))
+        lg = ''.join(f'<span><i class="md {k}"></i>{T["bs_" + k].lower()}</span>' for k in ('gold', 'silver', 'bronze'))
+        pp = (f'<div class="pp" id="pp" role="dialog" aria-label="{esc(T["pp_i"])}" hidden><button type="button" class="ppx" aria-label="{esc(T["pp_x"])}">×</button>'
+              f'<h3>{T["pp_t"]}</h3><ul>{li}</ul><p class="lg">{lg}</p></div>')
     return (f'<section class="past"><p class="kick">{T["past_k"]}</p><h2>{T["past_h"]}</h2><p class="sub">{T["past_sub"]}</p>'
             f'<div class="pk"><span><i></i>{T["past_m"]}</span><span class="won"><i></i>{T["past_w"]}</span></div>'
-            f'<div class="pc" role="img" aria-label="{esc(aria)}">{cols}</div>' + ''.join(f'<p class="note">{x}</p>' for x in T['past_n']) + '</section>')
+            f'<div class="pc" role="group" aria-label="{esc(aria)}">{cols}</div>{pp}' + ''.join(f'<p class="note">{x}</p>' for x in T['past_n']) + '</section>')
 
 
 PK_NAME = {'judo': 'nav_judo', 'floor': 'nav_floor', 'sail': 'sp_sail', 'high': 'sp_high', 'beach': 'nav_beach', 'horse': 'sp_horse', 'lax': 'sp_lax', 'keirin': 'sp_keirin'}

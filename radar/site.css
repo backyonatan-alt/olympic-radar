@@ -273,6 +273,26 @@ section h3{font-size:16px;margin:18px 0 4px}
 .dash{display:flex;flex-direction:column}
 .g3,.col{display:contents}
 .dash>*,.dash .ban{order:0}
+/* the "i" next to Paris's 7: the chart swaps for the list of the seven medals */
+.pc .won b{position:relative;display:inline-block}
+.ppi{position:absolute;inset-inline-start:100%;top:50%;transform:translateY(-50%);margin-inline-start:5px;width:22px;height:22px;padding:0;border:0;border-radius:50%;background:var(--blue);color:#fff;font:italic 800 13.5px/1 Georgia,serif;cursor:pointer}
+.ppi::after{content:"";position:absolute;inset:-11px}
+.ppi:hover,.ppi:focus-visible{background:var(--ink)}
+.past{position:relative}
+.pp{position:absolute;z-index:6;inset-inline:14px;max-width:340px;margin-inline:auto;background:#fff;border:1px solid #cfd4dd;border-radius:12px;box-shadow:0 12px 34px rgba(20,30,50,.22);padding:12px 14px}
+.pp h3{margin:0 0 6px;font-size:13.5px;font-weight:700;color:var(--sub);padding-inline-end:24px}
+.ppx{position:absolute;top:4px;inset-inline-end:4px;width:34px;height:34px;border:0;background:none;color:var(--sub);font-size:22px;line-height:1;cursor:pointer}
+.ppx:hover{color:var(--ink)}
+.pp ul{list-style:none;margin:0;padding:0}
+.pp li{display:grid;grid-template-columns:11px minmax(0,118px) minmax(30px,1fr) 36px;gap:8px;align-items:center;padding:4px 0;font-size:14px;line-height:1.35}
+.pp li b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pp li span{height:7px;border-radius:4px;background:#eef1f6;display:flex}
+.pp li span i{height:100%;background:var(--blue);border-radius:4px}
+.pp li em{font-style:normal;font-weight:800;text-align:end;color:var(--blue)}
+.md{display:inline-block;width:11px;height:11px;border-radius:50%;background:#aeb6c2}
+.md.gold{background:#d9a514}.md.bronze{background:#b9743a}
+.pp .lg{display:flex;gap:12px;margin:8px 0 0;font-size:12px;color:var(--sub)}
+.pp .lg span{display:flex;align-items:center;gap:4px}
 .dash .pick{order:1}.dash .hm{order:2}.dash .past{order:3}.dash .nx{order:4}.dash .nws{order:5}.dash .cand{order:6}.dash .spw{order:7}.dash .share{order:8}.dash .howm{order:9}
 .cmp,.chips .fn,.fh,.ban .bw{display:none}
 .duo{display:contents}

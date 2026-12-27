@@ -277,6 +277,26 @@ section h3{font-size:16px;margin:18px 0 4px}
 .cmp,.chips .fn,.fh,.ban .bw{display:none}
 .duo{display:contents}
 .anx,.ah .bw,.row .st{display:none}
+/* photos of the judoka. Someone without one gets the judo sign in the same circle, so the list stays straight */
+.face{width:42px;height:42px;border-radius:50%;flex:none;display:block;object-fit:cover;background:var(--tint)}
+span.face{display:flex;align-items:center;justify-content:center;color:var(--blue)}
+.phc{color:var(--sub);font-size:12.5px;line-height:1.5;margin:12px 0 0}
+.phc a,.ph a{color:inherit;text-underline-offset:2px;text-decoration-color:#b9c0cb}
+html[dir=rtl] .jh .big{text-align:right}
+.ph{margin:0;min-width:0}
+@media(max-width:480px){.row:has(.face){grid-template-columns:minmax(0,1fr) 54px 44px}.row .who{gap:10px}}
+.ph img{display:block;width:100%;height:auto;border-radius:12px;background:var(--tint)}
+.ph figcaption{color:var(--sub);font-size:11.5px;line-height:1.35;margin-top:6px}
+@media(max-width:1199px){
+ /* the photo stands beside the name and the number */
+ .hp .ah{display:grid;grid-template-columns:minmax(0,1fr) 132px;column-gap:18px;grid-template-rows:auto auto 1fr}
+ .hp .ah>*{grid-column:1/-1}
+ .hp .ah>.kick{grid-area:1/1}.hp .ah>h1{grid-area:2/1}
+ .hp .ph{grid-area:1/2/4/3}
+ .hp .jh{display:contents}
+ .hp .jh .big{grid-area:3/1;align-self:start;margin-top:18px}
+ .hp .jh .bigsub{grid-column:1/-1;margin-top:14px}
+}
 /* and on a computer a dashboard over the full width: three columns of cards, then the coming competitions in one strip */
 @media(min-width:1200px){
  .top .wrap,.tabs .wrap,.wide .subnav .wrap,.wide .wrap{max-width:1560px;padding:0 24px}
@@ -359,7 +379,8 @@ section h3{font-size:16px;margin:18px 0 4px}
  .dx>.nx{display:block}
  .dx .nw{padding:8px 0;gap:9px}.dx .nw b{font-size:15px}.dx .nw small{font-size:12.8px}
  .dx .dot{width:30px;height:30px}.dx .dot svg{width:18px;height:18px}
- .dj{grid-template-columns:minmax(0,3fr) minmax(0,6.1fr) minmax(0,3.4fr);grid-template-areas:"ban tr lst" "nx evd lst" "wgs wgs wgs"}
+ .dj{grid-template-columns:minmax(0,3fr) minmax(0,6.1fr) minmax(0,3.4fr);grid-template-areas:"ban tr lst" "nx evd lst" "wgs wgs wgs" "phc phc phc"}
+ .dj>.phc{grid-area:phc;background:none;border:0;padding:0 2px}
  .dj>.ban{grid-area:ban}.dj>.nx{grid-area:nx}.dj>.tr{grid-area:tr}.dj>.mvd{grid-area:mvd}.dj>.evd{grid-area:evd}.dj>.lst{grid-area:lst}.dj>.wgs{grid-area:wgs}
  .dj .lst>.note,.dj .row .ifx,.dj .evs .isn{display:none}
  .dj .row .st{display:inline;font-style:normal;font-weight:700;color:var(--blue);margin-inline-start:3px;cursor:help}
@@ -370,6 +391,7 @@ section h3{font-size:16px;margin:18px 0 4px}
  .dj .pick>.sub{display:none}
  .dj .row .bar{display:none}
  .dj .row{grid-template-columns:minmax(0,1fr) 46px;padding:7px 0}
+ .dj .who{gap:10px}.dj .face{width:36px;height:36px}.dj .face svg{width:18px;height:18px}
  .dj .row .nm{font-size:15px}.dj .row small{font-size:12.5px}.dj .row .p{font-size:17px}
  .dj .evs a{padding:8px 0}.dj .evs a:nth-child(n+5){display:none}.dj .evs a:nth-child(4){border-bottom:0}
  .dj .wgs{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;background:none;border:0;padding:0 2px}
@@ -382,6 +404,12 @@ section h3{font-size:16px;margin:18px 0 4px}
  .da{grid-template-columns:minmax(0,3fr) minmax(0,5.2fr) minmax(0,4.6fr);grid-template-areas:"ah tr riv" "anx res riv" "fts fts fts" "bk bk bk"}
  .da>.ah{grid-area:ah;background:var(--tint);border-color:transparent;padding:18px 20px}
  .da>.tr{grid-area:tr}.da>.anx{grid-area:anx}.da>.res{grid-area:res}.da>.riv{grid-area:riv}.da>.fts{grid-area:fts}.da>.bk{grid-area:bk}
+ /* with a photo: it fills the top of the card from edge to edge, and the chart beside it grows to match */
+ .da .ph{margin:-18px -20px 14px}
+ .da .ph img{border-radius:13px 13px 0 0}
+ .da .ph figcaption{padding:0 20px}
+ .da.hp .tr{--ch:470}
+ .da.hp .jh .big{font-size:88px}
  .da .ah h1{font-size:30px;margin-top:6px}
  .da .jh{display:block;margin-top:10px}
  .da .jh .big{font-size:104px;line-height:1}

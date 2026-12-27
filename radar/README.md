@@ -54,6 +54,13 @@ rendered once from the open `flag-icons` set (MIT, licence text in `flags/`), na
 the IJF's three-letter codes to them. A code with no entry shows its letters only: neutral athletes (AIN), the IJF and refugee teams,
 and Chinese Taipei. On phones the weight cards drop the word "leader" so flag and name fit one line.
 
+## Photos of the judoka
+
+`photos/` holds three crops per judoka (`crop.py` cuts them from the originals, which are not in the repo) and `photos.json` who took each one,
+its source page and its license. A judoka without an entry gets the judo sign. The credit stays visible wherever a photo shows: the licenses ask
+for it, and so does the European Judo Union, which allowed one photo each of Ashpiz, Kerem Primo and Gefen Primo on this site by email on
+27 Dec 2026, on the word that the site has no ads, sponsors or income. Add a photo only with a free license or a written yes.
+
 ## The "Next up" box
 
 - `fixtures.py` writes `fixtures.json`: the coming competitions of every sport that the models count. Judo (with entry lists), floor,

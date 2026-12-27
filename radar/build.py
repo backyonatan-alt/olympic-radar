@@ -80,6 +80,9 @@ esc = html.escape
 def icon(k): return open(os.path.join(HERE, 'art', f'i-{k}.svg')).read().strip()
 
 
+PHOTOS = opt('photos.json') or {}     # the judoka with a photo we may publish: who took it, where it is from, its license
+
+
 def pct(x): return f'{int(x * 100 + 0.5)}%'
 def n1(x): return f'{x:.1f}'
 def nx(x): return n1(x) if x >= 0.095 else n2(x)      # a sport's medals: 0.9, but 0.05 and not 0.0
@@ -139,6 +142,24 @@ class Page:
         c = ISO.get(nat)
         return f'<img class="fl" src="{self.to("flags/" + c + ".png")}" alt="" width="20" height="15" loading="lazy">' if c else ''
     def url(self): return BASE + '/' + self.full
+
+    def credit(self, slug, cut=True):
+        """Who took the photo, linked to its source page, with the license where there is one. The permissions and licenses all ask for it."""
+        x, T = PHOTOS[slug], self.T
+        lic = f', <a href="{x["licurl"]}">{ltr(x["lic"])}</a>' if x.get('lic') else ''
+        return f'<a href="{esc(x["src"])}">{bdi(x["by"][self.L])}</a>{lic}{", " + T["ph_cut"] if cut else ""}'
+
+    def photo(self, slug, name):
+        """The judoka's photo: beside the name on a phone, across the top of the card on a computer. Nothing when we have none."""
+        if slug not in PHOTOS: return ''
+        u = lambda k: self.to(f'photos/{slug}-{k}.jpg')
+        return (f'<figure class="ph"><picture><source media="(min-width:1200px)" srcset="{u("wide")}" width="760" height="507">'
+                f'<img src="{u("tall")}" alt="{esc(name)}" width="400" height="500"></picture>'
+                f'<figcaption>{self.T["ph"].format(by=self.credit(slug))}</figcaption></figure>')
+
+    def face(self, slug):
+        return (f'<img class="face" src="{self.to(f"photos/{slug}-face.jpg")}" alt="" width="42" height="42" loading="lazy">' if slug in PHOTOS
+                else f'<span class="face">{icon("judo")}</span>')
 
     def date(self, s):
         y, m, d = s.split('-')
@@ -282,9 +303,20 @@ def judoka_row(P, j):
     T = P.T
     sub = f'{P.weight(j["w"], False)} · {P.rank(j)}'
     extra = '' if j['no1'] else f'<small class="ifx">{T["if_f" if j["sex"] == "W" else "if_m"]}</small>'
-    return (f'<a class="row{"" if j["no1"] else " alt"}" href="{P.href("j/" + j["slug"] + "/")}"><span><span class="nm">{esc(P.name(j))}</span>'
-            f'<small>{sub}{"" if j["no1"] else "<i class=st title=" + chr(34) + esc(T["if_f" if j["sex"] == "W" else "if_m"]) + chr(34) + ">*</i>"}</small>{extra}</span><span class="bar"><i style="width:{min(100, j["medal"] / 0.5 * 100):.1f}%"></i></span>'
+    return (f'<a class="row{"" if j["no1"] else " alt"}" href="{P.href("j/" + j["slug"] + "/")}"><span class="who">{P.face(j["slug"])}<span><span class="nm">{esc(P.name(j))}</span>'
+            f'<small>{sub}{"" if j["no1"] else "<i class=st title=" + chr(34) + esc(T["if_f" if j["sex"] == "W" else "if_m"]) + chr(34) + ">*</i>"}</small>{extra}</span></span><span class="bar"><i style="width:{min(100, j["medal"] / 0.5 * 100):.1f}%"></i></span>'
             f'<span class="p">{pct(j["medal"])}</span></a>')
+
+
+def photo_credits(P, people):
+    """The photos in a list of judoka: each photographer once, with whose photos they are."""
+    by = {}
+    for j in people:
+        if j['slug'] in PHOTOS:
+            x = PHOTOS[j['slug']]
+            by.setdefault((x['by'][P.L], x.get('lic')), []).append(j)
+    c = '; '.join(f'{P.credit(js[0]["slug"], False)} ({", ".join(esc(P.name(j)) for j in js)})' for js in by.values())
+    return f'<p class="phc">{P.T["ph_all"]} {c}. {P.T["ph_cuts"]}</p>' if c else ''
 
 
 def event_row(P, e):
@@ -655,6 +687,7 @@ def judo(L):
 {mv}<a class="more" href="{P.href('e/' + last['id'] + '/')}">{T['all_fights']}</a></section>
 <section class="lst"><h2>{T['list_h']}</h2><p class="sub">{T['list_sub']}</p>
 <div class="rows">{''.join(judoka_row(P, j) for j in D['judoka'])}</div><p class="note">{T['list_note']}</p></section>
+{photo_credits(P, D['judoka'])}
 {share}
 <section class="evd"><h2>{T['events_h']}</h2><p class="sub">{T['events_sub']}</p>
 <div class="evs">{''.join(event_row(P, e) for e in D['events'][::-1][:5])}</div><a class="more" href="{P.href('e/')}">{T['all_events']}</a></section>
@@ -1040,7 +1073,7 @@ def judoka(L, j):
     wa = re.search(r'<a class="wa".*?</a>', share, re.S).group(0).replace('class="wa"', 'class="wa bw"')
     nxt = next_card(P, [('judo', e, False) for e in coming('judo')[:3]]).replace('class="card new nx"', 'class="card new nx anx"')
     # One column on a phone, in this order. On a computer the same parts are placed on a grid (.da in site.css); the next competitions show only there.
-    body = f'''<div class="dx da"><div class="ah"><p class="kick"><a href="{P.href('w/' + wslug(j['w']) + '/')}">{P.weight(j['w'])}</a> · {P.rank(j)}</p>
+    body = f'''<div class="dx da{' hp' if j['slug'] in PHOTOS else ''}"><div class="ah">{P.photo(j['slug'], nm)}<p class="kick"><a href="{P.href('w/' + wslug(j['w']) + '/')}">{P.weight(j['w'])}</a> · {P.rank(j)}</p>
 <h1>{esc(nm)}</h1>
 <div class="jh"><div class="big">{pct(j['medal'])}</div><div class="bigsub"><b>{T['j_medal']}</b><span>{T['j_gold'].format(p=pct(j['gold']))} · {T['j_record'].format(w=j['record'][0], n=j['record'][1])}</span></div></div>
 {'' if 'class="gap"' in note else '<p class="lede">' + (T['j_two'].format(o=j['wrl'], m=j['frank']) if j['wrl'] else T['j_two_un'].format(m=j['frank'])) + '</p>'}{note}{wa}</div>
@@ -1075,7 +1108,7 @@ def weight(L, w):
                  f'<td class="num">{r["wrl"] or ""}</td><td class="num hide-s">{r["rating"]}</td><td class="num"><span class="mini"><i style="width:{min(100, r["medal"] * 100):.0f}%"></i></span>{pct(r["medal"])}</td>'
                  f'<td class="num">{pct(r["gold"])}</td></tr>')
     il = [j for j in D['judoka'] if j['w'] == w]
-    ilh = (f'<div class="rows">{"".join(judoka_row(P, j) for j in il)}</div>' if il else f'<p class="note">{T["w_isr_none"]}</p>')
+    ilh = (f'<div class="rows">{"".join(judoka_row(P, j) for j in il)}</div>{photo_credits(P, il)}' if il else f'<p class="note">{T["w_isr_none"]}</p>')
     nav = ''.join(f'<a href="{P.href("w/" + wslug(x) + "/")}"><b>{P.weight(x)}</b></a>' for x in (WOMEN if w in WOMEN else MEN) if x != w)
     body = f'''
 <h1>{T['w_h1'].format(w=P.weight(w))}</h1>
@@ -1215,6 +1248,7 @@ def main():
         os.makedirs(os.path.dirname(os.path.join(OUT, rel)), exist_ok=True)
         open(os.path.join(OUT, rel), 'wb').write(b)
     shutil.copytree(os.path.join(HERE, 'art'), os.path.join(OUT, 'art'), dirs_exist_ok=True, ignore=shutil.ignore_patterns('i-*'))
+    shutil.copytree(os.path.join(HERE, 'photos'), os.path.join(OUT, 'photos'), dirs_exist_ok=True, ignore=shutil.ignore_patterns('*.py'))
     shutil.copytree(os.path.join(HERE, 'flags'), os.path.join(OUT, 'flags'), dirs_exist_ok=True)
     if not PREVIEW:
         urls = sorted(os.path.relpath(r, OUT).replace('.', '').strip('/') for r, _, f in os.walk(OUT) if 'index.html' in f)

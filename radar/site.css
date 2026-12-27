@@ -10,6 +10,7 @@ bdi{unicode-bidi:isolate}
 .brand{font:700 18px "IBM Plex Sans Hebrew","IBM Plex Sans",sans-serif;text-decoration:none;white-space:nowrap}
 .brand i{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--blue);margin-inline-end:7px}
 .ctx{color:var(--sub);font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1}
+.dsl{font-size:14px;color:var(--sub);text-decoration:none;font-weight:700;white-space:nowrap;margin-inline-start:auto}.dsl:hover{color:var(--ink);text-decoration:underline}
 .lang{font-size:14px;color:var(--blue);text-decoration:none;font-weight:700}
 main{padding:26px 0 40px}
 h1,h2,h3{font-family:"IBM Plex Sans Hebrew","IBM Plex Sans",sans-serif;font-weight:700;margin:0;text-wrap:balance}
@@ -237,7 +238,8 @@ section h3{font-size:16px;margin:18px 0 4px}
 .cols .on b{color:var(--ink,#14161c);font-size:18px}
 .cols .on i{background:var(--blue)}
 .axis{color:var(--sub);font-size:13.5px;text-align:center;margin:4px 0 0}
-@media(max-width:480px){.top .ctx{display:none}.top .lang{margin-inline-start:auto}}
+@media(max-width:480px){.top .ctx{display:none}.top .wrap{gap:10px}.dsl,.lang{font-size:13px}.brand{font-size:16.5px}}
+@media(max-width:380px){.brand{font-size:15px}.top .wrap{gap:7px}.dsl,.lang{font-size:12.5px}}
 
 @media(min-width:481px){.tabs .wrap{display:grid;grid-template-columns:repeat(6,1fr)}.tabs a{justify-content:center;padding:7px 5px 6px}}
 /* the model against past Olympics: two columns per Games */

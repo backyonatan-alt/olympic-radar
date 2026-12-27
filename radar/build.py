@@ -239,7 +239,7 @@ class Page:
         ga = '' if PREVIEW else (f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA}"></script>\n<script>window.dataLayer=window.dataLayer||[];'
                                  f"function gtag(){{dataLayer.push(arguments)}}gtag('js',new Date());gtag('config','{GA}');</script>\n")
         wide = ' wide' if self.sport == 'main' or 'class="dx ' in body else ''          # a dashboard over the full width on a computer
-        chrome = f'''<div class="pg s-{self.sport}{wide}"><header class="top"><div class="wrap"><a class="brand" href="{self.href()}"><i></i>{T['brand']}</a><span class="ctx">{T['ctx_home']}</span><a class="lang" href="{self.to(PRE[o] + self.path)}" lang="{o}">{T['other']}</a></div></header>
+        chrome = f'''<div class="pg s-{self.sport}{wide}"><header class="top"><div class="wrap"><a class="brand" href="{self.href()}"><i></i>{T['brand']}</a><span class="ctx">{T['ctx_home']}</span><a class="dsl" href="https://yonatanback.com/{'he/' if self.L == 'he' else ''}?utm_source=radar&amp;utm_medium=header">{T['ds_link']}</a><a class="lang" href="{self.to(PRE[o] + self.path)}" lang="{o}">{T['other']}</a></div></header>
 {self.nav()}
 <main><div class="wrap">
 {body}

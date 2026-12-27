@@ -1,0 +1,55 @@
+{
+ "_": "Israel's seven medals in Paris 2024 and the chance today's model gave each one 19 months before. Chances from the same run as past.json (past/README.md). Kantor: her own chance had she been the one to go; the 0.71 for windsurfing in past.json counts the leading woman then, Katy Spychakov, at 0.43.",
+ "medals": [
+  {
+   "en": "Rhythmic group",
+   "he": "הנבחרת באמנותית",
+   "sport": "rhythmic",
+   "medal": "silver",
+   "p": 0.3214,
+   "team": true
+  },
+  {
+   "en": "Raz Hershko",
+   "he": "רז הרשקו",
+   "sport": "judo",
+   "medal": "silver",
+   "p": 0.2818
+  },
+  {
+   "en": "Tom Reuveny",
+   "he": "תום ראובני",
+   "sport": "windsurf",
+   "medal": "gold",
+   "p": 0.2814
+  },
+  {
+   "en": "Artem Dolgopyat",
+   "he": "ארטיום דולגופיאט",
+   "sport": "floor",
+   "medal": "silver",
+   "p": 0.1961
+  },
+  {
+   "en": "Inbar Lanir",
+   "he": "ענבר לניר",
+   "sport": "judo",
+   "medal": "silver",
+   "p": 0.1217
+  },
+  {
+   "en": "Sharon Kantor",
+   "he": "שרון קנטור",
+   "sport": "windsurf",
+   "medal": "silver",
+   "p": 0.1184
+  },
+  {
+   "en": "Peter Paltchik",
+   "he": "פיטר פלצ׳יק",
+   "sport": "judo",
+   "medal": "bronze",
+   "p": 0.0896
+  }
+ ]
+}

@@ -106,6 +106,12 @@ document.addEventListener('click',function(e){var t=e.target,sec=document.queryS
   if(tag){var c=sec.querySelector('.chips [data-k="'+tag.dataset.k+'"]');if(c)c.click();return}
   if(b||(open&&!t.closest('.pkl'))){sec.classList.toggle('open',b?!open:false);sec.querySelector('.cmpb').setAttribute('aria-expanded',String(sec.classList.contains('open')))}});
 document.addEventListener('keydown',function(e){var sec=document.querySelector('.pick.open');if(sec&&e.key==='Escape'){sec.classList.remove('open');var b=sec.querySelector('.cmpb');b.setAttribute('aria-expanded','false');b.focus()}});
+/* the "i" next to Paris's 7 swaps the chart for the seven medals; "back to the chart", the "i" again or Escape swaps back */
+function pp(o,foc){var sec=document.querySelector('.past'),b=sec&&sec.querySelector('.ppi'),box=sec&&sec.querySelector('.pp');if(!b||!box)return;
+  if(o&&!sec.style.minHeight)sec.style.minHeight=sec.offsetHeight+'px';sec.classList.toggle('open',o);box.hidden=!o;b.setAttribute('aria-expanded',String(o));
+  if(foc)(o?box.querySelector('.ppx'):b).focus();if(o&&window.gtag)gtag('event','paris_info',{page_lang:document.documentElement.lang})}
+document.addEventListener('click',function(e){var t=e.target;if(!t.closest)return;if(t.closest('.ppi'))pp(true,true);else if(t.closest('.ppx'))pp(false,true)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.querySelector('.past.open'))pp(false,true)});
 /* a computer: "how it works" on a sport's dashboard opens and closes on its title */
 function hw(){[].forEach.call(document.querySelectorAll('.ds>.hws>h2'),function(h){if(h._hw)return;h._hw=1;h.tabIndex=0;h.setAttribute('role','button');h.setAttribute('aria-expanded','false')})}
 document.addEventListener('click',function(e){var h=e.target.closest&&e.target.closest('.ds>.hws>h2');if(!h||!matchMedia('(min-width:1200px)').matches)return;var o=h.parentNode.classList.toggle('open');h.setAttribute('aria-expanded',String(o))});

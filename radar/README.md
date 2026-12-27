@@ -54,12 +54,17 @@ rendered once from the open `flag-icons` set (MIT, licence text in `flags/`), na
 the IJF's three-letter codes to them. A code with no entry shows its letters only: neutral athletes (AIN), the IJF and refugee teams,
 and Chinese Taipei. On phones the weight cards drop the word "leader" so flag and name fit one line.
 
-## Photos of the judoka
+## Photos of the athletes
 
 `photos/` holds three crops per judoka (`crop.py` cuts them from the originals, which are not in the repo) and `photos.json` who took each one,
 its source page and its license. A judoka without an entry gets the judo sign. The credit stays visible wherever a photo shows: the licenses ask
 for it, and so does the European Judo Union, which allowed one photo each of Ashpiz, Kerem Primo and Gefen Primo on this site by email on
 27 Dec 2026, on the word that the site has no ads, sponsors or income. Add a photo only with a free license or a written yes.
+
+The other sports find a photo through `SLUGS` in `build.py` (the athlete's English name in the data). A sport with one Israeli (floor, keirin, the
+rhythmic group, the beach pair, high jump) shows the photo at the top in place of the drawing, with the name and the year. A list of athletes
+(swimming, marathon, the rhythmic individuals) gets round photos, the sport's sign for whoever has none, and the credits under it. A photo from
+before 2023 says its year. Not used on purpose: Reuveny (the only free photo among nine windsurfers) and Daniel Bluman (2013, tiny in the frame).
 
 ## The "Next up" box
 

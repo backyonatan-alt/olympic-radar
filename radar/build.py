@@ -80,7 +80,11 @@ esc = html.escape
 def icon(k): return open(os.path.join(HERE, 'art', f'i-{k}.svg')).read().strip()
 
 
-PHOTOS = opt('photos.json') or {}     # the judoka with a photo we may publish: who took it, where it is from, its license
+PHOTOS = opt('photos.json') or {}
+OLD = 2023      # a photo from before this year carries its year in the credit
+SLUGS = {'Tomer Shuster': 'shuster', 'Anastasia Gorbenko': 'gorbenko', 'Denis Loktev': 'loktev', 'Lea Polonsky': 'polonsky', 'Eitan Ben Shitrit': 'ben-shitrit',
+         'Martin Kartavi': 'kartavi', 'Meiron Amir Cheruti': 'cheruti', 'Maru Teferi': 'teferi', 'Haimro Alame': 'alame', 'Gashau Ayale': 'ayale', 'Daniela Munits': 'munits',
+         'Elazar and Cuzmiciov': 'elazar', 'Yonatan Kapitolnik': 'kapitolnik'}      # photos of the other sports, by the name in the data     # the judoka with a photo we may publish: who took it, where it is from, its license
 
 
 def pct(x): return f'{int(x * 100 + 0.5)}%'
@@ -146,20 +150,21 @@ class Page:
     def credit(self, slug, cut=True):
         """Who took the photo, linked to its source page, with the license where there is one. The permissions and licenses all ask for it."""
         x, T = PHOTOS[slug], self.T
-        lic = f', <a href="{x["licurl"]}">{ltr(x["lic"])}</a>' if x.get('lic') else ''
+        lic = f', <a class="lc" href="{x["licurl"]}">{ltr(x["lic"])}</a>' if x.get('lic') else ''
         return f'<a href="{esc(x["src"])}">{bdi(x["by"][self.L])}</a>{lic}{", " + T["ph_cut"] if cut else ""}'
 
-    def photo(self, slug, name):
-        """The judoka's photo: beside the name on a phone, across the top of the card on a computer. Nothing when we have none."""
+    def photo(self, slug, name, cap=False):
+        """An athlete's photo: beside the name or the number on a phone, across the top of the card on a computer. Nothing when we
+        have none. cap puts the name and the year of the photo before the credit, for pages whose title is not the name."""
         if slug not in PHOTOS: return ''
         u = lambda k: self.to(f'photos/{slug}-{k}.jpg')
         return (f'<figure class="ph"><picture><source media="(min-width:1200px)" srcset="{u("wide")}" width="760" height="507">'
                 f'<img src="{u("tall")}" alt="{esc(name)}" width="400" height="500"></picture>'
-                f'<figcaption>{self.T["ph"].format(by=self.credit(slug))}</figcaption></figure>')
+                f'<figcaption>{f"<b>{esc(name)}, {PHOTOS[slug]["year"]}</b> " if cap else ""}{self.T["ph"].format(by=self.credit(slug))}</figcaption></figure>')
 
     def face(self, slug):
         return (f'<img class="face" src="{self.to(f"photos/{slug}-face.jpg")}" alt="" width="42" height="42" loading="lazy">' if slug in PHOTOS
-                else f'<span class="face">{icon("judo")}</span>')
+                else f'<span class="face">{icon(self.sport)}</span>')
 
     def date(self, s):
         y, m, d = s.split('-')
@@ -308,15 +313,24 @@ def judoka_row(P, j):
             f'<span class="p">{pct(j["medal"])}</span></a>')
 
 
+def slug_of(q):
+    """The photo name of an athlete: judoka carry it, the other sports go by the English name."""
+    return q.get('slug') or SLUGS.get(q.get('en'))
+
+
 def photo_credits(P, people):
-    """The photos in a list of judoka: each photographer once, with whose photos they are."""
+    """The photos in a list of athletes: each photographer once, with whose photos they are, each name linked to its own source."""
     by = {}
     for j in people:
-        if j['slug'] in PHOTOS:
-            x = PHOTOS[j['slug']]
+        if slug_of(j) in PHOTOS:
+            x = PHOTOS[slug_of(j)]
             by.setdefault((x['by'][P.L], x.get('lic')), []).append(j)
-    c = '; '.join(f'{P.credit(js[0]["slug"], False)} ({", ".join(esc(P.name(j)) for j in js)})' for js in by.values())
-    return f'<p class="phc">{P.T["ph_all"]} {c}. {P.T["ph_cuts"]}</p>' if c else ''
+    def nm(j, link):       # an old photo says its year
+        x = PHOTOS[slug_of(j)]
+        return (f'<a href="{esc(x["src"])}">{esc(P.name(j))}</a>' if link else esc(P.name(j))) + (f' {x["year"]}' if x['year'] < OLD else '')
+    c = '; '.join(f'{P.credit(slug_of(js[0]), False)} ({", ".join(nm(j, len(js) > 1) for j in js)})' for js in by.values())
+    one = len([j for v in by.values() for j in v]) == 1
+    return f'<p class="phc">{P.T["ph"].format(by=c) if one else P.T["ph_all"] + " " + c}{", " + P.T["ph_cut"] if one else ". " + P.T["ph_cuts"]}</p>' if c else ''
 
 
 def event_row(P, e):
@@ -325,10 +339,12 @@ def event_row(P, e):
             f'{P.T["isr_1"] if n == 1 else P.T["isr_n"].format(n=n)}</span></small></span>{P.change(e["exp0"], e["exp1"], "n2")}</a>')
 
 
-def banner(P, big, lab, sub, h1, kick, *arts):
-    """The tinted top of each radar: the question, the number and the sport's picture."""
-    return (f'<div class="ban"><p class="kick">{kick}</p><h1>{h1}</h1><div class="hero"><div class="num"><div class="big">{big}</div>'
-            f'<div class="bigsub"><b>{lab}</b><span>{sub}</span></div></div>{P.art(*arts)}</div></div>')
+def banner(P, big, lab, sub, h1, kick, *arts, who=None):
+    """The tinted top of each radar: the question, the number and the sport's picture. who = (slug, name): a sport with one
+    Israeli in it shows their photo in place of the drawing, when we have one."""
+    ph = P.photo(*who, cap=True) if who else ''
+    return (f'<div class="ban{" wp" if ph else ""}">{ph}<p class="kick">{kick}</p><h1>{h1}</h1><div class="hero"><div class="num"><div class="big">{big}</div>'
+            f'<div class="bigsub"><b>{lab}</b><span>{sub}</span></div></div>{"" if ph else P.art(*arts)}</div></div>')
 
 
 def with_share(ban, share):
@@ -341,7 +357,8 @@ def sport_dash(body):
     """A sport's page as a dashboard on a computer. The parts stay in their phone order; each one that carries a g-… class
     is placed on a three-column grid: the number and the next competitions on one side, a1 over a2 in the middle, b1 over b2
     on the other side, x1, x2… as full rows below, then how it works (closed until pressed) and the way back. A missing
-    part gives its place to its neighbour, so every row is filled and the cards line up."""
+    part gives its place to its neighbour, so every row is filled and the cards line up. With nothing for b1 the two middle parts
+    share the rest of the width, one over the other."""
     has = set(re.findall(r'class="g-(\w+)', body))
     body = re.sub(r'<section>(?=<h2>[^<]*</h2><ol class="steps">)', '<section class="hws">', body)
     i = body.index('\n<p class="lede">')
@@ -354,7 +371,8 @@ def sport_dash(body):
     a2 = 'a2' if 'a2' in has else 'a1'
     b1 = 'b1' if 'b1' in has else 'a1'
     b2 = 'b2' if 'b2' in has else b1 if 'b1' in has else a2
-    rows = [f'"ban a1 {b1}"', f'"{nx_} {a2} {b2}"'] + [f'"{x} {x} {x}"' for x in sorted(has) if x[0] == 'x']
+    rows = [f'"ban a1 {b1}"', f'"{nx_} {a2} {b2}"'] if 'b1' in has else ['"ban a1 a1"', '"ban a2 a2"', f'"{nx_} a2 a2"']
+    rows += [f'"{x} {x} {x}"' for x in sorted(has) if x[0] == 'x']
     if 'class="hws"' in body: rows.append('"hws hws hws"')
     rows.append('"bk bk bk"')
     return f'<div class="dx ds" style="--ga:{esc(" ".join(rows))}">{body}</div>'
@@ -773,7 +791,7 @@ def floor(L):
     steps = ''.join(f'<li><b>{a}</b>{b}</li>' for a, b in T['f_steps'])
     lim = ''.join(f'<li>{x}</li>' for x in T['f_limits'])
     last = F['last_event']
-    body = f'''{banner(P, nx(F['now']['exp']), T['exp_lab'], T['one_lab'].format(p=pct(F['now']['one'])), T['f_h1'], T['updated'].format(ev=esc(fev(P, last)), d=P.date(last['d'])), 'floor')}
+    body = f'''{banner(P, nx(F['now']['exp']), T['exp_lab'], T['one_lab'].format(p=pct(F['now']['one'])), T['f_h1'], T['updated'].format(ev=esc(fev(P, last)), d=P.date(last['d'])), 'floor', who=('dolgopyat', T['f_name']))}
 <p class="lede">{T['f_lede']}</p>
 {next_sport(P, 'floor')}
 <section class="g-a1"><h2>{T['f_trend_h']}</h2><p class="sub">{T['f_trend_sub']}</p>{chart}</section>
@@ -808,7 +826,7 @@ def one_event(L, X, k, path, first, who, col, last_h, last_sub, last_table):
     steps = ''.join(f'<li><b>{a}</b>{b}</li>' for a, b in T[k + '_steps'])
     lim = ''.join(f'<li>{x}</li>' for x in T[k + '_limits'])
     e = X['last_event']
-    body = f'''{banner(P, nx(X['now']['exp']), T['exp_lab'], T['one_lab'].format(p=pct(X['now']['one'])), T[k + '_h1'], T['updated'].format(ev=esc(fev(P, e)), d=P.date(e['d'])), P.sport)}
+    body = f'''{banner(P, nx(X['now']['exp']), T['exp_lab'], T['one_lab'].format(p=pct(X['now']['one'])), T[k + '_h1'], T['updated'].format(ev=esc(fev(P, e)), d=P.date(e['d'])), P.sport, who={'rg': ('rg-group', T['rg_ph']), 'k': ('yakovlev', T['k_name'])}[k])}
 <p class="lede">{T[k + '_lede']}</p>
 {next_sport(P, path.strip('/'))}
 <section class="g-a1"><h2>{T[k + '_trend_h']}</h2><p class="sub">{T[k + '_trend_sub']}</p>{chart}</section>
@@ -825,7 +843,7 @@ def solo(P):
     """The individual all-around, second event of the rhythmic page."""
     T = P.T; rows = ''.join(f'<tr class="{"me" if b["me"] else ""}"><td>{P.flag(b["nat"])}{esc(P.name(b)) if b["me"] else bdi(b["en"])} <small>{b["nat"]}</small></td><td class="num">{b["w"] or ""}</td>'
                             f'<td class="num">{pct(b["final"])}</td><td class="num">{pct(b["medal"])}</td></tr>' for b in G['solo_board'])
-    return (f'<section class="g-x1 solo"><h2>{T["rs_h"]}</h2><p class="sub">{T["rs_sub"]}</p>' + odds_rows(P, [(esc(P.name(g)), T['rs_line'].format(f=pct(g['final']), n=g['w']), g['medal']) for g in G['solo']], 0.2)
+    return (f'<section class="g-x1 solo"><h2>{T["rs_h"]}</h2><p class="sub">{T["rs_sub"]}</p>' + odds_rows(P, [(esc(P.name(g)), T['rs_line'].format(f=pct(g['final']), n=g['w']), g['medal']) for g in G['solo']], 0.2, G['solo'])
             + f'<h3>{T["rs_board_h"]}</h3><p class="sub">{T["rs_board_sub"]}</p><table class="tbl"><tr><th>{T["c_gymf"]}</th><th class="num">{T["c_worlds"]}</th><th class="num">{T["c_final"]}</th><th class="num">{T["c_medal"]}</th></tr>{rows}</table>'
             + f'<p class="note">{T["rs_how"]}</p></section>')
 
@@ -867,15 +885,15 @@ def extra(L, x):
         line = f'<section class="g-a1"><h2>{T[k + "_trend_h"]}</h2><p class="sub">{T[k + "_trend_sub"]}</p>{ch}</section>'
     ppl = ''
     if len(X['people']) > 1:
-        ppl = f'<section class="g-{"b1" if line else "b1"}"><h2>{T[k + "_who_h"]}</h2><p class="sub">{T[k + "_who_sub"]}</p>' + odds_rows(P, [(esc(P.name(q)), q['sub'][L], q['medal']) for q in X['people']], 0.2) + '</section>'
-    body = f'''{banner(P, nx(X['now']['exp']), T['exp_lab'], T['one_lab'].format(p=pct(X['now']['one'])), T[k + '_h1'], T['updated'].format(ev=esc(e['label'][L]), d=P.date(e['d'])), x['sp'])}
+        ppl = f'<section class="g-{"b1" if line else "b1"}"><h2>{T[k + "_who_h"]}</h2><p class="sub">{T[k + "_who_sub"]}</p>' + odds_rows(P, [(esc(P.name(q)), q['sub'][L], q['medal']) for q in X['people']], 0.2, X['people']) + '</section>'
+    body = f'''{banner(P, nx(X['now']['exp']), T['exp_lab'], T['one_lab'].format(p=pct(X['now']['one'])), T[k + '_h1'], T['updated'].format(ev=esc(e['label'][L]), d=P.date(e['d'])), x['sp'], who=(slug_of(X['people'][0]), P.name(X['people'][0])) if len(X['people']) == 1 else None)}
 <p class="lede">{T[k + '_lede']}</p>
 {next_sport(P, x['fix'])}
 {ppl}
 <section class="g-{'b2' if line and ppl else 'b1' if line else 'a1'}"><h2>{T[k + '_board_h']}</h2><p class="sub">{T[k + '_board_sub']}</p>{A_}</section>
 {line}
 {P.share(T[k + '_share'].format(p=pct(X['now']['one'])), x['path'].strip('/'), T[k + '_share_q'], T[k + '_share_s'])}
-<section class="g-{'a2' if line or ppl else 'b1'}"><h2>{T[k + '_res_h']}</h2><p class="sub">{T[k + '_res_sub']}</p>{B_}</section>
+<section class="g-{'a2' if line or ppl or k == 'hj' else 'b1'}"><h2>{T[k + '_res_h']}</h2><p class="sub">{T[k + '_res_sub']}</p>{B_}</section>
 {how_it_works(T, k)}
 <a class="more" href="{P.href()}">{T['f_back']}</a>'''
     P.write(T[k + '_h1'], T[k + '_lede'], sport_dash(body), image=PRE[L] + x['path'] + 'preview.png')
@@ -907,10 +925,13 @@ def how_it_works(T, key, **kw):
             + ''.join(f'<li>{x}</li>' for x in T[key + '_limits']) + f'</ul><p class="note">{T[key + "_src"]}</p></section>')
 
 
-def odds_rows(P, L, scale):
-    """Name, line under it, chance: rows with a bar."""
-    return '<div class="rows">' + ''.join(f'<div class="row"><span><span class="nm">{nm}</span><small>{sub}</small></span><span class="bar"><i style="width:{m / scale * 100:.1f}%"></i></span>'
-                                          f'<span class="p">{pct(m)}</span></div>' for nm, sub, m in L) + '</div>'
+def odds_rows(P, L, scale, people=()):
+    """Name, line under it, chance: rows with a bar. people, in the same order: with a photo of any of them the list gets round
+    photos, the sport's sign for the others, and the credits under it."""
+    ph = any(slug_of(q) in PHOTOS for q in people)
+    who = lambda i, t: f'<span class="who">{P.face(slug_of(people[i]))}<span>{t}</span></span>' if ph else f'<span>{t}</span>'
+    return '<div class="rows">' + ''.join(f'<div class="row">{who(i, f"""<span class="nm">{nm}</span><small>{sub}</small>""")}<span class="bar"><i style="width:{m / scale * 100:.1f}%"></i></span>'
+                                          f'<span class="p">{pct(m)}</span></div>' for i, (nm, sub, m) in enumerate(L)) + '</div>' + (photo_credits(P, people) if ph else '')
 
 
 def groups_table(T, k, groups, none=None):
@@ -928,7 +949,7 @@ def marathon(L):
     def best(s):       # the best place at a Worlds, or at the Olympics for someone who ran no Worlds
         k = min(s['res'], key=lambda x: (x[:3] != 'wch', s['res'][x]))
         return f'{P.place(s["res"][k])}, {esc(fev(P, dict(kind="wch", d=k[3:], city=""))) if k[:3] == "wch" else T["col_og"] + " " + k[-4:]}'
-    who = odds_rows(P, [(esc(P.name(s)), best(s), s['medal']) for s in M['people']], 0.2)
+    who = odds_rows(P, [(esc(P.name(s)), best(s), s['medal']) for s in M['people']], 0.2, M['people'])
     cols = M['cols']
     head = ''.join(f'<th class="num">{T["col_" + k[:-4]]}<br>{k[-4:]}</th>' for k in cols)
     cell = lambda v: f'<b class="md">{v}</b>' if v and v <= 3 else v or ''
@@ -948,7 +969,7 @@ def marathon(L):
 def swimming(L):
     P = Page(L, 'swimming/'); T = P.T
     ev = lambda e: T['sw_ev'].format(d=e['dist'], s=T['sw_st'][e['stroke']])
-    who = odds_rows(P, [(esc(P.name(s)), f'{ev(s["best"])}, {T["sw_rank_y"].format(n=s["best"]["ranks"][str(A["year"])], y=A["year"])}', s['medal']) for s in A['people']], 0.2)
+    who = odds_rows(P, [(esc(P.name(s)), f'{ev(s["best"])}, {T["sw_rank_y"].format(n=s["best"]["ranks"][str(A["year"])], y=A["year"])}', s['medal']) for s in A['people']], 0.2, A['people'])
     yrs = [str(y) for y in A['years']]
     res = ''.join(f'<tr><td>{esc(P.name(e))}<small class="dt">{ev(e)}</small></td>' + ''.join(f'<td class="num">{e["ranks"].get(y, "")}</td>' for y in yrs) + '</tr>' for e in A['swims'] if yrs[-1] in e['ranks'])
     body = f'''{banner(P, nx(A['now']['exp']), T['exp_lab'], T['one_lab'].format(p=pct(A['now']['one'])), T['sw_h1'], T['updated_y'].format(d=P.date(A['as_of'])), 'swim')}

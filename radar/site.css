@@ -281,12 +281,21 @@ section h3{font-size:16px;margin:18px 0 4px}
 .face{width:42px;height:42px;border-radius:50%;flex:none;display:block;object-fit:cover;background:var(--tint)}
 span.face{display:flex;align-items:center;justify-content:center;color:var(--blue)}
 .phc{color:var(--sub);font-size:12.5px;line-height:1.5;margin:12px 0 0}
+.lc{white-space:nowrap}
 .phc a,.ph a{color:inherit;text-underline-offset:2px;text-decoration-color:#b9c0cb}
 html[dir=rtl] .jh .big{text-align:right}
 .ph{margin:0;min-width:0}
-@media(max-width:480px){.row:has(.face){grid-template-columns:minmax(0,1fr) 54px 44px}.row .who{gap:10px}}
+@media(max-width:480px){.row:has(.face){grid-template-columns:minmax(0,1fr) 54px 44px}.row .who{gap:10px}.ds .row:has(.face){grid-template-columns:minmax(0,1fr) 44px}.ds .row:has(.face) .bar{display:none}}
 .ph img{display:block;width:100%;height:auto;border-radius:12px;background:var(--tint)}
 .ph figcaption{color:var(--sub);font-size:11.5px;line-height:1.35;margin-top:6px}
+.ph figcaption b{display:block;color:var(--ink);font-weight:600}
+/* a sport with one Israeli: the photo takes the place of the drawing, beside the number (below 1200px) or across the top (above) */
+@media(max-width:1199px){
+ .ban.wp{display:grid;grid-template-columns:minmax(0,1fr) clamp(132px,24vw,200px);column-gap:18px;padding-bottom:16px}
+ .ban.wp>.kick,.ban.wp>h1{grid-column:1/-1}
+ .ban.wp>.hero{grid-area:3/1}.ban.wp>.ph{grid-area:3/2;margin-top:14px}
+ .ban.wp .num{padding-bottom:0}.ban.wp>.hero{align-items:flex-start}
+}
 @media(max-width:1199px){
  /* the photo stands beside the name and the number */
  .hp .ah{display:grid;grid-template-columns:minmax(0,1fr) 132px;column-gap:18px;grid-template-rows:auto auto 1fr}
@@ -391,7 +400,7 @@ html[dir=rtl] .jh .big{text-align:right}
  .dj .pick>.sub{display:none}
  .dj .row .bar{display:none}
  .dj .row{grid-template-columns:minmax(0,1fr) 46px;padding:7px 0}
- .dj .who{gap:10px}.dj .face{width:36px;height:36px}.dj .face svg{width:18px;height:18px}
+ :is(.dj,.ds) .who{gap:10px}:is(.dj,.ds) .face{width:36px;height:36px}:is(.dj,.ds) .face svg{width:18px;height:18px}
  .dj .row .nm{font-size:15px}.dj .row small{font-size:12.5px}.dj .row .p{font-size:17px}
  .dj .evs a{padding:8px 0}.dj .evs a:nth-child(n+5){display:none}.dj .evs a:nth-child(4){border-bottom:0}
  .dj .wgs{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;background:none;border:0;padding:0 2px}
@@ -408,6 +417,10 @@ html[dir=rtl] .jh .big{text-align:right}
  .da .ph{margin:-18px -20px 14px}
  .da .ph img{border-radius:13px 13px 0 0}
  .da .ph figcaption{padding:0 20px}
+ .ds:has(.wp) .g-a1{--ch:470}.ban.wp .big{font-size:96px}
+ .ban.wp .ph{margin:-18px -20px 14px}
+ .ban.wp .ph img{border-radius:0}
+ .ban.wp .ph figcaption{padding:0 20px}
  .da.hp .tr{--ch:470}
  .da.hp .jh .big{font-size:88px}
  .da .ah h1{font-size:30px;margin-top:6px}
@@ -443,7 +456,7 @@ html[dir=rtl] .jh .big{text-align:right}
  .ds .row .bar{display:none}
  .ds .row:last-child{border-bottom:0}
  .ds .rows{margin-top:4px}
- .ds .row .nm{font-size:15px}.ds .row small{font-size:12.5px}
+ .ds .row .nm{font-size:15px}.ds .row small{font-size:12.5px;text-wrap:balance}
  .ds>section>.note{font-size:12.8px}
  .ds .solo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:0 28px;align-items:start}
  .ds .solo>h2,.ds .solo>.note{grid-column:1/-1}

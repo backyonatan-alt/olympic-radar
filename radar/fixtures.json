@@ -8,7 +8,7 @@
    "rank": "African Open",
    "tier": "CO",
    "city": "Casablanca",
-   "entries": 142,
+   "entries": 146,
    "isr": []
   },
   {
@@ -19,7 +19,7 @@
    "rank": "European Open",
    "tier": "CO",
    "city": "Sofia",
-   "entries": 100,
+   "entries": 103,
    "isr": [
     "29532",
     "67211",
@@ -45,7 +45,7 @@
    "rank": "Grand Slam",
    "tier": "GS",
    "city": "Paris",
-   "entries": 179,
+   "entries": 188,
    "isr": []
   },
   {
@@ -116,6 +116,15 @@
    "city": "Asuncion"
   },
   {
+   "id": "3399",
+   "start": "2027-03-25",
+   "d": "2027-03-26",
+   "name": "Sharm El Sheikh African Open 2027",
+   "rank": "African Open",
+   "tier": "CO",
+   "city": "Cairo"
+  },
+  {
    "id": "3380",
    "start": "2027-03-26",
    "d": "2027-03-28",
@@ -123,15 +132,6 @@
    "rank": "Grand Slam",
    "tier": "GS",
    "city": "Tbilisi"
-  },
-  {
-   "id": "3399",
-   "start": "2027-03-27",
-   "d": "2027-03-28",
-   "name": "Cairo African Open 2027",
-   "rank": "African Open",
-   "tier": "CO",
-   "city": "Cairo"
   },
   {
    "id": "3402",
@@ -447,6 +447,15 @@
    "rank": "Asian Open",
    "tier": "CO",
    "city": "Kowloon"
+  },
+  {
+   "id": "3542",
+   "start": "2027-12-17",
+   "d": "2027-12-19",
+   "name": "Tashkent World Judo Masters 2027",
+   "rank": "Masters",
+   "tier": "MS",
+   "city": "Tashkent"
   }
  ],
  "floor": [

@@ -10,6 +10,9 @@ RAW = os.path.join(HERE, 'raw')
 
 
 NEUTRAL = 'AIN'
+# Neutral groups of spring 2026 whose gymnasts appear nowhere else under a country, by the federation's result id.
+# Checked 29 Dec 2026 against Wikipedia's 2026 World Cup series and European Cup pages (AIN1 Belarus, AIN2 Russia) and the Sofia entry list.
+PLACED = {394107: 'RUS', 395660: 'RUS', 395191: 'RUS', 399656: 'RUS', 399659: 'BLR'}
 
 
 def main():
@@ -32,7 +35,7 @@ def main():
                         for rnd in ('qualif', 'final'):
                             if r.get('score' + rnd) is not None:
                                 rows.append(dict(event=eid, event_name=e.get('title'), start=start, end=(e.get('endevent') or start)[:10], city=(e.get('city') or {}).get('name', ''),
-                                                 round=rnd, rank=r.get('rank' + rnd), score=r['score' + rnd], nat=r.get('country'), team=team))
+                                                 round=rnd, rank=r.get('rank' + rnd), score=r['score' + rnd], nat=PLACED.get(r.get('id'), r.get('country')), team=team))
         print(y, len(rows), file=sys.stderr, flush=True)
     # groups that competed as neutrals: the country is the one most of the same gymnasts are listed under elsewhere
     for r in rows:

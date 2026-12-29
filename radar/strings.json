@@ -170,6 +170,7 @@
   "limits": [
    "זה מודל, לא הבטחה. 30% סיכוי למדליה הם גם 70% בלי מדליה.",
    "עוד לא ידוע מי יתחרה בלוס אנג׳לס. הסיכוי להגיע הוא ממוצע של העבר. המודל לא יודע על פציעה, על פרישה או על החלטה של איגוד. מספר המתחרים בכל משקל הוא עד המספר שהיה בפריז.",
+   "ספורטאים מרוסיה ומבלארוס נמצאים במודל כמו כל מתחרה, לפי התוצאות שלהם. מי שחזר להתחרות רק לאחרונה מגיע עם מעט תוצאות, ולכן המודל עלול להעריך אותו נמוך מדי. אם ואיך הם יתחרו בלוס אנג׳לס עוד לא סופי. המודל מניח שכן.",
    "ג׳ודוקא שלא התחרה 18 חודשים לא נכנס לתחזית.",
    "רחוק מהאולימפיאדה הכושר משתנה. לכן בכל ריצה כל ג׳ודוקא מקבל באקראי יום טוב או יום רע. בלי זה המודל היה בטוח מדי.",
    "באולימפיאדה שמונת המוצבים נקבעים לפי הדירוג הרשמי, ועוד לא ידוע מי הם יהיו. המודל מגריל אותם מחדש בכל ריצה, קרוב לדירוג שלו.",
@@ -992,6 +993,7 @@
   "limits": [
    "It is a model, not a promise. A 30% chance of a medal is also a 70% chance of none.",
    "Nobody knows yet who will fight in Los Angeles. The chance of getting there is an average of the past. The model does not know about an injury, a retirement or a federation's decision. Each weight has at most as many entrants as in Paris.",
+   "Athletes from Russia and Belarus are in the model like any other rival, by their results. Those who came back only recently have few results, so the model may rate them too low. Whether and how they compete in Los Angeles is not final yet. The model assumes they will.",
    "A judoka who has not fought for 18 months is left out.",
    "Form changes a long way from the Games. So in every run each judoka randomly gets a good day or a bad day. Without that the model would be too sure of itself.",
    "At the Games the eight seeds follow the official ranking, and nobody knows yet who they will be. The model draws them anew in every run, close to its own ratings.",

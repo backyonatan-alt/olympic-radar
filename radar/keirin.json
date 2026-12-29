@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-28",
+ "as_of": "2026-12-29",
  "last_event": {
   "id": "UCI/Track World Championships/2026",
   "d": "2026-10-15",
@@ -109,15 +109,15 @@
  },
  "worlds": "UCI/Track World Championships/2026",
  "now": {
-  "exp": 0.0465,
-  "one": 0.0465
+  "exp": 0.0464,
+  "one": 0.0464
  },
  "me": {
   "name": "Mikhail Yakovlev",
   "nat": "ISR",
-  "medal": 0.0465,
-  "final": 0.1328,
-  "gold": 0.0121,
+  "medal": 0.0464,
+  "final": 0.1326,
+  "gold": 0.012,
   "n": 14,
   "w": null,
   "place": 13
@@ -126,9 +126,9 @@
   {
    "name": "Harrie Lavreysen",
    "nat": "NED",
-   "medal": 0.6751,
+   "medal": 0.6748,
    "final": 0.8319,
-   "gold": 0.3075,
+   "gold": 0.3076,
    "n": 20,
    "w": 1,
    "place": 1
@@ -137,8 +137,8 @@
    "name": "Matthew Richardson",
    "nat": "GBR",
    "medal": 0.3447,
-   "final": 0.5626,
-   "gold": 0.116,
+   "final": 0.5623,
+   "gold": 0.1161,
    "n": 12,
    "w": null,
    "place": 2
@@ -146,8 +146,8 @@
   {
    "name": "Kaiya Ota",
    "nat": "JPN",
-   "medal": 0.2789,
-   "final": 0.4936,
+   "medal": 0.2788,
+   "final": 0.4933,
    "gold": 0.0892,
    "n": 12,
    "w": 4,
@@ -157,7 +157,7 @@
    "name": "Shinji Nakano",
    "nat": "JPN",
    "medal": 0.2226,
-   "final": 0.4211,
+   "final": 0.4209,
    "gold": 0.0678,
    "n": 15,
    "w": 3,
@@ -167,7 +167,7 @@
    "name": "Maximilian Dörnbach",
    "nat": "GER",
    "medal": 0.2189,
-   "final": 0.4154,
+   "final": 0.4155,
    "gold": 0.0666,
    "n": 9,
    "w": 2,
@@ -176,9 +176,9 @@
   {
    "name": "Azizulhasni Awang",
    "nat": "MAS",
-   "medal": 0.181,
-   "final": 0.3647,
-   "gold": 0.0572,
+   "medal": 0.1809,
+   "final": 0.3642,
+   "gold": 0.0571,
    "n": 10,
    "w": null,
    "place": 6
@@ -197,8 +197,8 @@
    "name": "Nicholas Paul",
    "nat": "TTO",
    "medal": 0.1422,
-   "final": 0.31,
-   "gold": 0.0404,
+   "final": 0.3099,
+   "gold": 0.0403,
    "n": 17,
    "w": null,
    "place": 8
@@ -206,9 +206,9 @@
   {
    "name": "Jeffrey Hoogland",
    "nat": "NED",
-   "medal": 0.1109,
-   "final": 0.2547,
-   "gold": 0.0311,
+   "medal": 0.1108,
+   "final": 0.2549,
+   "gold": 0.0309,
    "n": 9,
    "w": null,
    "place": 9
@@ -216,9 +216,9 @@
   {
    "name": "Tom Derache",
    "nat": "FRA",
-   "medal": 0.0977,
-   "final": 0.2303,
-   "gold": 0.027,
+   "medal": 0.0978,
+   "final": 0.2304,
+   "gold": 0.0271,
    "n": 18,
    "w": 9,
    "place": 10
@@ -226,8 +226,8 @@
   {
    "name": "Daniel Barber",
    "nat": "AUS",
-   "medal": 0.0699,
-   "final": 0.1802,
+   "medal": 0.0698,
+   "final": 0.1799,
    "gold": 0.0193,
    "n": 11,
    "w": 7,
@@ -236,9 +236,9 @@
   {
    "name": "Han Xie",
    "nat": "CHN",
-   "medal": 0.0594,
+   "medal": 0.0593,
    "final": 0.1608,
-   "gold": 0.0158,
+   "gold": 0.0157,
    "n": 20,
    "w": 8,
    "place": 12
@@ -246,9 +246,9 @@
   {
    "name": "Mikhail Yakovlev",
    "nat": "ISR",
-   "medal": 0.0465,
-   "final": 0.1328,
-   "gold": 0.0121,
+   "medal": 0.0464,
+   "final": 0.1326,
+   "gold": 0.012,
    "n": 14,
    "w": null,
    "place": 13

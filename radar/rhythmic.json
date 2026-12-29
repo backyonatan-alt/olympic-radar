@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-28",
+ "as_of": "2026-12-29",
  "last_event": {
   "id": "18608",
   "d": "2026-10-04",
@@ -154,7 +154,7 @@
    "nat": "ISR",
    "me": true,
    "w": 7,
-   "final": 0.3899,
+   "final": 0.3898,
    "medal": 0.0689
   },
   {
@@ -164,7 +164,7 @@
    "me": true,
    "w": 17,
    "final": 0.2606,
-   "medal": 0.0314
+   "medal": 0.0315
   }
  ],
  "solo_board": [
@@ -184,7 +184,7 @@
    "me": false,
    "w": 2,
    "final": 0.8497,
-   "medal": 0.4578
+   "medal": 0.4577
   },
   {
    "en": "Sofia Raffaeli",
@@ -192,8 +192,8 @@
    "nat": "ITA",
    "me": false,
    "w": 3,
-   "final": 0.7928,
-   "medal": 0.3693
+   "final": 0.7927,
+   "medal": 0.3691
   },
   {
    "en": "Taisiia Onofriichuk",
@@ -201,8 +201,8 @@
    "nat": "UKR",
    "me": false,
    "w": 4,
-   "final": 0.789,
-   "medal": 0.3426
+   "final": 0.7889,
+   "medal": 0.3425
   },
   {
    "en": "Takhmina Ikromova",
@@ -211,7 +211,7 @@
    "me": false,
    "w": 13,
    "final": 0.7308,
-   "medal": 0.277
+   "medal": 0.2772
   },
   {
    "en": "Akmaral Yerekesheva",
@@ -219,8 +219,8 @@
    "nat": "KAZ",
    "me": false,
    "w": 6,
-   "final": 0.5647,
-   "medal": 0.1413
+   "final": 0.5648,
+   "medal": 0.1415
   },
   {
    "en": "Qi Wang",
@@ -228,7 +228,7 @@
    "nat": "CHN",
    "me": false,
    "w": 10,
-   "final": 0.515,
+   "final": 0.5151,
    "medal": 0.1158
   },
   {
@@ -237,7 +237,7 @@
    "nat": "CHN",
    "me": false,
    "w": 15,
-   "final": 0.4474,
+   "final": 0.4475,
    "medal": 0.0906
   },
   {
@@ -247,7 +247,7 @@
    "me": false,
    "w": 9,
    "final": 0.4103,
-   "medal": 0.0702
+   "medal": 0.0701
   },
   {
    "en": "Daniela Munits",
@@ -255,7 +255,7 @@
    "nat": "ISR",
    "me": true,
    "w": 7,
-   "final": 0.3899,
+   "final": 0.3898,
    "medal": 0.0689
   },
   {
@@ -265,12 +265,12 @@
    "me": true,
    "w": 17,
    "final": 0.2606,
-   "medal": 0.0314
+   "medal": 0.0315
   }
  ],
  "me": {
   "nat": "ISR",
-  "medal": 0.2866,
+  "medal": 0.2865,
   "final": 0.6816,
   "gold": 0.0988,
   "n": 6,
@@ -280,15 +280,15 @@
  "board": [
   {
    "nat": "CHN",
-   "medal": 0.567,
-   "final": 0.8876,
-   "gold": 0.1956,
+   "medal": 0.5667,
+   "final": 0.8875,
+   "gold": 0.1958,
    "n": 9,
    "w": 7
   },
   {
    "nat": "BRA",
-   "medal": 0.4279,
+   "medal": 0.4282,
    "final": 0.8015,
    "gold": 0.1489,
    "n": 7,
@@ -304,15 +304,15 @@
   },
   {
    "nat": "BUL",
-   "medal": 0.3751,
-   "final": 0.7539,
-   "gold": 0.1359,
+   "medal": 0.375,
+   "final": 0.7538,
+   "gold": 0.1358,
    "n": 6,
    "w": 6
   },
   {
    "nat": "ISR",
-   "medal": 0.2866,
+   "medal": 0.2865,
    "final": 0.6816,
    "gold": 0.0988,
    "n": 6,
@@ -321,7 +321,7 @@
   {
    "nat": "UKR",
    "medal": 0.1497,
-   "final": 0.5361,
+   "final": 0.536,
    "gold": 0.0393,
    "n": 7,
    "w": 5
@@ -329,7 +329,7 @@
   {
    "nat": "JPN",
    "medal": 0.1406,
-   "final": 0.4999,
+   "final": 0.5001,
    "gold": 0.0442,
    "n": 11,
    "w": 2
@@ -338,7 +338,7 @@
    "nat": "GER",
    "medal": 0.1343,
    "final": 0.4958,
-   "gold": 0.041,
+   "gold": 0.0409,
    "n": 6,
    "w": 4
   },
@@ -352,7 +352,7 @@
   },
   {
    "nat": "POL",
-   "medal": 0.0964,
+   "medal": 0.0963,
    "final": 0.4445,
    "gold": 0.0238,
    "n": 3,
@@ -361,32 +361,32 @@
   {
    "nat": "BLR",
    "medal": 0.0892,
-   "final": 0.4718,
+   "final": 0.4717,
    "gold": 0.014,
    "n": 6,
    "w": 10
   },
   {
    "nat": "RUS",
-   "medal": 0.0869,
-   "final": 0.4309,
+   "medal": 0.087,
+   "final": 0.4308,
    "gold": 0.0192,
    "n": 2,
    "w": 12
   },
   {
    "nat": "KAZ",
-   "medal": 0.0802,
-   "final": 0.4169,
-   "gold": 0.0177,
+   "medal": 0.0803,
+   "final": 0.4171,
+   "gold": 0.0178,
    "n": 7,
    "w": 13
   },
   {
    "nat": "UZB",
-   "medal": 0.0652,
-   "final": 0.3835,
-   "gold": 0.0134,
+   "medal": 0.0651,
+   "final": 0.3836,
+   "gold": 0.0133,
    "n": 10,
    "w": 22
   }

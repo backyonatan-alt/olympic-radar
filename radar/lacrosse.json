@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-29",
+ "as_of": "2026-12-30",
  "last_event": {
   "d": "2026-11-09",
   "label": {
@@ -34,7 +34,7 @@
  "me": {
   "name": "Israel",
   "me": true,
-  "los": 0.7496,
+  "los": 0.7497,
   "medal": 0.1928,
   "gold": 0.0169
  },
@@ -51,7 +51,7 @@
    "me": false,
    "los": 0.9935,
    "medal": 0.8721,
-   "gold": 0.36
+   "gold": 0.3599
   },
   {
    "name": "Great Britain",
@@ -70,7 +70,7 @@
   {
    "name": "Israel",
    "me": true,
-   "los": 0.7496,
+   "los": 0.7497,
    "medal": 0.1928,
    "gold": 0.0169
   },
@@ -78,20 +78,20 @@
    "name": "Japan",
    "me": false,
    "los": 0.7176,
-   "medal": 0.1689,
+   "medal": 0.1688,
    "gold": 0.0146
   },
   {
    "name": "Puerto Rico",
    "me": false,
-   "los": 0.312,
+   "los": 0.3118,
    "medal": 0.0285,
    "gold": 0.0014
   },
   {
    "name": "Czech Republic",
    "me": false,
-   "los": 0.2074,
+   "los": 0.2075,
    "medal": 0.0146,
    "gold": 0.0005
   },

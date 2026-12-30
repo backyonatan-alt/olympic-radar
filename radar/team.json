@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-29",
+ "as_of": "2026-12-30",
  "now": {
   "exp": 0.0153,
   "one": 0.0153
@@ -51,78 +51,78 @@
  "board": [
   {
    "nat": "JPN",
-   "gold": 0.7222,
-   "medal": 0.9585
+   "gold": 0.7199,
+   "medal": 0.9578
   },
   {
    "nat": "RUS",
-   "gold": 0.0889,
-   "medal": 0.6117
+   "gold": 0.0871,
+   "medal": 0.6157
   },
   {
    "nat": "FRA",
-   "gold": 0.0669,
-   "medal": 0.5505
+   "gold": 0.0673,
+   "medal": 0.5478
   },
   {
    "nat": "KOR",
-   "gold": 0.0486,
-   "medal": 0.4676
+   "gold": 0.0503,
+   "medal": 0.4663
   },
   {
    "nat": "ITA",
-   "gold": 0.0189,
-   "medal": 0.3049
+   "gold": 0.0194,
+   "medal": 0.3052
   },
   {
    "nat": "BRA",
-   "gold": 0.0164,
-   "medal": 0.2844
+   "gold": 0.0171,
+   "medal": 0.2854
   },
   {
    "nat": "UZB",
-   "gold": 0.0094,
+   "gold": 0.0096,
    "medal": 0.2152
   },
   {
    "nat": "GEO",
-   "gold": 0.0146,
-   "medal": 0.2001
+   "gold": 0.0149,
+   "medal": 0.2021
   },
   {
    "nat": "SRB",
-   "gold": 0.0071,
-   "medal": 0.1655
+   "gold": 0.0072,
+   "medal": 0.1656
   },
   {
    "nat": "ESP",
    "gold": 0.0021,
-   "medal": 0.0564
+   "medal": 0.0567
   },
   {
    "nat": "GER",
-   "gold": 0.0018,
-   "medal": 0.0496
+   "gold": 0.0016,
+   "medal": 0.0484
   },
   {
    "nat": "MGL",
-   "gold": 0.0008,
-   "medal": 0.0392
+   "gold": 0.0011,
+   "medal": 0.0386
   },
   {
    "nat": "SUI",
-   "gold": 0.0011,
-   "medal": 0.0367
+   "gold": 0.001,
+   "medal": 0.035
   },
   {
    "nat": "NED",
    "gold": 0.0005,
-   "medal": 0.023
+   "medal": 0.0227
   },
   {
    "nat": "TUR",
    "gold": 0.0004,
-   "medal": 0.0215
+   "medal": 0.0221
   },
   {
    "nat": "ISR",

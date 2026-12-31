@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-30",
+ "as_of": "2026-12-31",
  "last_event": {
   "d": "2026-10-25",
   "label": {
@@ -8,8 +8,8 @@
   }
  },
  "now": {
-  "exp": 0.0995,
-  "one": 0.0973
+  "exp": 0.1019,
+  "one": 0.0994
  },
  "people": [
   {
@@ -19,9 +19,9 @@
    "me": true,
    "place": 16,
    "lr": 9,
-   "final": 0.6267,
-   "medal": 0.0662,
-   "gold": 0.0206,
+   "final": 0.6265,
+   "medal": 0.0657,
+   "gold": 0.0202,
    "en": "Daniel Bluman",
    "sub": {
     "he": "מקום 9 בדירוג העולמי",
@@ -35,13 +35,29 @@
    "me": true,
    "place": 30,
    "lr": 14,
-   "final": 0.5147,
-   "medal": 0.0333,
-   "gold": 0.0095,
+   "final": 0.5142,
+   "medal": 0.0323,
+   "gold": 0.0094,
    "en": "Mark Bluman",
    "sub": {
     "he": "מקום 14 בדירוג העולמי",
     "en": "No. 14 in the world ranking"
+   }
+  },
+  {
+   "name": "Kaitlin Campbell",
+   "he": "Kaitlin Campbell",
+   "nat": "ISR",
+   "me": true,
+   "place": 60,
+   "lr": 110,
+   "final": 0.255,
+   "medal": 0.0039,
+   "gold": 0.0008,
+   "en": "Kaitlin Campbell",
+   "sub": {
+    "he": "מקום 110 בדירוג העולמי",
+    "en": "No. 110 in the world ranking"
    }
   }
  ],
@@ -53,9 +69,9 @@
    "me": false,
    "place": 1,
    "lr": 2,
-   "final": 0.8247,
-   "medal": 0.221,
-   "gold": 0.0888
+   "final": 0.8245,
+   "medal": 0.2186,
+   "gold": 0.0887
   },
   {
    "name": "Richard Vogel",
@@ -64,31 +80,31 @@
    "me": false,
    "place": 2,
    "lr": 1,
-   "final": 0.8277,
-   "medal": 0.2188,
-   "gold": 0.0868
-  },
-  {
-   "name": "McLain Ward",
-   "he": "",
-   "nat": "USA",
-   "me": false,
-   "place": 3,
-   "lr": 5,
-   "final": 0.7713,
-   "medal": 0.1595,
-   "gold": 0.0597
+   "final": 0.8274,
+   "medal": 0.2165,
+   "gold": 0.0861
   },
   {
    "name": "Steve Guerdat",
    "he": "",
    "nat": "SUI",
    "me": false,
+   "place": 3,
+   "lr": 3,
+   "final": 0.7855,
+   "medal": 0.1694,
+   "gold": 0.0651
+  },
+  {
+   "name": "McLain Ward",
+   "he": "",
+   "nat": "USA",
+   "me": false,
    "place": 4,
-   "lr": 4,
-   "final": 0.7605,
-   "medal": 0.1516,
-   "gold": 0.0553
+   "lr": 5,
+   "final": 0.7714,
+   "medal": 0.159,
+   "gold": 0.058
   },
   {
    "name": "Sophie Hinners",
@@ -97,9 +113,9 @@
    "me": false,
    "place": 5,
    "lr": 11,
-   "final": 0.7558,
-   "medal": 0.1397,
-   "gold": 0.0488
+   "final": 0.7554,
+   "medal": 0.1385,
+   "gold": 0.048
   },
   {
    "name": "Shane Sweetnam",
@@ -108,9 +124,9 @@
    "me": false,
    "place": 6,
    "lr": 3,
-   "final": 0.7489,
-   "medal": 0.1391,
-   "gold": 0.0493
+   "final": 0.7483,
+   "medal": 0.138,
+   "gold": 0.0484
   },
   {
    "name": "Ben Maher",
@@ -119,31 +135,31 @@
    "me": false,
    "place": 7,
    "lr": 7,
-   "final": 0.7301,
+   "final": 0.7296,
    "medal": 0.1263,
-   "gold": 0.0455
-  },
-  {
-   "name": "Simon Delestre",
-   "he": "",
-   "nat": "FRA",
-   "me": false,
-   "place": 8,
-   "lr": 20,
-   "final": 0.7216,
-   "medal": 0.1185,
-   "gold": 0.0423
+   "gold": 0.0452
   },
   {
    "name": "Julien Epaillard",
    "he": "",
    "nat": "FRA",
    "me": false,
+   "place": 8,
+   "lr": 11,
+   "final": 0.7259,
+   "medal": 0.1212,
+   "gold": 0.0423
+  },
+  {
+   "name": "Simon Delestre",
+   "he": "",
+   "nat": "FRA",
+   "me": false,
    "place": 9,
-   "lr": 13,
-   "final": 0.715,
-   "medal": 0.1132,
-   "gold": 0.0391
+   "lr": 20,
+   "final": 0.7207,
+   "medal": 0.1172,
+   "gold": 0.0401
   },
   {
    "name": "Scott Brash",
@@ -152,9 +168,9 @@
    "me": false,
    "place": 10,
    "lr": 6,
-   "final": 0.7167,
-   "medal": 0.113,
-   "gold": 0.0381
+   "final": 0.7159,
+   "medal": 0.1111,
+   "gold": 0.0372
   },
   {
    "name": "Daniel Deusser",
@@ -163,9 +179,9 @@
    "me": false,
    "place": 11,
    "lr": 9,
-   "final": 0.6987,
-   "medal": 0.1052,
-   "gold": 0.0361
+   "final": 0.7035,
+   "medal": 0.1088,
+   "gold": 0.037
   },
   {
    "name": "Martin Fuchs",
@@ -174,9 +190,9 @@
    "me": false,
    "place": 12,
    "lr": 15,
-   "final": 0.6941,
-   "medal": 0.0987,
-   "gold": 0.0331
+   "final": 0.6957,
+   "medal": 0.0998,
+   "gold": 0.0343
   },
   {
    "name": "Daniel Bluman",
@@ -185,9 +201,9 @@
    "me": true,
    "place": 16,
    "lr": 9,
-   "final": 0.6267,
-   "medal": 0.0662,
-   "gold": 0.0206,
+   "final": 0.6265,
+   "medal": 0.0657,
+   "gold": 0.0202,
    "label": {
     "he": "דניאל בלומן",
     "en": "Daniel Bluman"
@@ -200,12 +216,27 @@
    "me": true,
    "place": 30,
    "lr": 14,
-   "final": 0.5147,
-   "medal": 0.0333,
-   "gold": 0.0095,
+   "final": 0.5142,
+   "medal": 0.0323,
+   "gold": 0.0094,
    "label": {
     "he": "מארק בלומן",
     "en": "Mark Bluman"
+   }
+  },
+  {
+   "name": "Kaitlin Campbell",
+   "he": "",
+   "nat": "ISR",
+   "me": true,
+   "place": 60,
+   "lr": 110,
+   "final": 0.255,
+   "medal": 0.0039,
+   "gold": 0.0008,
+   "label": {
+    "he": "Kaitlin Campbell",
+    "en": "Kaitlin Campbell"
    }
   }
  ],
@@ -301,9 +332,9 @@
    }
   },
   {
-   "d": "2026-12-30",
-   "exp": 0.0995,
-   "medal": 0.0662,
+   "d": "2026-12-31",
+   "exp": 0.1019,
+   "medal": 0.0657,
    "label": {
     "he": "12/2026",
     "en": "Dec 2026"
@@ -385,7 +416,7 @@
   }
  ],
  "lr": 9,
- "n": 64213,
- "classes": 1645,
+ "n": 64287,
+ "classes": 1647,
  "riders": 60
 }

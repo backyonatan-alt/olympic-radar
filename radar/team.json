@@ -1,13 +1,13 @@
 {
- "as_of": "2026-12-30",
+ "as_of": "2026-12-31",
  "now": {
-  "exp": 0.0153,
-  "one": 0.0153
+  "exp": 0.0155,
+  "one": 0.0155
  },
  "me": {
   "nat": "ISR",
-  "gold": 0.0002,
-  "medal": 0.0153,
+  "gold": 0.0003,
+  "medal": 0.0155,
   "rank": 19,
   "six": [
    {
@@ -51,83 +51,83 @@
  "board": [
   {
    "nat": "JPN",
-   "gold": 0.7199,
-   "medal": 0.9578
+   "gold": 0.7215,
+   "medal": 0.9581
   },
   {
    "nat": "RUS",
-   "gold": 0.0871,
-   "medal": 0.6157
+   "gold": 0.09,
+   "medal": 0.617
   },
   {
    "nat": "FRA",
-   "gold": 0.0673,
-   "medal": 0.5478
+   "gold": 0.0645,
+   "medal": 0.5465
   },
   {
    "nat": "KOR",
-   "gold": 0.0503,
-   "medal": 0.4663
+   "gold": 0.0495,
+   "medal": 0.4692
   },
   {
    "nat": "ITA",
-   "gold": 0.0194,
-   "medal": 0.3052
+   "gold": 0.0187,
+   "medal": 0.3038
   },
   {
    "nat": "BRA",
-   "gold": 0.0171,
-   "medal": 0.2854
+   "gold": 0.0167,
+   "medal": 0.2849
   },
   {
    "nat": "UZB",
-   "gold": 0.0096,
-   "medal": 0.2152
+   "gold": 0.0092,
+   "medal": 0.2148
   },
   {
    "nat": "GEO",
-   "gold": 0.0149,
-   "medal": 0.2021
+   "gold": 0.0154,
+   "medal": 0.2005
   },
   {
    "nat": "SRB",
-   "gold": 0.0072,
-   "medal": 0.1656
+   "gold": 0.0077,
+   "medal": 0.1638
   },
   {
    "nat": "ESP",
-   "gold": 0.0021,
-   "medal": 0.0567
+   "gold": 0.002,
+   "medal": 0.0558
   },
   {
    "nat": "GER",
    "gold": 0.0016,
-   "medal": 0.0484
+   "medal": 0.0496
   },
   {
    "nat": "MGL",
-   "gold": 0.0011,
-   "medal": 0.0386
+   "gold": 0.0009,
+   "medal": 0.0377
   },
   {
    "nat": "SUI",
-   "gold": 0.001,
-   "medal": 0.035
+   "gold": 0.0011,
+   "medal": 0.0368
   },
   {
    "nat": "NED",
-   "gold": 0.0005,
-   "medal": 0.0227
+   "gold": 0.0004,
+   "medal": 0.0239
   },
   {
    "nat": "TUR",
-   "gold": 0.0004,
-   "medal": 0.0221
+   "gold": 0.0005,
+   "medal": 0.0222
   },
   {
    "nat": "ISR",
-   "gold": 0.0002,
-   "medal": 0.0153
+   "gold": 0.0003,
+   "medal": 0.0155
   }
  ],
  "trend": [

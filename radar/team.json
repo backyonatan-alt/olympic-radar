@@ -1,13 +1,13 @@
 {
- "as_of": "2027-01-01",
+ "as_of": "2027-01-02",
  "now": {
-  "exp": 0.0151,
-  "one": 0.0151
+  "exp": 0.0152,
+  "one": 0.0152
  },
  "me": {
   "nat": "ISR",
-  "gold": 0.0002,
-  "medal": 0.0151,
+  "gold": 0.0003,
+  "medal": 0.0152,
   "rank": 19,
   "six": [
    {
@@ -51,83 +51,83 @@
  "board": [
   {
    "nat": "JPN",
-   "gold": 0.7195,
-   "medal": 0.9568
+   "gold": 0.7222,
+   "medal": 0.9571
   },
   {
    "nat": "RUS",
-   "gold": 0.0914,
-   "medal": 0.6171
+   "gold": 0.0893,
+   "medal": 0.6154
   },
   {
    "nat": "FRA",
-   "gold": 0.064,
-   "medal": 0.5465
+   "gold": 0.0651,
+   "medal": 0.5498
   },
   {
    "nat": "KOR",
-   "gold": 0.0501,
-   "medal": 0.4711
+   "gold": 0.0473,
+   "medal": 0.4689
   },
   {
    "nat": "ITA",
-   "gold": 0.0184,
-   "medal": 0.3029
+   "gold": 0.019,
+   "medal": 0.3045
   },
   {
    "nat": "BRA",
-   "gold": 0.0176,
-   "medal": 0.2861
+   "gold": 0.0169,
+   "medal": 0.2863
   },
   {
    "nat": "UZB",
-   "gold": 0.0097,
-   "medal": 0.2153
+   "gold": 0.0098,
+   "medal": 0.215
   },
   {
    "nat": "GEO",
-   "gold": 0.0148,
-   "medal": 0.2007
+   "gold": 0.0158,
+   "medal": 0.1991
   },
   {
    "nat": "SRB",
-   "gold": 0.0075,
-   "medal": 0.1633
+   "gold": 0.0076,
+   "medal": 0.1641
   },
   {
    "nat": "ESP",
-   "gold": 0.0019,
-   "medal": 0.0544
+   "gold": 0.0022,
+   "medal": 0.0558
   },
   {
    "nat": "GER",
-   "gold": 0.0018,
-   "medal": 0.0496
+   "gold": 0.0016,
+   "medal": 0.0501
   },
   {
    "nat": "MGL",
-   "gold": 0.0012,
-   "medal": 0.0394
+   "gold": 0.001,
+   "medal": 0.0375
   },
   {
    "nat": "SUI",
-   "gold": 0.0009,
-   "medal": 0.037
+   "gold": 0.0011,
+   "medal": 0.0362
   },
   {
    "nat": "NED",
-   "gold": 0.0006,
-   "medal": 0.0237
+   "gold": 0.0003,
+   "medal": 0.023
   },
   {
    "nat": "TUR",
-   "gold": 0.0005,
-   "medal": 0.021
+   "gold": 0.0004,
+   "medal": 0.0218
   },
   {
    "nat": "ISR",
-   "gold": 0.0002,
-   "medal": 0.0151
+   "gold": 0.0003,
+   "medal": 0.0152
   }
  ],
  "trend": [
